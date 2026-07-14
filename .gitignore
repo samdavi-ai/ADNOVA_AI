@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# Local env files
+.env
+.env.local
+
+# Build outputs
+dist/
+build/
+.next/
+
+# Large assets and archives
+backend.zip
+backend/generated/
+generated_avatars/
+
+# System files
+.DS_Store
+Thumbs.db
+cc.txt
+enhancement.txt

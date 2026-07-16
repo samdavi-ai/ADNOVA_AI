@@ -1,0 +1,833 @@
+==============================================================================
+MASTER COMMERCIAL VIDEO GENERATION SCRIPT
+A–Z Complete Production Bible (Single Source Document)
+==============================================================================
+
+TITLE: Namshi — Promote Namshi Fashion marketplace and drive conversions
+PACKAGE ID: pkg_c680b909358e
+SCHEMA: creative_package.v3
+CREATED: 2026-07-16T09:19:17.114615+00:00
+VERSION: 2.0.0
+AGENCY: ADNOVA
+LANGUAGE: English | COUNTRY: United Arab Emirates | REGION: 
+
+------------------------------------------------------------------------------
+0. CREATIVE BRIEF
+------------------------------------------------------------------------------
+- Campaign Objective: Sales & Conversions
+- Primary Message: Introducing Namshi! Your ultimate fashion marketplace where style meets savings. Get those trending looks, effortlessly.
+- Secondary Message: Explore thousands of diverse styles, discover exclusive brands, and always get more for your money. Plus, earn cashback on every single purchase!
+- Key Takeaway: Introducing Namshi! Your ultimate fashion marketplace where style meets savings. Get those trending looks, effortlessly.
+- Target Emotion: Desire + confidence after the brand solution
+- Brand Promise: Namshi offers customers the opportunity to get fashion looks for less with cashback.
+- Success KPI: Sales & Conversions lift within campaign window
+- Video Goal: Promote Namshi Fashion marketplace and drive conversions
+
+------------------------------------------------------------------------------
+1. PROJECT METADATA
+------------------------------------------------------------------------------
+- Project Name: Namshi — Promote Namshi Fashion marketplace and drive conversions
+- Project ID: pkg_c680b909358e
+- Brand: Namshi
+- Campaign ID: 716ec400743b
+- Client: Namshi
+- Campaign Owner: ADNOVA Creative Director
+- Timezone: UTC
+- Schema: creative_package.v3
+
+------------------------------------------------------------------------------
+2. CAMPAIGN & PLATFORM SPECIFICATIONS
+------------------------------------------------------------------------------
+- Campaign Goal: Promote Namshi Fashion marketplace and drive conversions
+- Campaign Type: Product Showcase
+- Marketing Objective: Sales & Conversions
+- Target Platform: Instagram Reels
+- Duration: 30 seconds
+- Aspect Ratio: 9:16
+- Resolution: 1080x1920
+- FPS: 30
+- Codec: H.264 High / H.265 optional for archive
+- HDR: False
+- Color Space: Rec.709
+- Bitrate: 8–15 Mbps for 1080p delivery
+- Output Format: mp4
+- Compression: H.264 high profile
+- Safe Area: Keep critical text within 10% margins
+- CTA: Sign Up
+
+------------------------------------------------------------------------------
+3. BRAND INTELLIGENCE
+------------------------------------------------------------------------------
+- Brand Name: Namshi
+- Industry: fashion
+- USP: Namshi offers customers the opportunity to get fashion looks for less with cashback.
+- Personality: ✨ Your week, Styled by @mymannerism 🙌🏻, Confident, Modern
+- Tone: ✨ Your week
+- Brand Voice: ✨ Your week, Styled by @mymannerism 🙌🏻, Confident, Modern, Aspirational, Inclusive
+- Logo Rules: Use official brand logo on end screen; maintain clear space; never cover presenter face.
+
+------------------------------------------------------------------------------
+4. PRODUCT INTELLIGENCE
+------------------------------------------------------------------------------
+
+PRODUCT 1 (HERO)
+- Product Name: Fashion marketplace
+- SKU: Namshi-HERO-001
+- Category: fashion
+- Hero Product: True
+- Benefits: Explore thousands of diverse styles, discover exclusive brands, and always get more for your money. Plus, earn cashback on every single purchase!
+- Pain Points Solved: High prices for fashion, Limited access to new brands, Difficulty styling outfits
+- Price Position: Accessible premium
+- Visual Priority: Primary — keep product readable in MCU/CU shots
+- Product Placement Rules: Hold or frame product clear of face; do not obscure logo; maintain brand orientation.
+
+------------------------------------------------------------------------------
+5. AUDIENCE INTELLIGENCE
+------------------------------------------------------------------------------
+- Primary Audience: The Fashion-Forward Explorer
+- Location: United Arab Emirates
+- Lifestyle: Style-conscious, Trend aware, Social shopper, Self-expression focused, Online first, Value-meets-style seeker
+- Buying Behaviour: Getting fashion looks for less, Access to new brands, Cashback opportunities
+- Pain Points: High prices for fashion, Limited access to new brands, Difficulty styling outfits
+- Motivations: Getting fashion looks for less, Access to new brands, Cashback opportunities
+- Platforms Used: Instagram Reels
+
+------------------------------------------------------------------------------
+6. PERSONA INTELLIGENCE
+------------------------------------------------------------------------------
+- Name: The Fashion-Forward Explorer
+- Occupation: Relatable professional
+- Lifestyle: Style-conscious, Trend aware, Social shopper, Self-expression focused, Online first, Value-meets-style seeker
+- Fashion: Traditional Emirati attire: A crisp white thobe (dishdasha) with long sleeves and a stand collar, a white ghutra (headscarf) with a black agal (headband) securely holding it in place.
+- Personality: ✨ Your week, Styled by @mymannerism 🙌🏻, Confident, Modern, Aspirational
+- Speech Style: Enthusiastic, stylish, and engaging, reflecting a vibrant and fashion-conscious lifestyle.
+- Walking Style: Confident, natural stride, with a slight bounce.
+- Smile Style: Warm, genuine, and confident smile.
+- Confidence: High, approachable
+- Energy: Balanced and engaging
+- Expressions: Thoughtful, slightly pensive., Concerned, searching, slightly limited., Confident, welcoming, enthusiastic., Enthusiastic, generous, empowering., Confident, friendly, inspiring, inviting.
+- Eye Contact: Primarily direct to camera lens
+- Body Language: Open and inviting
+- Accessories: None visible, apart from a smartwatch.
+
+------------------------------------------------------------------------------
+6B. CREATIVE STRATEGY
+------------------------------------------------------------------------------
+- Unique Selling Proposition (USP): Namshi offers customers the opportunity to get fashion looks for less with cashback.
+- Emotional Hook: Always on the hunt for fresh fashion, but tired of the high price tags? Dreaming of new, diverse looks without breaking the bank?
+- Emotional Journey: Curiosity → Tension → Relief → Desire → Trust → Action
+- Desired Viewer Action: Ready to elevate your wardrobe for less? Sign up for Namshi today and start exploring your next favorite look!
+- Success Metric: Sales & Conversions lift within campaign window
+- Brand Promise: Namshi offers customers the opportunity to get fashion looks for less with cashback.
+
+------------------------------------------------------------------------------
+7. MARKETING PSYCHOLOGY
+------------------------------------------------------------------------------
+- Pain Points: High prices for fashion, Limited access to new brands, Difficulty styling outfits
+- Motivations: Getting fashion looks for less, Access to new brands, Cashback opportunities
+
+AIDA:
+  - Attention: Always on the hunt for fresh fashion, but tired of the high price tags? Dreaming of new, diverse looks without breaking the bank?
+  - Interest: It's a challenge to keep your style game strong and discover exciting new brands when costs add up and options feel limited, right?
+  - Desire: Explore thousands of diverse styles, discover exclusive brands, and always get more for your money. Plus, earn cashback on every single purchase!
+  - Action: Ready to elevate your wardrobe for less? Sign up for Namshi today and start exploring your next favorite look!
+PAS:
+  - Problem: It's a challenge to keep your style game strong and discover exciting new brands when costs add up and options feel limited, right?
+  - Agitate: Always on the hunt for fresh fashion, but tired of the high price tags? Dreaming of new, diverse looks without breaking the bank?
+  - Solve: Introducing Namshi! Your ultimate fashion marketplace where style meets savings. Get those trending looks, effortlessly.
+BAB:
+  - Before: It's a challenge to keep your style game strong and discover exciting new brands when costs add up and options feel limited, right?
+  - After: Explore thousands of diverse styles, discover exclusive brands, and always get more for your money. Plus, earn cashback on every single purchase!
+  - Bridge: Introducing Namshi! Your ultimate fashion marketplace where style meets savings. Get those trending looks, effortlessly.
+FAB:
+  - Features: Introducing Namshi! Your ultimate fashion marketplace where style meets savings. Get those trending looks, effortlessly.
+  - Advantages: Explore thousands of diverse styles, discover exclusive brands, and always get more for your money. Plus, earn cashback on every single purchase!
+  - Benefits: Explore thousands of diverse styles, discover exclusive brands, and always get more for your money. Plus, earn cashback on every single purchase!
+StoryBrand:
+  - Hero: The Fashion-Forward Explorer
+  - Problem: It's a challenge to keep your style game strong and discover exciting new brands when costs add up and options feel limited, right?
+  - Guide: Namshi
+  - Plan: Introducing Namshi! Your ultimate fashion marketplace where style meets savings. Get those trending looks, effortlessly.
+  - Call To Action: Ready to elevate your wardrobe for less? Sign up for Namshi today and start exploring your next favorite look!
+  - Success: Explore thousands of diverse styles, discover exclusive brands, and always get more for your money. Plus, earn cashback on every single purchase!
+  - Failure Avoided: It's a challenge to keep your style game strong and discover exciting new brands when costs add up and options feel limited, right?
+Hero Journey:
+  - Ordinary World: Style-conscious, Trend aware, Social shopper, Self-expression focused
+  - Call To Adventure: Always on the hunt for fresh fashion, but tired of the high price tags? Dreaming of new, diverse looks without breaking the bank?
+  - Mentor Brand: Namshi
+  - Trials: It's a challenge to keep your style game strong and discover exciting new brands when costs add up and options feel limited, right?
+  - Reward: Explore thousands of diverse styles, discover exclusive brands, and always get more for your money. Plus, earn cashback on every single purchase!
+  - Return With Elixir: Ready to elevate your wardrobe for less? Sign up for Namshi today and start exploring your next favorite look!
+- Social Proof: Join millions of fashion-forward explorers who style their week, their way, with Namshi. Smart fashion, made easy.
+- Scarcity: Limited campaign offer window
+- Authority: fashion credibility via brand story and trust line
+- Trust Signals: Join millions of fashion-forward explorers who style their week, their way, with Namshi. Smart fashion, made easy., Namshi offers customers the opportunity to get fashion looks for less with cashback.
+- Loss Aversion: Without action, viewer stays stuck with: It's a challenge to keep your style game strong and discover exciting new brands when costs add up and options feel limited, right?
+
+------------------------------------------------------------------------------
+8. BRAND VISUAL IDENTITY
+------------------------------------------------------------------------------
+- Primary Colors: #111111, #FFFFFF
+- Typography: primary: Brand sans-serif display, secondary: Clean editorial sans, captions: Bold geometric sans for mobility readability
+- Logo Rules: Use official brand logo on end screen; maintain clear space; never cover presenter face.
+- Logo Placement: End screen centered; optional lower-third watermark reserved; never cover presenter face
+- Icon Style: Minimal line icons matching brand weight
+- Illustration Style: Clean commercial photography-first; minimal illustration
+- Overlay Style: High-contrast captions on soft dark scrim; brand-palette accents only
+- Visual Mood: ✨ Your week
+- Graphic Style: Clean commercial overlays, high contrast text on soft scrim
+- Animation Style: Subtle fade / slide-up captions; logo soft-ease end bumper
+- Brand Guidelines: Use only brand palette hex values on overlays, Maintain wardrobe and lighting continuity across scenes, Logo only on end screen unless scripted, Captions respect 10% safe margins, Brand voice traits: ✨ Your week, Styled by @mymannerism 🙌🏻, Confident, Modern, Aspirational, Inclusive
+- Brand Consistency Rules: Use only brand palette hex values on overlays, Maintain wardrobe and lighting continuity across scenes, Logo only on end screen unless scripted, Captions respect 10% safe margins
+
+------------------------------------------------------------------------------
+9. CHARACTER DNA
+------------------------------------------------------------------------------
+- Role: Brand spokesperson / ideal-customer presenter
+- Occupation: Relatable professional
+- Energy: Balanced and engaging
+- Confidence: High, approachable
+- Personality: ✨ Your week, Styled by @mymannerism 🙌🏻, Confident, Modern, Aspirational
+- Speech Style: Enthusiastic, stylish, and engaging, reflecting a vibrant and fashion-conscious lifestyle.
+- Speaking Style: Enthusiastic, stylish, and engaging, reflecting a vibrant and fashion-conscious lifestyle.
+- Lifestyle: Style-conscious, Trend aware, Social shopper, Self-expression focused, Online first, Value-meets-style seeker
+- Body Language: Open and inviting
+- Movement Style: Relaxed yet poised posture, shoulders back.
+- Walking Style: Confident, natural stride, with a slight bounce.
+- Gesture Style: Open, expressive hand gestures to emphasize points, without being overly dramatic.
+- Eye Contact: Primarily direct to camera lens
+- Smile Type: Warm, genuine, and confident smile.
+- Personality Traits: ✨ Your week, Styled by @mymannerism 🙌🏻, Confident, Modern, Aspirational
+
+------------------------------------------------------------------------------
+10. CHARACTER APPEARANCE
+------------------------------------------------------------------------------
+- Height: Approximately 5'9" - 6'1" (175-185 cm), appearing well-proportioned.
+- Weight: Lean to athletic build.
+- Body Type: Mesomorph (athletic).
+- Hair: Short, neatly trimmed dark hair, visible under the head covering.
+- Hair Color: Dark brown/black.
+- Hair Style: Neat, short.
+- Eye Color: Dark brown.
+- Skin Tone: Medium olive skin tone.
+- Face Shape: Oval to slightly square.
+- Beard: Full, neatly trimmed dark beard and mustache.
+- Makeup: None visible, natural look.
+- Nails: Short and clean.
+- Jewelry: None visible, apart from a smartwatch.
+- Watch: Black smartwatch on his left wrist.
+- Bag: Small, black leather or faux-leather crossbody messenger bag with a textured pattern, worn over his right shoulder.
+- Shoes: Dark brown/black open-toe sandals.
+- Dress / Outfit: Traditional Emirati attire: A crisp white thobe (dishdasha) with long sleeves and a stand collar, a white ghutra (headscarf) with a black agal (headband) securely holding it in place.
+- Fabric: Smooth, lightweight white fabric (likely cotton or a blend) for the thobe and ghutra.
+
+------------------------------------------------------------------------------
+11. WARDROBE
+------------------------------------------------------------------------------
+- Primary Outfit: Traditional Emirati attire: A crisp white thobe (dishdasha) with long sleeves and a stand collar, a white ghutra (headscarf) with a black agal (headband) securely holding it in place.
+- Fabric: Smooth, lightweight white fabric (likely cotton or a blend) for the thobe and ghutra.
+- Accessories: jewelry: None visible, apart from a smartwatch., watch: Black smartwatch on his left wrist., bag: Small, black leather or faux-leather crossbody messenger bag with a textured pattern, worn over his right shoulder., shoes: Dark brown/black open-toe sandals.
+- Continuity Rule: Identical wardrobe across all scenes unless a scripted change is explicit.
+
+------------------------------------------------------------------------------
+12. ENVIRONMENT PACKAGE
+------------------------------------------------------------------------------
+- Architecture: Modern, industrial-chic gym space with tall ceilings and large, floor-to-ceiling windows. Exposed concrete pillars and beams are prominent, giving it a raw, urban aesthetic.
+- Room: High-end fitness center / gym with a panoramic city view.
+- Furniture: Several modern treadmills, a weight machine, a stationary bike, and a counter unit with shelves containing bottles, towels, and small decor items. There's also a large circular yoga mat area with individual mats.
+- Plants: Several large, leafy green potted plants (possibly Monstera or similar) adding a touch of natural color and life to the otherwise industrial space.
+- Props: Minimalist decor including a large circular woven mat for yoga/stretching, and a built-in counter with subtle accent lighting on shelves.
+- Weather: Sunny, clear day with bright natural light flooding through the windows, suggesting a warm climate typical of the UAE. The city skyline is visible under clear skies.
+- Season: Current / timeless
+- Time of Day: Warm daylight.
+- Mood: Invigorating, spacious, modern, and serene, with a sense of urban connection due to the city view.
+- Textures: Smooth polished concrete (floor), rough matte concrete (walls/pillars), metal (gym equipment), woven natural fibers (yoga mat), glass (windows), leafy green (plants).
+- Materials: As visible in background image
+
+------------------------------------------------------------------------------
+12B. BACKGROUND ANALYSIS
+------------------------------------------------------------------------------
+- Architecture: Modern, industrial-chic gym space with tall ceilings and large, floor-to-ceiling windows. Exposed concrete pillars and beams are prominent, giving it a raw, urban aesthetic.
+- Room Type: High-end fitness center / gym with a panoramic city view.
+- Perspective: Single-point perspective looking towards the city skyline, with vanishing lines leading out the large windows. The camera is at an eye-level or slightly lower height, looking into the depth of the room.
+- Floor: Smooth, light grey polished concrete floor, reflecting some ambient light.
+- Walls: Rough, matte grey concrete walls and pillars, consistent with an industrial design.
+- Furniture: Several modern treadmills, a weight machine, a stationary bike, and a counter unit with shelves containing bottles, towels, and small decor items. There's also a large circular yoga mat area with individual mats.
+- Plants: Several large, leafy green potted plants (possibly Monstera or similar) adding a touch of natural color and life to the otherwise industrial space.
+- Decor: Minimalist decor including a large circular woven mat for yoga/stretching, and a built-in counter with subtle accent lighting on shelves.
+- Weather: Sunny, clear day with bright natural light flooding through the windows, suggesting a warm climate typical of the UAE. The city skyline is visible under clear skies.
+- Lighting: Predominantly natural daylight from the large windows on the left and center, casting soft, elongated shadows across the floor and equipment. The light is bright but diffused, with a warm color temperature from the sun. Recessed lighting is visible on the counter shelves, providing a subtle warm glow.
+- Mood: Invigorating, spacious, modern, and serene, with a sense of urban connection due to the city view.
+- Textures: Smooth polished concrete (floor), rough matte concrete (walls/pillars), metal (gym equipment), woven natural fibers (yoga mat), glass (windows), leafy green (plants).
+- Materials: As visible in background image
+- Camera Position: Implied camera height is around eye-level, positioned slightly to the right, looking towards the large windows and the city beyond.
+- Negative Space: Significant open floor space in the foreground and center, allowing for character movement and clear visibility of the gym equipment. The high ceiling also contributes to ample vertical negative space.
+
+------------------------------------------------------------------------------
+13. LIGHTING PACKAGE
+------------------------------------------------------------------------------
+- Key Light: Natural daylight from large windows on the left and center, creating soft, elongated shadows to the right.
+- Fill Light: Natural ambient light, bright but not harsh.
+- Back Light: Subtle separation from background when available in plate
+- Practical Lights: Reuse practicals visible in background image only
+- Natural Light: Sunny.
+- Color Temperature: Warm daylight.
+- Shadow Softness: Soft, diffused light with subtle highlights.
+- Contrast Ratio: Medium contrast, allowing for detail in both highlights and shadows, consistent with natural daylight.
+- Reflection: Avoid specular clips on product packaging
+- Continuity Rule: Keep key direction, temperature, and softness identical across all scenes.
+
+------------------------------------------------------------------------------
+14. CAMERA PACKAGE
+------------------------------------------------------------------------------
+- Camera Body: ARRI ALEXA Mini LF
+- Lens: ZEISS Supreme Prime 50mm
+- Focal Length: 50mm (primary), varying with scene.
+- ISO: 400
+- Aperture: f/2.8
+- Shutter: 1/60
+- White Balance: Daylight (5600K) with a slight warm tint
+- FPS: 30
+- Composition: Dynamic compositions utilizing the environment's leading lines and natural frames.
+- Framing: Character often positioned slightly off-center or within the rule of thirds for visual interest.
+- Safe Area: Keep faces, logos, and CTA text inside 10% margins
+- Camera Height: Eye-level to chest-level for natural perspective.
+- Camera Distance: Mix of Medium Shots and Medium Close-Ups.
+- Movement: Subtle, smooth movements (push-ins, gentle tracks) to maintain engagement.
+- Shot Type: Mix of Medium Shots and Medium Close-Ups.
+- Rule of Thirds: True
+- Leading Lines: The architectural lines of the concrete beams, the edges of the windows, and the pattern on the yoga mat can be used to guide the viewer's eye towards the subject or key elements.
+
+------------------------------------------------------------------------------
+15. CINEMATIC LANGUAGE
+------------------------------------------------------------------------------
+- Genre: Commercial brand film
+- Visual Style: Clean, modern, aspirational with a focus on natural light and contemporary aesthetics. Reflects a 'UGC Creator' feel but with professional polish.
+- Film Look: Bright, high-resolution, contemporary commercial with natural color grading.
+- Color Grade: Warm and inviting, enhancing the natural daylight, with slightly desaturated concrete tones to make the character and city view pop. Aligned with a fresh, fashion-forward feel.
+- Contrast: Medium contrast, allowing for detail in both highlights and shadows, consistent with natural daylight.
+- Film Stock: Digital clean, sharp and vibrant.
+- Mood: Energetic, confident, inspiring, and accessible.
+- Transitions: Fast cuts to maintain pace, with occasional soft cross-dissolves for smoother thematic shifts.
+- Pacing: Fast-paced and dynamic, suitable for Instagram Reels, keeping the viewer engaged.
+
+------------------------------------------------------------------------------
+16. SCENE CONTINUITY
+------------------------------------------------------------------------------
+- Character Position: Keep subject framed consistently relative to background vanishing lines
+- Background Continuity: Reuse the same uploaded background plate across all scenes
+- Wardrobe Continuity: Identical wardrobe across all scenes unless a scripted change is explicit.
+- Product Continuity: Same hero product SKU, orientation, and packaging finish throughout
+- Lighting Continuity: Keep key direction, temperature, and softness identical across all scenes.
+- Camera Continuity: Stay within declared lens kit and white balance; avoid unexplained jump cuts in exposure
+- Weather Continuity: Lock weather/atmosphere: Sunny, clear day with bright natural light flooding through the windows, suggesting a warm climate typical of the UAE. The city skyline is visible under clear skies.
+- Time Continuity: Lock time of day: Warm daylight.
+
+------------------------------------------------------------------------------
+17. MOTION PACKAGE
+------------------------------------------------------------------------------
+- Body Motion: Relaxed yet poised posture, shoulders back.
+- Head Motion: Smooth, purposeful head turns to engage with the environment or camera.
+- Eye Motion: Direct eye contact with the camera when speaking to the audience, otherwise natural glances around the environment.
+- Hair Motion: Subtle natural hair movement; no wind unless in plate
+- Fabric Motion: Soft fabric response to gesture only
+- Walking Speed: Confident, natural stride, with a slight bounce.
+- Breathing: Subtle, steady breathing.
+- Blinking: Natural, subtle blink rate.
+- Idle Animation: Micro-movements to avoid robotic stillness
+- Talking: Clear, enthusiastic, and engaging delivery.
+- Hand Gestures: Open, expressive hand gestures to emphasize points, without being overly dramatic.
+- Smile: Warm, genuine, and confident smile.
+
+------------------------------------------------------------------------------
+18. PRODUCT INTERACTION
+------------------------------------------------------------------------------
+- Holding: Implied interaction with a phone (not visible, but suggested by smartwatch) as if browsing Namshi.
+- Showing: Subtle gestures towards his own outfit or implied screen as if showcasing fashion options.
+- Opening: N/A
+- Using: Implied 'using' of the Namshi app on a phone/smartwatch.
+- Rotating: Subtle body turns to show the full outfit or present himself.
+- Picking: N/A
+- Pointing: Pointing to implied features or benefits on screen, or gesturing broadly to 'thousands of styles'.
+- Demonstrating: Demonstrating confidence and style through his presence and actions.
+
+------------------------------------------------------------------------------
+19. FULL COMMERCIAL SCRIPT (MARKETING COPY)
+------------------------------------------------------------------------------
+HOOK: Always on the hunt for fresh fashion, but tired of the high price tags? Dreaming of new, diverse looks without breaking the bank?
+
+PROBLEM: It's a challenge to keep your style game strong and discover exciting new brands when costs add up and options feel limited, right?
+
+SOLUTION: Introducing Namshi! Your ultimate fashion marketplace where style meets savings. Get those trending looks, effortlessly.
+
+BENEFITS: Explore thousands of diverse styles, discover exclusive brands, and always get more for your money. Plus, earn cashback on every single purchase!
+
+TRUST: Join millions of fashion-forward explorers who style their week, their way, with Namshi. Smart fashion, made easy.
+
+CTA: Ready to elevate your wardrobe for less? Sign up for Namshi today and start exploring your next favorite look!
+
+TIMED VOICEOVER SECTIONS:
+  [Hook | 5s] Always on the hunt for fresh fashion, but tired of the high price tags? Dreaming of new, diverse looks without breaking the bank?
+  [Problem | 5s] It's a challenge to keep your style game strong and discover exciting new brands when costs add up and options feel limited, right?
+  [Solution | 5s] Introducing Namshi! Your ultimate fashion marketplace where style meets savings. Get those trending looks, effortlessly.
+  [Benefits | 5s] Explore thousands of diverse styles, discover exclusive brands, and always get more for your money. Plus, earn cashback on every single purchase!
+  [Trust | 5s] Join millions of fashion-forward explorers who style their week, their way, with Namshi. Smart fashion, made easy.
+  [CTA | 5s] Ready to elevate your wardrobe for less? Sign up for Namshi today and start exploring your next favorite look!
+
+------------------------------------------------------------------------------
+20. VOICE PACKAGE
+------------------------------------------------------------------------------
+- Voice Name: Fatima (AE Female - Professional)
+- Voice ID: en-AE-FatimaNeural
+- Gender: female
+- Language: English
+- Accent: Middle Eastern Accented English
+- Emotion / Style: Enthusiastic, stylish, and engaging, reflecting a vibrant and fashion-conscious lifestyle.
+- Pitch: 0
+- Speed: 1.0
+- Energy: Balanced and engaging
+- Pauses: Natural commas and CTA breaths
+- Pronunciation: Clear brand and product names
+
+------------------------------------------------------------------------------
+21. AUDIO PACKAGE
+------------------------------------------------------------------------------
+- Voice: voice_name: Fatima (AE Female - Professional), voice_id: en-AE-FatimaNeural, gender: female, language: English, accent: Middle Eastern Accented English, emotion: Enthusiastic, stylish, and engaging, reflecting a vibrant and fashion-conscious lifestyle., pitch: 0, speed: 1.0, energy: Balanced and engaging, pauses: Natural commas and CTA breaths, pronunciation: Clear brand and product names, profile: {'voice_id': 'en-AE-FatimaNeural', 'voice_name': 'Fatima (AE Female - Professional)', 'language': 'English', 'accent': 'Middle Eastern Accented English', 'gender': 'female', 'style': 'Enthusiastic, stylish, and engaging, reflecting a vibrant and fashion-conscious lifestyle.'}
+- Music: Upbeat, trendy, modern pop or electronic music with a positive, driving beat.
+- Background Music: Upbeat, trendy, modern pop or electronic music with a positive, driving beat.
+- Ambient: Quiet indoor hum, distant city traffic.
+- Room Tone: Quiet indoor hum, distant city traffic.
+- SFX: {'scene_number': 1, 'sfx': 'Subtle ambient gym hum, distant city sounds.', 'ambience': 'Quiet indoor hum, distant city traffic.'}, {'scene_number': 2, 'sfx': 'Subtle tap sound as he touches his watch.', 'ambience': 'Distant city sounds, light breeze effect (implied through window).'}, {'scene_number': 3, 'sfx': "Subtle 'ding' or 'swoosh' sound effect for the reveal.", 'ambience': 'Light, clean room tone.'}, {'scene_number': 4, 'sfx': "Subtle 'pop' or 'chime' sound effect for 'cashback'.", 'ambience': 'Clean room tone, light energy.'}, {'scene_number': 5, 'sfx': "Subtle 'whoosh' or 'sparkle' for the CTA.", 'ambience': 'Clean, inviting room tone.'}
+- Transitions: Subtle whoosh / soft cut tails only when supporting visual transitions
+- Mix Notes: VO front and center; music ducked under speech; SFX sparse and branded
+- Tempo: Mid-tempo to slightly upbeat.
+- BPM: 110
+- Voice EQ: Broadcast VO: gentle high-shelf, de-ess if needed
+
+------------------------------------------------------------------------------
+22. CAPTION / GRAPHICS PACKAGE
+------------------------------------------------------------------------------
+- Header: Namshi
+- Lower Third: The Fashion-Forward Explorer | Namshi
+- Product Name: Fashion marketplace
+- Benefits Text: Explore thousands of diverse styles, discover exclusive brands, and always get more for your money. Plus, earn cashback on every single purchase!
+- CTA Text: Ready to elevate your wardrobe for less? Sign up for Namshi today and start exploring your next favorite look!
+- End Screen: Namshi · Ready to elevate your wardrobe for less? Sign up for Namshi today and start exploring your next favorite look!
+- Captions Style: Clean commercial overlays, high contrast text on soft scrim
+- Animation Style: Subtle fade / slide-up captions; logo soft-ease end bumper
+
+------------------------------------------------------------------------------
+23. SCENE-BY-SCENE PRODUCTION PACKAGE (5 SCENES / 30s)
+------------------------------------------------------------------------------
+MARKETING TIMELINE (Hook → CTA):
+  0.0–5.0s | Hook: Always on the hunt for fresh fashion, but tired of the high price tags? Dreaming of new, diverse looks without breaking the bank?
+  5.0–10.0s | Problem: It's a challenge to keep your style game strong and discover exciting new brands when costs add up and options feel limited, right?
+  10.0–15.0s | Solution: Introducing Namshi! Your ultimate fashion marketplace where style meets savings. Get those trending looks, effortlessly.
+  15.0–20.0s | Benefits: Explore thousands of diverse styles, discover exclusive brands, and always get more for your money. Plus, earn cashback on every single purchase!
+  20.0–25.0s | Trust: Join millions of fashion-forward explorers who style their week, their way, with Namshi. Smart fashion, made easy.
+  25.0–30.0s | CTA: Ready to elevate your wardrobe for less? Sign up for Namshi today and start exploring your next favorite look!
+
+SCENE TIMELINE:
+  Scene 1: 0.0s–6.0s (6.0s) — Hook - capture user attention with pain point.
+  Scene 2: 6.0s–12.0s (6.0s) — Problem - elaborate on the challenge.
+  Scene 3: 12.0s–18.0s (6.0s) — Solution - introduce Namshi.
+  Scene 4: 18.0s–24.0s (6.0s) — Benefits - highlight key advantages.
+  Scene 5: 24.0s–30.0s (6.0s) — Trust & CTA - call to action.
+
+**********************************************************************
+SCENE 1 — Hook - capture user attention with pain point.
+**********************************************************************
+Timing: 0.0s → 6.0s (6.0s)
+Location: Modern gym with city view, main floor near the windows.
+Transition: Cut
+
+CAMERA:
+  Type: Steadicam
+  Lens: 50mm prime
+  Distance: Medium Shot
+  Movement: Tracking left to right, subtly pushing in towards the character.
+  Framing: Character slightly off-center, moving into the frame from the left.
+  Angle: Eye-level
+  Focus: Shallow depth of field, sharp on the character, soft background bokeh.
+
+LIGHTING:
+  Direction: Natural daylight from large windows on the left and center, creating soft, elongated shadows to the right.
+  Temperature: Warm daylight.
+  Softness: Soft, diffused light with subtle highlights.
+  Intensity: Natural ambient light, bright but not harsh.
+  Weather: Sunny.
+
+ENVIRONMENT:
+  Architecture: Modern industrial gym with concrete pillars and large windows.
+  Furniture: Gym equipment (treadmills, weights) partially visible in the mid-ground.
+  Decor: Green plants visible in the foreground and mid-ground.
+
+CHARACTER:
+  Action: The avatar walks casually and thoughtfully from left to right across the frame, looking around with a subtle expression of contemplation or slight frustration.
+  Gestures: One hand gently touches his bag strap, a slight head tilt as if pondering.
+  Expression: Thoughtful, slightly pensive.
+  Smile: Subtle
+  Eye Contact: Glancing around the environment, not directly at the camera.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "Always on the hunt for fresh fashion, but tired of the high price tags? Dreaming of new, diverse looks without breaking the bank?"
+
+MUSIC / SFX:
+  Music: Upbeat, trendy pop music begins softly, building slightly.
+  SFX: Subtle ambient gym hum, distant city sounds.
+  Ambience: Quiet indoor hum, distant city traffic.
+
+ON-SCREEN TEXT:
+  Captions: "Always on the hunt for fresh fashion, but tired of the high price tags?"
+
+GENERATIVE VIDEO PROMPT:
+  A Steadicam Medium Shot shot on a 50mm prime lens, Tracking left to right, subtly pushing in towards the character. movement, Character slightly off-center, moving into the frame from the left. framing. Environment: Modern industrial gym with concrete pillars and large windows.. Lighting: Natural daylight from large windows on the left and center, creating soft, elongated shadows to the right., Warm daylight.. Presenter: The avatar walks casually and thoughtfully from left to right across the frame, looking around with a subtle expression of contemplation or slight frustration.; expression: Thoughtful, slightly pensive..
+
+**********************************************************************
+SCENE 2 — Problem - elaborate on the challenge.
+**********************************************************************
+Timing: 6.0s → 12.0s (6.0s)
+Location: Modern gym with city view, near the large windows.
+Transition: Cut
+
+CAMERA:
+  Type: Static shot
+  Lens: 35mm prime
+  Distance: Medium Wide Shot
+  Movement: Static, holding the frame.
+  Framing: Character centered, with the city skyline prominently visible through the windows.
+  Angle: Eye-level
+  Focus: Sharp on the character, with the city view in clear focus in the background to emphasize the 'world' he's looking at.
+
+LIGHTING:
+  Direction: Natural daylight from windows, character slightly backlit but well-lit by ambient bounce.
+  Temperature: Warm daylight.
+  Softness: Soft, diffused light.
+  Intensity: Bright ambient light.
+  Weather: Sunny.
+
+ENVIRONMENT:
+  Architecture: Modern industrial gym, large windows showcasing Dubai skyline.
+  Furniture: Treadmills and other gym equipment visible in the mid-ground.
+  Decor: Green plants framing the lower part of the window.
+
+CHARACTER:
+  Action: The avatar pauses, turning slightly towards the large windows, looking out at the city skyline with a slight sigh or a thoughtful, slightly frustrated expression. He might tap his smartwatch briefly.
+  Gestures: Hand rests casually on his bag, subtle tap on his smartwatch with the other hand.
+  Expression: Concerned, searching, slightly limited.
+  Smile: No
+  Eye Contact: Looking out the window, not at the camera.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "It's a challenge to keep your style game strong and discover exciting new brands when costs add up and options feel limited, right?"
+
+MUSIC / SFX:
+  Music: Music continues, slightly more reflective.
+  SFX: Subtle tap sound as he touches his watch.
+  Ambience: Distant city sounds, light breeze effect (implied through window).
+
+ON-SCREEN TEXT:
+  Captions: "It's a challenge to keep your style game strong when options feel limited."
+  Headlines: "High Prices? Limited Options?"
+
+GENERATIVE VIDEO PROMPT:
+  A Static shot Medium Wide Shot shot on a 35mm prime lens, Static, holding the frame. movement, Character centered, with the city skyline prominently visible through the windows. framing. Environment: Modern industrial gym, large windows showcasing Dubai skyline.. Lighting: Natural daylight from windows, character slightly backlit but well-lit by ambient bounce., Warm daylight.. Presenter: The avatar pauses, turning slightly towards the large windows, looking out at the city skyline with a slight sigh or a thoughtful, slightly frustrated expression. He might tap his smartwatch briefly.; expression: Concerned, searching, slightly limited..
+
+**********************************************************************
+SCENE 3 — Solution - introduce Namshi.
+**********************************************************************
+Timing: 12.0s → 18.0s (6.0s)
+Location: Modern gym, main floor, facing towards the interior of the gym.
+Transition: Cut
+
+CAMERA:
+  Type: Tripod / Static
+  Lens: 85mm portrait lens
+  Distance: Medium Shot
+  Movement: Subtle, slow push-in.
+  Framing: Character centered, upper body visible.
+  Angle: Eye-level
+  Focus: Shallow depth of field, sharp on the character's face, soft background.
+
+LIGHTING:
+  Direction: Key light from the front-left (implied by turning towards the room), soft fill from the right. Consistent with natural light sources within the gym.
+  Temperature: Warm daylight.
+  Softness: Soft diffused light.
+  Intensity: Natural ambient light.
+  Weather: Sunny.
+
+ENVIRONMENT:
+  Architecture: Modern industrial gym, concrete walls and a counter with decor visible in the background.
+  Furniture: Counter with shelves, yoga mat area in the background.
+  Decor: Accent lighting on shelves, plants in the foreground.
+
+CHARACTER:
+  Action: The avatar turns from the window, a confident and inviting smile spreading across his face. He gestures slightly with one hand, palm open, as if presenting a solution.
+  Gestures: Open hand gesture, slight nod of affirmation.
+  Expression: Confident, welcoming, enthusiastic.
+  Smile: Yes
+  Eye Contact: Direct eye contact with the lens.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "Introducing Namshi! Your ultimate fashion marketplace where style meets savings. Get those trending looks, effortlessly."
+
+MUSIC / SFX:
+  Music: Music becomes more upbeat and positive, with a clear melody emerging.
+  SFX: Subtle 'ding' or 'swoosh' sound effect for the reveal.
+  Ambience: Light, clean room tone.
+
+ON-SCREEN TEXT:
+  Captions: "Introducing Namshi! Your ultimate fashion marketplace."
+  Headlines: "Namshi: Style Meets Savings!"
+
+GENERATIVE VIDEO PROMPT:
+  A Tripod / Static Medium Shot shot on a 85mm portrait lens lens, Subtle, slow push-in. movement, Character centered, upper body visible. framing. Environment: Modern industrial gym, concrete walls and a counter with decor visible in the background.. Lighting: Key light from the front-left (implied by turning towards the room), soft fill from the right. Consistent with natural light sources within the gym., Warm daylight.. Presenter: The avatar turns from the window, a confident and inviting smile spreading across his face. He gestures slightly with one hand, palm open, as if presenting a solution.; expression: Confident, welcoming, enthusiastic..
+
+**********************************************************************
+SCENE 4 — Benefits - highlight key advantages.
+**********************************************************************
+Timing: 18.0s → 24.0s (6.0s)
+Location: Modern gym, near the yoga mat area.
+Transition: Cut
+
+CAMERA:
+  Type: Orbit / Steadicam
+  Lens: 50mm prime
+  Distance: Medium Shot
+  Movement: A gentle orbit around the character as he gestures, then a slight push-in.
+  Framing: Character centered, with the circular yoga mat area visible.
+  Angle: Eye-level
+  Focus: Shallow depth of field, sharp on the character, soft background.
+
+LIGHTING:
+  Direction: Natural daylight from windows, consistent with the environment, creating soft, even illumination.
+  Temperature: Warm daylight.
+  Softness: Soft diffused light.
+  Intensity: Natural ambient light.
+  Weather: Sunny.
+
+ENVIRONMENT:
+  Architecture: Modern industrial gym, with the distinctive circular yoga mat area in the background.
+  Furniture: Circular yoga mat area, distant gym equipment.
+  Decor: Green plants in the foreground, creating depth.
+
+CHARACTER:
+  Action: The avatar walks a few steps towards the camera, then turns slightly to gesture broadly with both hands, indicating 'thousands of styles'. He might then tap his smartwatch again, implying 'cashback'.
+  Gestures: Expansive hand gestures, confident stride, subtle smartwatch tap.
+  Expression: Enthusiastic, generous, empowering.
+  Smile: Yes
+  Eye Contact: Briefly to camera, then gestures outwards.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "Explore thousands of diverse styles, discover exclusive brands, and always get more for your money. Plus, earn cashback on every single purchase!"
+
+MUSIC / SFX:
+  Music: Music intensifies slightly, becoming more energetic and positive.
+  SFX: Subtle 'pop' or 'chime' sound effect for 'cashback'.
+  Ambience: Clean room tone, light energy.
+
+ON-SCREEN TEXT:
+  Captions: "Explore thousands of diverse styles, discover exclusive brands."
+  Headlines: "Thousands of Styles. Exclusive Brands. Cashback Rewards!"
+  Product Highlights: Cashback on Every Purchase!
+
+GENERATIVE VIDEO PROMPT:
+  A Orbit / Steadicam Medium Shot shot on a 50mm prime lens, A gentle orbit around the character as he gestures, then a slight push-in. movement, Character centered, with the circular yoga mat area visible. framing. Environment: Modern industrial gym, with the distinctive circular yoga mat area in the background.. Lighting: Natural daylight from windows, consistent with the environment, creating soft, even illumination., Warm daylight.. Presenter: The avatar walks a few steps towards the camera, then turns slightly to gesture broadly with both hands, indicating 'thousands of styles'. He might then tap his smartwatch again, implying 'cashback'.; expression: Enthusiastic, generous, empowering..
+
+**********************************************************************
+SCENE 5 — Trust & CTA - call to action.
+**********************************************************************
+Timing: 24.0s → 30.0s (6.0s)
+Location: Modern gym, main floor, near the counter.
+Transition: Cut
+
+CAMERA:
+  Type: Tripod / Static
+  Lens: 85mm portrait lens
+  Distance: Medium Close-up
+  Movement: Static, holding the frame.
+  Framing: Character framed from chest up, slightly off-center for dynamic composition.
+  Angle: Eye-level
+  Focus: Shallow depth of field, sharp on the character's eyes and face.
+
+LIGHTING:
+  Direction: Natural daylight from windows, with soft fill from the front, ensuring the face is well-lit and appealing.
+  Temperature: Warm daylight.
+  Softness: Soft diffused light, flattering.
+  Intensity: Bright, natural ambient light.
+  Weather: Sunny.
+
+ENVIRONMENT:
+  Architecture: Modern industrial gym, with the counter and shelves providing a clean background.
+  Furniture: Counter with bottles and decor subtly visible in the soft background.
+  Decor: Accent lighting on shelves in the background.
+
+CHARACTER:
+  Action: The avatar stops, turns directly to the camera, maintaining strong eye contact with a warm, inviting, and confident smile. He might make a subtle 'come hither' gesture with one hand or point subtly downwards to an implied 'Sign Up' button.
+  Gestures: Direct, inviting hand gesture, confident posture.
+  Expression: Confident, friendly, inspiring, inviting.
+  Smile: Yes
+  Eye Contact: Direct eye contact with the lens.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "Join millions of fashion-forward explorers who style their week, their way, with Namshi. Smart fashion, made easy. Ready to elevate your wardrobe for less? Sign up for Namshi today and start exploring your next favorite look!"
+
+MUSIC / SFX:
+  Music: Music swells slightly, then fades out with a positive, conclusive tone.
+  SFX: Subtle 'whoosh' or 'sparkle' for the CTA.
+  Ambience: Clean, inviting room tone.
+
+ON-SCREEN TEXT:
+  Captions: ""
+
+GENERATIVE VIDEO PROMPT:
+  A Tripod / Static Medium Close-up shot on a 85mm portrait lens lens, Static, holding the frame. movement, Character framed from chest up, slightly off-center for dynamic composition. framing. Environment: Modern industrial gym, with the counter and shelves providing a clean background.. Lighting: Natural daylight from windows, with soft fill from the front, ensuring the face is well-lit and appealing., Warm daylight.. Presenter: The avatar stops, turns directly to the camera, maintaining strong eye contact with a warm, inviting, and confident smile. He might make a subtle 'come hither' gesture with one hand or point subtly downwards to an implied 'Sign Up' button.; expression: Confident, friendly, inspiring, inviting..
+
+------------------------------------------------------------------------------
+24. ENDING / CALL TO ACTION
+------------------------------------------------------------------------------
+- End Screen: Namshi · Ready to elevate your wardrobe for less? Sign up for Namshi today and start exploring your next favorite look!
+- CTA Text: Ready to elevate your wardrobe for less? Sign up for Namshi today and start exploring your next favorite look!
+
+
+------------------------------------------------------------------------------
+25. RENDERING SETTINGS
+------------------------------------------------------------------------------
+- Platform: Instagram Reels
+- Resolution: 1080x1920
+- FPS: 30
+- Aspect Ratio: 9:16
+- Codec: H.264 High / H.265 optional for archive
+- HDR: False
+- Bitrate: 8–15 Mbps for 1080p delivery
+- Output Format: mp4
+- Compression: H.264 high profile
+- Duration: 30
+
+------------------------------------------------------------------------------
+26. PLATFORM OPTIMIZATION
+------------------------------------------------------------------------------
+- Instagram: aspect=9:16; length=15–30s preferred; notes=Captions on; first 3s hook critical
+- Youtube: aspect=16:9 or 9:16 Shorts; length=30s+ ok; notes=End screen + cards
+- Tiktok: aspect=9:16; length=15–30s; notes=Native feel, fast hook
+- Facebook: aspect=1:1 or 9:16; length=15–30s; notes=Captions mandatory; silent-autoplay
+- Linkedin: aspect=1:1 or 16:9; length=15–30s; notes=Professional tone; soft CTA
+- Pinterest: aspect=9:16 or 2:3; length=15–30s; notes=Lifestyle stills energy
+- Website: aspect=9:16; length=30s; notes=Hero banner / PDP embed
+- Heygen: aspect=9:16; length=30s; notes=talking_photo + image background payload
+- Primary Platform: Instagram Reels
+
+------------------------------------------------------------------------------
+27. PROVIDER SETTINGS
+------------------------------------------------------------------------------
+- heygen: FILLED
+- gemini_video: STUB (reserved)
+- veo: STUB (reserved)
+- runway: STUB (reserved)
+- kling: STUB (reserved)
+- pika: STUB (reserved)
+- luma: STUB (reserved)
+  HeyGen avatar: history:716ec400743b:avatar
+  HeyGen voice: en-AE-FatimaNeural
+  HeyGen resolution: 1080x1920
+  HeyGen scenes: 5
+
+------------------------------------------------------------------------------
+28. AI PROMPT PACKAGE
+------------------------------------------------------------------------------
+MASTER PROMPT:
+  Create a 30s 9:16 commercial for Namshi. Objective: Sales & Conversions. USP: Namshi offers customers the opportunity to get fashion looks for less with cashback.. Presenter matching The Fashion-Forward Explorer. Visual style: Clean, modern, aspirational with a focus on natural light and contemporary aesthetics. Reflects a 'UGC Creator' feel but with professional polish.. End with CTA: Ready to elevate your wardrobe for less? Sign up for Namshi today and start exploring your next favorite look!.
+
+NEGATIVE PROMPT:
+  Do not change wardrobe mid-video; do not invent new background architecture; no distorted hands/faces; no watermark; no competing logos; no oversaturated grade; no text overlapping face; no inconsistent lighting direction.
+
+CAMERA PROMPT: ARRI ALEXA Mini LF, ZEISS Supreme Prime 50mm, ISO 400, f/2.8, shutter 1/60, WB Daylight (5600K) with a slight warm tint, 30fps, Dynamic compositions utilizing the environment's leading lines and natural frames.
+LIGHTING PROMPT: Key: Natural daylight from large windows on the left and center, creating soft, elongated shadows to the right.; Fill: Natural ambient light, bright but not harsh.; Temp: Warm daylight.; Softness: Soft, diffused light with subtle highlights.
+MOTION PROMPT: Body: Relaxed yet poised posture, shoulders back.; Head: Smooth, purposeful head turns to engage with the environment or camera.; Eyes: Direct eye contact with the camera when speaking to the audience, otherwise natural glances around the environment.; Idle: Micro-movements to avoid robotic stillness
+VOICE PROMPT: Fatima (AE Female - Professional) (female, Middle Eastern Accented English), style: Enthusiastic, stylish, and engaging, reflecting a vibrant and fashion-conscious lifestyle., speed 1.0, energy Balanced and engaging
+BACKGROUND PROMPT: Modern, industrial-chic gym space with tall ceilings and large, floor-to-ceiling windows. Exposed concrete pillars and beams are prominent, giving it a raw, urban aesthetic., High-end fitness center / gym with a panoramic city view., Several modern treadmills, a weight machine, a stationary bike, and a counter unit with shelves containing bottles, towels, and small decor items. There's also a large circular yoga mat area with individual mats., Invigorating, spacious, modern, and serene, with a sense of urban connection due to the city view., Sunny, clear day with bright natural light flooding through the windows, suggesting a warm climate typical of the UAE. The city skyline is visible under clear skies., Warm daylight.
+
+SCENE PROMPTS:
+  Scene 1: Medium Shot Steadicam on 50mm prime, Tracking left to right, subtly pushing in towards the character., Warm daylight. light from Natural daylight from large windows on the left and center, creating soft, elongated shadows to the right.. Presenter The avatar walks casually and thoughtfully from left to right across the frame, looking around with a subtle expression of contemplation or slight frustration., Thoughtful, slightly pensive., in Modern industrial gym with concrete pillars and large windows..
+  Scene 2: Medium Wide Shot Static shot on 35mm prime, Static, holding the frame., Warm daylight. light from Natural daylight from windows, character slightly backlit but well-lit by ambient bounce.. Presenter The avatar pauses, turning slightly towards the large windows, looking out at the city skyline with a slight sigh or a thoughtful, slightly frustrated expression. He might tap his smartwatch briefly., Concerned, searching, slightly limited., in Modern industrial gym, large windows showcasing Dubai skyline..
+  Scene 3: Medium Shot Tripod / Static on 85mm portrait lens, Subtle, slow push-in., Warm daylight. light from Key light from the front-left (implied by turning towards the room), soft fill from the right. Consistent with natural light sources within the gym.. Presenter The avatar turns from the window, a confident and inviting smile spreading across his face. He gestures slightly with one hand, palm open, as if presenting a solution., Confident, welcoming, enthusiastic., in Modern industrial gym, concrete walls and a counter with decor visible in the background..
+  Scene 4: Medium Shot Orbit / Steadicam on 50mm prime, A gentle orbit around the character as he gestures, then a slight push-in., Warm daylight. light from Natural daylight from windows, consistent with the environment, creating soft, even illumination.. Presenter The avatar walks a few steps towards the camera, then turns slightly to gesture broadly with both hands, indicating 'thousands of styles'. He might then tap his smartwatch again, implying 'cashback'., Enthusiastic, generous, empowering., in Modern industrial gym, with the distinctive circular yoga mat area in the background..
+  Scene 5: Medium Close-up Tripod / Static on 85mm portrait lens, Static, holding the frame., Warm daylight. light from Natural daylight from windows, with soft fill from the front, ensuring the face is well-lit and appealing.. Presenter The avatar stops, turns directly to the camera, maintaining strong eye contact with a warm, inviting, and confident smile. He might make a subtle 'come hither' gesture with one hand or point subtly downwards to an implied 'Sign Up' button., Confident, friendly, inspiring, inviting., in Modern industrial gym, with the counter and shelves providing a clean background..
+
+------------------------------------------------------------------------------
+29. VALIDATION REPORT
+------------------------------------------------------------------------------
+- Passed: True
+- Summary: All critical quality checks passed (score 96/100)
+- Overall Score: 96/100
+  [PASS] cta_present: CTA text is present
+  [PASS] scenes_count: Expected 5 scenes, found 5
+  [PASS] duration_correct: Scene durations sum to 30.0s (target 30s)
+  [PASS] length: Length check 30s vs 30s
+  [PASS] platform_compatible: Platform=Instagram Reels, aspect=9:16
+  [PASS] brand_match: Brand 'Namshi' consistent across sections
+  [PASS] brand_consistency: Brand consistency alias
+  [PASS] persona_match: Persona 'The Fashion-Forward Explorer' consistent
+  [PASS] persona_consistency: Persona consistency alias
+  [PASS] dialogue_match: Every scene has dialogue or voiceover
+  [PASS] dialogue_consistency: Dialogue continuity alias
+  [PASS] grammar: Core marketing copy blocks present and non-trivial
+  [PASS] camera_match: All scenes include camera specs
+  [PASS] camera_continuity: Camera continuity alias
+  [PASS] scene_match: Scenes have purposes defined
+  [WARN] lighting_continuity: Lighting gaps=[] unique_directions=['natural daylight from windows, character slightly backlit but well-lit by ambient bounce.', 'natural daylight from windows, consistent with the environment, creating soft, even illumination.', 'key light from the front-left (implied by turning towards the room), soft fill from the right. consistent with natural light sources within the gym.', 'natural daylight from windows, with soft fill from the front, ensuring the face is well-lit and appealing.', 'natural daylight from large windows on the left and center, creating soft, elongated shadows to the right.']
+  [PASS] clothing_continuity: Wardrobe continuity rule and appearance defined
+  [PASS] background_continuity: Background analysis and per-scene environment present
+  [PASS] product_consistency: Products section present
+  [PASS] creative_strategy: Creative strategy defined
+  [PASS] prompt_quality: Prompt package master + negative prompts present
+  [PASS] character_dna: Character DNA present
+  [PASS] scene_continuity: Scene continuity rules present
+
+------------------------------------------------------------------------------
+30. ASSET MANIFEST
+------------------------------------------------------------------------------
+- Avatar: history:716ec400743b:avatar
+- Background: history:716ec400743b:background
+- Logo: brand:Namshi:logo
+- Product Images: Fashion marketplace
+- Icons: brand icon set (minimal line)
+- Music: Upbeat, trendy, modern pop or electronic music with a positive, driving beat.
+- Voice: en-AE-FatimaNeural
+- Fonts: primary: Brand sans-serif display, secondary: Clean editorial sans, captions: Bold geometric sans for mobility readability
+- Animations: caption fade / logo bumper
+
+------------------------------------------------------------------------------
+31. ANALYTICS METADATA
+------------------------------------------------------------------------------
+- Campaign ID: 716ec400743b
+- Version: 2.0.0
+- Generation Time: 2026-07-16T09:19:17.114615+00:00
+- LLM Used: gemini-2.5-flash
+- Prompt Version: creative_package.v3
+- Model Version: gemini-2.5-flash
+- Language: English
+- Country: United Arab Emirates
+- Created By: ADNOVA Creative Director Pipeline
+- KPI: Sales & Conversions
+
+------------------------------------------------------------------------------
+32. FUTURE EXPANSION (RESERVED)
+------------------------------------------------------------------------------
+- Lip Sync: Planned — provider-specific lip sync pass
+- Subtitles: Planned — auto SRT/VTT export
+- Translations: Planned — multi-language package fork
+- A/B Variants: Planned — hook/CTA variants
+- Multiple Presenters: Planned — multi-avatar cutdowns
+- Interactive Video: Planned — clickable CTA layers
+- Localization: Planned — region currency/legal overlays
+- Dynamic CTA: Planned — feed-driven CTA swap
+
+------------------------------------------------------------------------------
+33. DIRECTOR NOTES
+------------------------------------------------------------------------------
+Produce a complete 30-second commercial for Namshi on Instagram Reels, aspect 9:16. Lock wardrobe, lighting direction, and background architecture. Deliver presenter DNA for The Fashion-Forward Explorer with voice Fatima (AE Female - Professional). Hero product: Fashion marketplace. End on logo + CTA: "Ready to elevate your wardrobe for less? Sign up for Namshi today and start exploring your next favorite look!".
+
+==============================================================================
+END OF MASTER COMMERCIAL VIDEO GENERATION SCRIPT
+==============================================================================

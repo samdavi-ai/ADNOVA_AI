@@ -1,0 +1,847 @@
+==============================================================================
+MASTER COMMERCIAL VIDEO GENERATION SCRIPT
+A–Z Complete Production Bible (Single Source Document)
+==============================================================================
+
+TITLE: Glossier — Promote Glossier Beauty / skincare collection and drive conversions
+PACKAGE ID: pkg_b1b46e255c60
+SCHEMA: creative_package.v3
+CREATED: 2026-07-16T09:12:59.475975+00:00
+VERSION: 2.0.0
+AGENCY: ADNOVA
+LANGUAGE: English | COUNTRY: United Kingdom | REGION: 
+
+------------------------------------------------------------------------------
+0. CREATIVE BRIEF
+------------------------------------------------------------------------------
+- Campaign Objective: Sales & Conversions
+- Primary Message: Discover Glossier's new beauty collection. Good routines start here with products inspired by real people.
+- Secondary Message: Achieve that refined, confident glow effortlessly. Our essentials are designed for effective results, perfectly complementing your dynamic life.
+- Key Takeaway: Discover Glossier's new beauty collection. Good routines start here with products inspired by real people.
+- Target Emotion: Desire + confidence after the brand solution
+- Brand Promise: Glossier offers a beauty/skincare collection, positioning itself as the exclusive
+- Success KPI: Sales & Conversions lift within campaign window
+- Video Goal: Promote Glossier Beauty / skincare collection and drive conversions
+
+------------------------------------------------------------------------------
+1. PROJECT METADATA
+------------------------------------------------------------------------------
+- Project Name: Glossier — Promote Glossier Beauty / skincare collection and drive conversions
+- Project ID: pkg_b1b46e255c60
+- Brand: Glossier
+- Campaign ID: 795d132d6ae7
+- Client: Glossier
+- Campaign Owner: ADNOVA Creative Director
+- Timezone: UTC
+- Schema: creative_package.v3
+
+------------------------------------------------------------------------------
+2. CAMPAIGN & PLATFORM SPECIFICATIONS
+------------------------------------------------------------------------------
+- Campaign Goal: Promote Glossier Beauty / skincare collection and drive conversions
+- Campaign Type: Product Showcase
+- Marketing Objective: Sales & Conversions
+- Visual Style: modern ecommerce
+- Target Platform: Instagram Reels
+- Duration: 30 seconds
+- Aspect Ratio: 9:16
+- Resolution: 1080x1920
+- FPS: 30
+- Codec: H.264 High / H.265 optional for archive
+- HDR: False
+- Color Space: Rec.709
+- Bitrate: 8–15 Mbps for 1080p delivery
+- Output Format: mp4
+- Compression: H.264 high profile
+- Safe Area: Keep critical text within 10% margins
+- CTA: Learn More
+
+------------------------------------------------------------------------------
+3. BRAND INTELLIGENCE
+------------------------------------------------------------------------------
+- Brand Name: Glossier
+- Industry: skincare
+- USP: Glossier offers a beauty/skincare collection, positioning itself as the exclusive
+- Personality: Share your Glossier You story, Professional, Friendly, Confident
+- Tone: Professional
+- Brand Voice: Share your Glossier You story, Professional, Friendly, Confident, Modern, Approachable
+- Colors: #000000, #ffffff, #9d2235, #c8102e, #ef426f, #e3785e, #f09491, #8d3f2b
+- Logo Rules: Use official brand logo on end screen; maintain clear space; never cover presenter face.
+
+------------------------------------------------------------------------------
+4. PRODUCT INTELLIGENCE
+------------------------------------------------------------------------------
+
+PRODUCT 1 (HERO)
+- Product Name: Beauty / skincare collection
+- SKU: Glossier-HERO-001
+- Category: skincare
+- Hero Product: True
+- Benefits: Achieve that refined, confident glow effortlessly. Our essentials are designed for effective results, perfectly complementing your dynamic life.
+- Pain Points Solved: Hard to find high-quality skincare that feels worth the price, Too many generic skincare options with little personality, Want premium results without complicated routines
+- Price Position: Accessible premium
+- Visual Priority: Primary — keep product readable in MCU/CU shots
+- Product Placement Rules: Hold or frame product clear of face; do not obscure logo; maintain brand orientation.
+
+------------------------------------------------------------------------------
+5. AUDIENCE INTELLIGENCE
+------------------------------------------------------------------------------
+- Primary Audience: Modern Skincare Enthusiast
+- Age: 25-44
+- Gender: Male
+- Location: United Kingdom
+- Income: Luxury
+- Lifestyle: Fashion-forward, And business-minded, Digitally native, Value conscious, Quality seeking, Research before buy
+- Platforms Used: Instagram Reels
+
+------------------------------------------------------------------------------
+6. PERSONA INTELLIGENCE
+------------------------------------------------------------------------------
+- Name: Modern Skincare Enthusiast
+- Age: 25-44
+- Gender: Male
+- Occupation: Relatable professional
+- Lifestyle: Fashion-forward, And business-minded, Digitally native, Value conscious, Quality seeking, Research before buy
+- Fashion: Grey crew-neck sweater with a subtle 'G' logo on the chest, dark emerald green chino-style trousers.
+- Personality: Share your Glossier You story, Professional, Friendly, Confident, Modern
+- Speech Style: Professional, inviting, and encouraging.
+- Walking Style: Confident, purposeful stride, smooth.
+- Smile Style: Warm, genuine, confident smile, varying from subtle to full.
+- Confidence: High, approachable
+- Energy: Balanced and engaging
+- Expressions: Contemplative, then engaging and confident., Slightly frustrated, questioning, then seeking a solution., Curious, discovering, inviting., Satisfied, confident, radiant., Confident, trustworthy, inviting, and encouraging.
+- Eye Contact: Primarily direct to camera lens
+- Body Language: Open and inviting
+- Accessories: None visible.
+
+------------------------------------------------------------------------------
+6B. CREATIVE STRATEGY
+------------------------------------------------------------------------------
+- Unique Selling Proposition (USP): Glossier offers a beauty/skincare collection, positioning itself as the exclusive
+- Emotional Hook: Modern man, is your skincare routine truly reflecting your sophisticated lifestyle?
+- Emotional Journey: Curiosity → Tension → Relief → Desire → Trust → Action
+- Desired Viewer Action: Ready to elevate? Shop the new beauty essentials exclusively at Glossier.com. Tap 'Learn More' to begin your journey.
+- Success Metric: Sales & Conversions lift within campaign window
+- Brand Promise: Glossier offers a beauty/skincare collection, positioning itself as the exclusive
+
+------------------------------------------------------------------------------
+7. MARKETING PSYCHOLOGY
+------------------------------------------------------------------------------
+- Pain Points:
+
+
+AIDA:
+  - Attention: Modern man, is your skincare routine truly reflecting your sophisticated lifestyle?
+  - Interest: Tired of generic products that just don't keep up? You need essentials that elevate, not complicate.
+  - Desire: Achieve that refined, confident glow effortlessly. Our essentials are designed for effective results, perfectly complementing your dynamic life.
+  - Action: Ready to elevate? Shop the new beauty essentials exclusively at Glossier.com. Tap 'Learn More' to begin your journey.
+PAS:
+  - Problem: Tired of generic products that just don't keep up? You need essentials that elevate, not complicate.
+  - Agitate: Modern man, is your skincare routine truly reflecting your sophisticated lifestyle?
+  - Solve: Discover Glossier's new beauty collection. Good routines start here with products inspired by real people.
+BAB:
+  - Before: Tired of generic products that just don't keep up? You need essentials that elevate, not complicate.
+  - After: Achieve that refined, confident glow effortlessly. Our essentials are designed for effective results, perfectly complementing your dynamic life.
+  - Bridge: Discover Glossier's new beauty collection. Good routines start here with products inspired by real people.
+FAB:
+  - Features: Discover Glossier's new beauty collection. Good routines start here with products inspired by real people.
+  - Advantages: Achieve that refined, confident glow effortlessly. Our essentials are designed for effective results, perfectly complementing your dynamic life.
+  - Benefits: Achieve that refined, confident glow effortlessly. Our essentials are designed for effective results, perfectly complementing your dynamic life.
+StoryBrand:
+  - Hero: Modern Skincare Enthusiast
+  - Problem: Tired of generic products that just don't keep up? You need essentials that elevate, not complicate.
+  - Guide: Glossier
+  - Plan: Discover Glossier's new beauty collection. Good routines start here with products inspired by real people.
+  - Call To Action: Ready to elevate? Shop the new beauty essentials exclusively at Glossier.com. Tap 'Learn More' to begin your journey.
+  - Success: Achieve that refined, confident glow effortlessly. Our essentials are designed for effective results, perfectly complementing your dynamic life.
+  - Failure Avoided: Tired of generic products that just don't keep up? You need essentials that elevate, not complicate.
+Hero Journey:
+  - Ordinary World: Fashion-forward, And business-minded, Digitally native, Value conscious
+  - Call To Adventure: Modern man, is your skincare routine truly reflecting your sophisticated lifestyle?
+  - Mentor Brand: Glossier
+  - Trials: Tired of generic products that just don't keep up? You need essentials that elevate, not complicate.
+  - Reward: Achieve that refined, confident glow effortlessly. Our essentials are designed for effective results, perfectly complementing your dynamic life.
+  - Return With Elixir: Ready to elevate? Shop the new beauty essentials exclusively at Glossier.com. Tap 'Learn More' to begin your journey.
+- Social Proof: Trusted by a global community, Glossier is where discerning individuals find their best routines. Share your Glossier You story.
+- Scarcity: Limited campaign offer window
+- Authority: skincare credibility via brand story and trust line
+- Trust Signals: Trusted by a global community, Glossier is where discerning individuals find their best routines. Share your Glossier You story., Shop The New Beauty Essentials Exclusively At Glossier.com. Good Routines Start Here. Get the Makeup And Skincare Products Inspired By Real People And Their Routines.
+- Loss Aversion: Without action, viewer stays stuck with: Tired of generic products that just don't keep up? You need essentials that elevate, not complicate.
+
+------------------------------------------------------------------------------
+8. BRAND VISUAL IDENTITY
+------------------------------------------------------------------------------
+- Primary Colors: #000000, #ffffff, #9d2235
+- Secondary Colors: #c8102e, #ef426f, #e3785e
+- Accent Colors: #f09491, #8d3f2b
+- Typography: primary: Brand sans-serif display, secondary: Clean editorial sans, captions: Bold geometric sans for mobility readability
+- Logo Rules: Use official brand logo on end screen; maintain clear space; never cover presenter face.
+- Logo Placement: End screen centered; optional lower-third watermark reserved; never cover presenter face
+- Icon Style: Minimal line icons matching brand weight
+- Illustration Style: Clean commercial photography-first; minimal illustration
+- Overlay Style: High-contrast captions on soft dark scrim; brand-palette accents only
+- Visual Mood: modern ecommerce
+- Graphic Style: Clean commercial overlays, high contrast text on soft scrim
+- Animation Style: Subtle fade / slide-up captions; logo soft-ease end bumper
+- Brand Guidelines: Use only brand palette hex values on overlays, Maintain wardrobe and lighting continuity across scenes, Logo only on end screen unless scripted, Captions respect 10% safe margins, Brand voice traits: Share your Glossier You story, Professional, Friendly, Confident, Modern, Approachable
+- Brand Consistency Rules: Use only brand palette hex values on overlays, Maintain wardrobe and lighting continuity across scenes, Logo only on end screen unless scripted, Captions respect 10% safe margins
+
+------------------------------------------------------------------------------
+9. CHARACTER DNA
+------------------------------------------------------------------------------
+- Role: Brand spokesperson / ideal-customer presenter
+- Occupation: Relatable professional
+- Energy: Balanced and engaging
+- Confidence: High, approachable
+- Personality: Share your Glossier You story, Professional, Friendly, Confident, Modern
+- Speech Style: Professional, inviting, and encouraging.
+- Speaking Style: Professional, inviting, and encouraging.
+- Lifestyle: Fashion-forward, And business-minded, Digitally native, Value conscious, Quality seeking, Research before buy
+- Body Language: Open and inviting
+- Movement Style: Relaxed yet poised, good posture, natural weight shift.
+- Walking Style: Confident, purposeful stride, smooth.
+- Gesture Style: Minimal, expressive hand gestures to emphasize points or interact with products. Avoid excessive or distracting movements.
+- Eye Contact: Primarily direct to camera lens
+- Smile Type: Warm, genuine, confident smile, varying from subtle to full.
+- Personality Traits: Share your Glossier You story, Professional, Friendly, Confident, Modern
+
+------------------------------------------------------------------------------
+10. CHARACTER APPEARANCE
+------------------------------------------------------------------------------
+- Height: Approximately 5'10" - 6'0"
+- Weight: Athletic to lean build
+- Body Type: Mesomorph
+- Hair: Short, neatly styled dark hair, slightly textured on top.
+- Hair Color: Dark brown / Black
+- Hair Style: Modern, short, swept back from the forehead.
+- Eye Color: Dark brown
+- Skin Tone: Medium olive skin tone.
+- Face Shape: Oval to square with a defined jawline.
+- Beard: Short, well-groomed beard and mustache.
+- Makeup: Natural, no visible makeup.
+- Nails: Clean, short, unpolished.
+- Jewelry: None visible.
+- Watch: Dark-faced, possibly smart or minimalist design, on the left wrist.
+- Bag: None visible.
+- Shoes: White sneakers with black stripes on the sides and black soles.
+- Dress / Outfit: Grey crew-neck sweater with a subtle 'G' logo on the chest, dark emerald green chino-style trousers.
+- Fabric: Soft knit for the sweater, crisp cotton blend for the trousers.
+- Brand Color Alignment: #000000, #ffffff, #9d2235, #c8102e, #ef426f, #e3785e, #f09491, #8d3f2b
+
+------------------------------------------------------------------------------
+11. WARDROBE
+------------------------------------------------------------------------------
+- Primary Outfit: Grey crew-neck sweater with a subtle 'G' logo on the chest, dark emerald green chino-style trousers.
+- Fabric: Soft knit for the sweater, crisp cotton blend for the trousers.
+- Accessories: jewelry: None visible., watch: Dark-faced, possibly smart or minimalist design, on the left wrist., bag: None visible., shoes: White sneakers with black stripes on the sides and black soles.
+- Color Alignment: #000000, #ffffff, #9d2235, #c8102e, #ef426f, #e3785e, #f09491, #8d3f2b
+- Continuity Rule: Identical wardrobe across all scenes unless a scripted change is explicit.
+
+------------------------------------------------------------------------------
+12. ENVIRONMENT PACKAGE
+------------------------------------------------------------------------------
+- Architecture: Modern minimalist bathroom with clean lines and a functional design.
+- Room: Bathroom / Vanity Area
+- Furniture: Floating light wood vanity cabinet with three drawers/doors, a white marble countertop with two integrated sinks, and a matching light wood floating shelf below the vanity.
+- Plants: None visible.
+- Props: Large circular black-framed mirror centered above the vanity, black wall-mounted faucets, various skincare/beauty product bottles (green, white, red caps) on the counter, and neatly folded towels (grey, green) on the lower shelf.
+- Weather: Bright, clear daylight implied by the soft, strong light from the large window.
+- Season: Current / timeless
+- Time of Day: Daylight, slightly warm.
+- Mood: Clean, serene, sophisticated, and inviting.
+- Textures: Smooth wall plaster, polished marble, natural wood grain, ceramic tiles, glass bottles, soft cotton towels.
+- Materials: As visible in background image
+
+------------------------------------------------------------------------------
+12B. BACKGROUND ANALYSIS
+------------------------------------------------------------------------------
+- Architecture: Modern minimalist bathroom with clean lines and a functional design.
+- Room Type: Bathroom / Vanity Area
+- Perspective: Straight-on medium shot, with a slight leftward bias towards the window, creating depth from the side wall.
+- Floor: Light grey/beige large format tile flooring.
+- Walls: Light beige/off-white textured plaster or concrete-effect walls.
+- Furniture: Floating light wood vanity cabinet with three drawers/doors, a white marble countertop with two integrated sinks, and a matching light wood floating shelf below the vanity.
+- Plants: None visible.
+- Decor: Large circular black-framed mirror centered above the vanity, black wall-mounted faucets, various skincare/beauty product bottles (green, white, red caps) on the counter, and neatly folded towels (grey, green) on the lower shelf.
+- Weather: Bright, clear daylight implied by the soft, strong light from the large window.
+- Lighting: Soft, diffused natural light primarily from a large window on the left side of the frame, creating gentle shadows and an evenly lit, fresh ambiance. The light source is broad and high.
+- Mood: Clean, serene, sophisticated, and inviting.
+- Textures: Smooth wall plaster, polished marble, natural wood grain, ceramic tiles, glass bottles, soft cotton towels.
+- Materials: As visible in background image
+- Camera Position: Eye-level with the vanity countertop, slightly lower than the mirror's center.
+- Negative Space: Ample open space in the foreground and center for the subject, with the vanity and mirror serving as a clean, structured background.
+
+------------------------------------------------------------------------------
+13. LIGHTING PACKAGE
+------------------------------------------------------------------------------
+- Key Light: Soft, diffused natural light from the left window, creating gentle highlights on his right side.
+- Fill Light: Natural ambient light.
+- Back Light: Subtle separation from background when available in plate
+- Practical Lights: Reuse practicals visible in background image only
+- Natural Light: Sunny.
+- Color Temperature: Daylight, slightly warm.
+- Shadow Softness: Soft diffused light.
+- Contrast Ratio: Medium contrast, preserving details in both highlights and shadows.
+- Reflection: Avoid specular clips on product packaging
+- Continuity Rule: Keep key direction, temperature, and softness identical across all scenes.
+
+------------------------------------------------------------------------------
+14. CAMERA PACKAGE
+------------------------------------------------------------------------------
+- Camera Body: ARRI ALEXA Mini LF
+- Lens: 50mm prime
+- Focal Length: 50mm
+- ISO: 400
+- Aperture: f/2.8
+- Shutter: 1/60
+- White Balance: Daylight (5600K)
+- FPS: 30
+- Composition: Rule of thirds, balanced framing.
+- Framing: Headroom, gaze room.
+- Safe Area: Keep faces, logos, and CTA text inside 10% margins
+- Camera Height: Eye-level
+- Camera Distance: Medium Shot to Medium Close-Up
+- Movement: Subtle, controlled movements (e.g., slow push-in, gentle pan)
+- Shot Type: Medium Shot to Medium Close-Up
+- Rule of Thirds: True
+- Leading Lines: Vanity and window edges provide subtle horizontal and vertical leading lines.
+
+------------------------------------------------------------------------------
+15. CINEMATIC LANGUAGE
+------------------------------------------------------------------------------
+- Genre: Commercial brand film
+- Visual Style: modern ecommerce
+- Film Look: Clean, contemporary, high-definition commercial aesthetic with natural lighting.
+- Color Grade: Natural and clean, with a slightly warm bias to enhance skin tones, accentuating brand colors (black, white, subtle pink/red tones) when products are shown.
+- Contrast: Medium contrast, preserving details in both highlights and shadows.
+- Film Stock: Digital clean, low noise.
+- Mood: Confident, sophisticated, fresh, and aspirational.
+- Transitions: Smooth cuts, occasional subtle cross-dissolves for scene changes.
+- Pacing: Mid-tempo, engaging, suitable for Instagram Reels.
+
+------------------------------------------------------------------------------
+16. SCENE CONTINUITY
+------------------------------------------------------------------------------
+- Character Position: Keep subject framed consistently relative to background vanishing lines
+- Background Continuity: Reuse the same uploaded background plate across all scenes
+- Wardrobe Continuity: Identical wardrobe across all scenes unless a scripted change is explicit.
+- Product Continuity: Same hero product SKU, orientation, and packaging finish throughout
+- Lighting Continuity: Keep key direction, temperature, and softness identical across all scenes.
+- Camera Continuity: Stay within declared lens kit and white balance; avoid unexplained jump cuts in exposure
+- Weather Continuity: Lock weather/atmosphere: Bright, clear daylight implied by the soft, strong light from the large window.
+- Time Continuity: Lock time of day: Daylight, slightly warm.
+
+------------------------------------------------------------------------------
+17. MOTION PACKAGE
+------------------------------------------------------------------------------
+- Body Motion: Relaxed yet poised, good posture, natural weight shift.
+- Head Motion: Smooth, deliberate head turns to acknowledge the camera or objects.
+- Eye Motion: Direct eye contact with the lens when addressing the audience, natural gaze when interacting with products.
+- Hair Motion: Subtle natural hair movement; no wind unless in plate
+- Fabric Motion: Soft fabric response to gesture only
+- Walking Speed: Confident, purposeful stride, smooth.
+- Breathing: Subtle, calm breathing.
+- Blinking: Natural, infrequent blinking.
+- Idle Animation: Micro-movements to avoid robotic stillness
+- Talking: Clear, articulate, engaging, with natural pauses and emphasis.
+- Hand Gestures: Minimal, expressive hand gestures to emphasize points or interact with products. Avoid excessive or distracting movements.
+- Smile: Warm, genuine, confident smile, varying from subtle to full.
+
+------------------------------------------------------------------------------
+18. PRODUCT INTERACTION
+------------------------------------------------------------------------------
+- Holding: Secure, gentle hold, presenting the product label clearly towards the camera.
+- Showing: Presenting the product at eye-level, slightly angled for best visibility, with a confident posture.
+- Opening: Clean, precise movement to open product packaging or dispenser.
+- Using: Demonstrating application with natural, effective motions, emphasizing ease of use.
+- Rotating: Slow, controlled rotation to showcase all sides of the product packaging.
+- Picking: Smooth, deliberate action, showing care and appreciation for the product.
+- Pointing: Subtle, elegant finger gesture towards product features or benefits on screen.
+- Demonstrating: Focus on the transformative effect or sensory experience of the product.
+
+------------------------------------------------------------------------------
+19. FULL COMMERCIAL SCRIPT (MARKETING COPY)
+------------------------------------------------------------------------------
+HOOK: Modern man, is your skincare routine truly reflecting your sophisticated lifestyle?
+
+PROBLEM: Tired of generic products that just don't keep up? You need essentials that elevate, not complicate.
+
+SOLUTION: Discover Glossier's new beauty collection. Good routines start here with products inspired by real people.
+
+BENEFITS: Achieve that refined, confident glow effortlessly. Our essentials are designed for effective results, perfectly complementing your dynamic life.
+
+TRUST: Trusted by a global community, Glossier is where discerning individuals find their best routines. Share your Glossier You story.
+
+CTA: Ready to elevate? Shop the new beauty essentials exclusively at Glossier.com. Tap 'Learn More' to begin your journey.
+
+FULL NARRATION: Modern man, is your skincare routine truly reflecting your sophisticated lifestyle? Tired of generic products that just don't keep up? You need essentials that elevate, not complicate. Discover Glossier's new beauty collection. Good routines start here with products inspired by real people. Achieve that refined, confident glow effortlessly. Our essentials are designed for effective results, perfectly complementing your dynamic life. Trusted by a global community, Glossier is where discerning individuals find their best routines. Share your Glossier You story. Ready to elevate? Shop the new beauty essentials exclusively at Glossier.com. Tap 'Learn More' to begin your journey.
+
+TIMED VOICEOVER SECTIONS:
+  [Hook | 5s] Modern man, is your skincare routine truly reflecting your sophisticated lifestyle?
+  [Problem | 5s] Tired of generic products that just don't keep up? You need essentials that elevate, not complicate.
+  [Solution | 5s] Discover Glossier's new beauty collection. Good routines start here with products inspired by real people.
+  [Benefits | 5s] Achieve that refined, confident glow effortlessly. Our essentials are designed for effective results, perfectly complementing your dynamic life.
+  [Trust | 5s] Trusted by a global community, Glossier is where discerning individuals find their best routines. Share your Glossier You story.
+  [CTA | 5s] Ready to elevate? Shop the new beauty essentials exclusively at Glossier.com. Tap 'Learn More' to begin your journey.
+
+------------------------------------------------------------------------------
+20. VOICE PACKAGE
+------------------------------------------------------------------------------
+- Voice Name: Ryan (UK Male - Trustworthy)
+- Voice ID: en-GB-RyanNeural
+- Gender: male
+- Language: English
+- Accent: British English
+- Emotion / Style: Professional, inviting, and encouraging.
+- Pitch: 0
+- Speed: 1.0
+- Energy: Balanced and engaging
+- Pauses: Natural commas and CTA breaths
+- Pronunciation: Clear brand and product names
+
+------------------------------------------------------------------------------
+21. AUDIO PACKAGE
+------------------------------------------------------------------------------
+- Voice: voice_name: Ryan (UK Male - Trustworthy), voice_id: en-GB-RyanNeural, gender: male, language: English, accent: British English, emotion: Professional, inviting, and encouraging., pitch: 0, speed: 1.0, energy: Balanced and engaging, pauses: Natural commas and CTA breaths, pronunciation: Clear brand and product names, profile: {'voice_id': 'en-GB-RyanNeural', 'voice_name': 'Ryan (UK Male - Trustworthy)', 'language': 'English', 'accent': 'British English', 'gender': 'male', 'style': 'Professional, inviting, and encouraging.'}
+- Music: Modern electronic, chill-hop, or sophisticated acoustic.
+- Background Music: Modern electronic, chill-hop, or sophisticated acoustic.
+- Ambient: Quiet indoor hum.
+- Room Tone: Quiet indoor hum.
+- SFX: {'scene_number': 1, 'sfx': 'Subtle ambient room tone.', 'ambience': 'Quiet indoor hum.'}, {'scene_number': 2, 'sfx': 'Subtle rustle of clothes, soft sigh.', 'ambience': 'Quiet indoor hum.'}, {'scene_number': 3, 'sfx': 'Soft click of a bottle being picked up, gentle rustle.', 'ambience': 'Quiet indoor hum.'}, {'scene_number': 4, 'sfx': 'Subtle sound of product application (e.g., gentle rub), soft ambient hum.', 'ambience': 'Quiet indoor hum.'}, {'scene_number': 5, 'sfx': 'Subtle ambient room tone, soft closing chord of music.', 'ambience': 'Quiet indoor hum.'}
+- Transitions: Subtle whoosh / soft cut tails only when supporting visual transitions
+- Mix Notes: VO front and center; music ducked under speech; SFX sparse and branded
+- Tempo: Mid-tempo
+- BPM: 100
+- Voice EQ: Broadcast VO: gentle high-shelf, de-ess if needed
+
+------------------------------------------------------------------------------
+22. CAPTION / GRAPHICS PACKAGE
+------------------------------------------------------------------------------
+- Header: Glossier
+- Lower Third: Modern Skincare Enthusiast | Glossier
+- Product Name: Beauty / skincare collection
+- Benefits Text: Achieve that refined, confident glow effortlessly. Our essentials are designed for effective results, perfectly complementing your dynamic life.
+- CTA Text: Ready to elevate? Shop the new beauty essentials exclusively at Glossier.com. Tap 'Learn More' to begin your journey.
+- End Screen: Glossier · Ready to elevate? Shop the new beauty essentials exclusively at Glossier.com. Tap 'Learn More' to begin your journey.
+- Captions Style: Clean commercial overlays, high contrast text on soft scrim
+- Animation Style: Subtle fade / slide-up captions; logo soft-ease end bumper
+
+------------------------------------------------------------------------------
+23. SCENE-BY-SCENE PRODUCTION PACKAGE (5 SCENES / 30s)
+------------------------------------------------------------------------------
+MARKETING TIMELINE (Hook → CTA):
+  0.0–5.0s | Hook: Modern man, is your skincare routine truly reflecting your sophisticated lifestyle?
+  5.0–10.0s | Problem: Tired of generic products that just don't keep up? You need essentials that elevate, not complicate.
+  10.0–15.0s | Solution: Discover Glossier's new beauty collection. Good routines start here with products inspired by real people.
+  15.0–20.0s | Benefits: Achieve that refined, confident glow effortlessly. Our essentials are designed for effective results, perfectly complementing your dynamic life.
+  20.0–25.0s | Trust: Trusted by a global community, Glossier is where discerning individuals find their best routines. Share your Glossier You story.
+  25.0–30.0s | CTA: Ready to elevate? Shop the new beauty essentials exclusively at Glossier.com. Tap 'Learn More' to begin your journey.
+
+SCENE TIMELINE:
+  Scene 1: 0.0s–6.0s (6.0s) — Hook - capture user attention with a direct question about lifestyle and skincare.
+  Scene 2: 6.0s–12.0s (6.0s) — Problem - highlight the dissatisfaction with generic products.
+  Scene 3: 12.0s–18.0s (6.0s) — Solution - introduce Glossier's new beauty collection.
+  Scene 4: 18.0s–24.0s (6.0s) — Benefits - show the refined glow and effortless results.
+  Scene 5: 24.0s–30.0s (6.0s) — Trust & CTA - build brand trust and drive conversion.
+
+**********************************************************************
+SCENE 1 — Hook - capture user attention with a direct question about lifestyle and skincare.
+**********************************************************************
+Timing: 0.0s → 6.0s (6.0s)
+Location: Modern minimalist bathroom vanity area, illuminated by natural daylight.
+Transition: Cut
+
+CAMERA:
+  Type: Tripod
+  Lens: 50mm prime
+  Distance: Medium Shot
+  Movement: Static, then a very slow, subtle push-in as the character makes eye contact.
+  Framing: Character framed slightly to the right of center, allowing room for potential text on the left.
+  Angle: Eye-level.
+  Focus: Shallow depth of field, character sharp, background softly blurred.
+
+LIGHTING:
+  Direction: Soft, diffused natural light from the left window, creating gentle highlights on his right side.
+  Temperature: Daylight, slightly warm.
+  Softness: Soft diffused light.
+  Intensity: Natural ambient light.
+  Weather: Sunny.
+
+ENVIRONMENT:
+  Architecture: Modern bathroom with light walls and a floating vanity.
+  Furniture: Floating light wood vanity, white marble counter, round black mirror.
+  Decor: Skincare bottles visible on the counter, folded towels on the shelf below.
+
+CHARACTER:
+  Action: The presenter stands thoughtfully in front of the vanity, hand on chin as in the avatar, looking slightly off-camera as if pondering. He then slowly turns his head to make eye contact with the camera.
+  Gestures: Initial thoughtful pose (hand on chin), then a subtle shift in posture as he turns to face the camera.
+  Expression: Contemplative, then engaging and confident.
+  Smile: Subtle, contemplative at first, transitioning to a warm, inviting smile upon eye contact.
+  Eye Contact: Starts looking slightly away, then establishes direct eye contact with the lens.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "Modern man, is your skincare routine truly reflecting your sophisticated lifestyle?"
+
+MUSIC / SFX:
+  Music: Soft, sophisticated chill-hop track begins.
+  SFX: Subtle ambient room tone.
+  Ambience: Quiet indoor hum.
+
+ON-SCREEN TEXT:
+  Captions: "Modern man, is your skincare routine truly reflecting your sophisticated lifestyle?"
+  Headlines: "ELEVATE YOUR ROUTINE"
+
+GENERATIVE VIDEO PROMPT:
+  A Tripod Medium Shot shot on a 50mm prime lens, Static, then a very slow, subtle push-in as the character makes eye contact. movement, Character framed slightly to the right of center, allowing room for potential text on the left. framing. Environment: Modern bathroom with light walls and a floating vanity.. Lighting: Soft, diffused natural light from the left window, creating gentle highlights on his right side., Daylight, slightly warm.. Presenter: The presenter stands thoughtfully in front of the vanity, hand on chin as in the avatar, looking slightly off-camera as if pondering. He then slowly turns his head to make eye contact with the camera.; expression: Contemplative, then engaging and confident..
+
+**********************************************************************
+SCENE 2 — Problem - highlight the dissatisfaction with generic products.
+**********************************************************************
+Timing: 6.0s → 12.0s (6.0s)
+Location: Modern minimalist bathroom vanity area.
+Transition: Cut
+
+CAMERA:
+  Type: Slider
+  Lens: 85mm portrait lens
+  Distance: Medium Close-Up (MCU)
+  Movement: Slow, subtle slider movement from right to left, focusing on his face and the products.
+  Framing: Character's upper torso and face, with products in the foreground/mid-ground.
+  Angle: Eye-level.
+  Focus: Shallow depth of field, sharp on the character's face, products slightly soft in the foreground.
+
+LIGHTING:
+  Direction: Soft, diffused natural light from the left, casting a gentle shadow on the right side of his face.
+  Temperature: Daylight.
+  Softness: Soft diffused light.
+  Intensity: Natural ambient light.
+  Weather: Sunny.
+
+ENVIRONMENT:
+  Architecture: Modern bathroom.
+  Furniture: Vanity counter with various products.
+  Decor: Generic skincare bottles.
+
+CHARACTER:
+  Action: The presenter looks down at the generic skincare products on the counter with a slight frown, then sighs subtly. He gestures dismissively with one hand towards the products, indicating lack of satisfaction.
+  Gestures: Slight frown, subtle sigh, a small, dismissive hand gesture towards the products.
+  Expression: Slightly frustrated, questioning, then seeking a solution.
+  Smile: No, a slight frown.
+  Eye Contact: Looking down at products on the counter, then briefly up towards the camera with a questioning look.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "Tired of generic products that just don't keep up? You need essentials that elevate, not complicate."
+
+MUSIC / SFX:
+  Music: Music becomes slightly more subdued, hinting at a problem.
+  SFX: Subtle rustle of clothes, soft sigh.
+  Ambience: Quiet indoor hum.
+
+ON-SCREEN TEXT:
+  Captions: "Tired of generic products that just don't keep up?"
+  Headlines: "NO MORE GENERIC"
+
+GENERATIVE VIDEO PROMPT:
+  A Slider Medium Close-Up (MCU) shot on a 85mm portrait lens lens, Slow, subtle slider movement from right to left, focusing on his face and the products. movement, Character's upper torso and face, with products in the foreground/mid-ground. framing. Environment: Modern bathroom.. Lighting: Soft, diffused natural light from the left, casting a gentle shadow on the right side of his face., Daylight.. Presenter: The presenter looks down at the generic skincare products on the counter with a slight frown, then sighs subtly. He gestures dismissively with one hand towards the products, indicating lack of satisfaction.; expression: Slightly frustrated, questioning, then seeking a solution..
+
+**********************************************************************
+SCENE 3 — Solution - introduce Glossier's new beauty collection.
+**********************************************************************
+Timing: 12.0s → 18.0s (6.0s)
+Location: Modern minimalist bathroom vanity area.
+Transition: Cut
+
+CAMERA:
+  Type: Handheld (stabilized)
+  Lens: 35mm
+  Distance: Medium Shot
+  Movement: A slight, smooth push-in as he picks up the product, then a subtle re-frame to include the product clearly.
+  Framing: Character and the product in his hand, with the vanity and mirror in the background.
+  Angle: Eye-level.
+  Focus: Rack focus from the character's face to the product in his hand as he picks it up.
+
+LIGHTING:
+  Direction: Soft, diffused natural light from the left, illuminating the product clearly.
+  Temperature: Daylight.
+  Softness: Soft diffused light.
+  Intensity: Natural ambient light.
+  Weather: Sunny.
+
+ENVIRONMENT:
+  Architecture: Modern bathroom.
+  Furniture: Vanity counter.
+  Decor: Glossier product bottle highlighted.
+
+CHARACTER:
+  Action: The presenter's expression brightens. He reaches for one of the Glossier-branded bottles (implied to be among the products) on the counter, picks it up, and holds it with a sense of discovery and appreciation.
+  Gestures: Reaches for and carefully picks up a product, holds it up slightly.
+  Expression: Curious, discovering, inviting.
+  Smile: Yes, a warm, intrigued smile.
+  Eye Contact: Looks at the product with interest, then briefly glances at the camera with an inviting expression.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "Discover Glossier's new beauty collection. Good routines start here with products inspired by real people."
+
+MUSIC / SFX:
+  Music: Music becomes more uplifting and positive.
+  SFX: Soft click of a bottle being picked up, gentle rustle.
+  Ambience: Quiet indoor hum.
+
+ON-SCREEN TEXT:
+  Captions: "Discover Glossier's new beauty collection."
+  Headlines: "GLOSSIER: GOOD ROUTINES START HERE"
+  Product Highlights: New Beauty Essentials
+
+GENERATIVE VIDEO PROMPT:
+  A Handheld (stabilized) Medium Shot shot on a 35mm lens, A slight, smooth push-in as he picks up the product, then a subtle re-frame to include the product clearly. movement, Character and the product in his hand, with the vanity and mirror in the background. framing. Environment: Modern bathroom.. Lighting: Soft, diffused natural light from the left, illuminating the product clearly., Daylight.. Presenter: The presenter's expression brightens. He reaches for one of the Glossier-branded bottles (implied to be among the products) on the counter, picks it up, and holds it with a sense of discovery and appreciation.; expression: Curious, discovering, inviting..
+
+**********************************************************************
+SCENE 4 — Benefits - show the refined glow and effortless results.
+**********************************************************************
+Timing: 18.0s → 24.0s (6.0s)
+Location: Modern minimalist bathroom vanity area.
+Transition: Cut
+
+CAMERA:
+  Type: Orbit
+  Lens: 85mm portrait lens
+  Distance: Close-Up
+  Movement: Slow, subtle orbit around the character from left to right as he applies the product and then turns to the camera. Ends on a direct close-up.
+  Framing: Focus on the character's face and upper chest, emphasizing his expression and skin.
+  Angle: Slightly high angle, looking down slightly.
+  Focus: Shallow depth of field, sharp on his face.
+
+LIGHTING:
+  Direction: Soft, diffused natural light from the left, subtly enhancing the glow on his skin.
+  Temperature: Daylight, slightly warm.
+  Softness: Soft diffused light.
+  Intensity: Natural ambient light, with a subtle fill light if needed to soften shadows.
+  Weather: Sunny.
+
+ENVIRONMENT:
+  Architecture: Modern bathroom.
+  Furniture: Vanity (blurred).
+  Decor: Blurred background elements.
+
+CHARACTER:
+  Action: The presenter applies a small amount of the Glossier product to his face (e.g., a serum or moisturizer). He looks into the mirror with satisfaction, then turns to the camera with a confident, radiant expression, showcasing his 'refined glow'.
+  Gestures: Gentle application of product, confident turn towards the camera.
+  Expression: Satisfied, confident, radiant.
+  Smile: Yes, a confident and satisfied smile.
+  Eye Contact: Looks at his reflection in the mirror, then makes direct eye contact with the camera.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "Achieve that refined, confident glow effortlessly. Our essentials are designed for effective results, perfectly complementing your dynamic life."
+
+MUSIC / SFX:
+  Music: Music swells slightly, feeling more aspirational.
+  SFX: Subtle sound of product application (e.g., gentle rub), soft ambient hum.
+  Ambience: Quiet indoor hum.
+
+ON-SCREEN TEXT:
+  Captions: "Achieve that refined, confident glow effortlessly."
+  Headlines: "REFINED. CONFIDENT. YOU."
+  Product Highlights: Effective Results
+
+GENERATIVE VIDEO PROMPT:
+  A Orbit Close-Up shot on a 85mm portrait lens lens, Slow, subtle orbit around the character from left to right as he applies the product and then turns to the camera. Ends on a direct close-up. movement, Focus on the character's face and upper chest, emphasizing his expression and skin. framing. Environment: Modern bathroom.. Lighting: Soft, diffused natural light from the left, subtly enhancing the glow on his skin., Daylight, slightly warm.. Presenter: The presenter applies a small amount of the Glossier product to his face (e.g., a serum or moisturizer). He looks into the mirror with satisfaction, then turns to the camera with a confident, radiant expression, showcasing his 'refined glow'.; expression: Satisfied, confident, radiant..
+
+**********************************************************************
+SCENE 5 — Trust & CTA - build brand trust and drive conversion.
+**********************************************************************
+Timing: 24.0s → 30.0s (6.0s)
+Location: Modern minimalist bathroom vanity area.
+Transition: Cut
+
+CAMERA:
+  Type: Tripod
+  Lens: 50mm prime
+  Distance: Medium Shot
+  Movement: Static, holding the confident pose.
+  Framing: Character centered, with Glossier products visible and highlighted on the counter in the background.
+  Angle: Eye-level.
+  Focus: Sharp on the character, with the Glossier products in the background subtly in focus to be identifiable.
+
+LIGHTING:
+  Direction: Soft, diffused natural light from the left, creating a balanced and flattering light.
+  Temperature: Daylight, slightly warm.
+  Softness: Soft diffused light.
+  Intensity: Natural ambient light.
+  Weather: Sunny.
+
+ENVIRONMENT:
+  Architecture: Modern bathroom.
+  Furniture: Vanity with Glossier products arranged neatly.
+  Decor: Glossier branding prominent.
+
+CHARACTER:
+  Action: The presenter stands confidently, looking directly at the camera with a warm, inviting smile. He gestures subtly towards the Glossier products on the counter (which are now prominently displayed).
+  Gestures: Confident posture, open hand gesture towards the products/brand, inviting.
+  Expression: Confident, trustworthy, inviting, and encouraging.
+  Smile: Yes, a full, genuine, and confident smile.
+  Eye Contact: Direct and sustained eye contact with the lens.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "Trusted by a global community, Glossier is where discerning individuals find their best routines. Share your Glossier You story. Ready to elevate? Shop the new beauty essentials exclusively at Glossier.com. Tap 'Learn More' to begin your journey."
+
+MUSIC / SFX:
+  Music: Music reaches a peak, then smoothly fades out.
+  SFX: Subtle ambient room tone, soft closing chord of music.
+  Ambience: Quiet indoor hum.
+
+ON-SCREEN TEXT:
+  Captions: "Shop the new beauty essentials exclusively at Glossier.com."
+  Headlines: "GLOSSIER.COM"
+  Product Highlights: Tap 'Learn More' to begin your journey.
+
+GENERATIVE VIDEO PROMPT:
+  A Tripod Medium Shot shot on a 50mm prime lens, Static, holding the confident pose. movement, Character centered, with Glossier products visible and highlighted on the counter in the background. framing. Environment: Modern bathroom.. Lighting: Soft, diffused natural light from the left, creating a balanced and flattering light., Daylight, slightly warm.. Presenter: The presenter stands confidently, looking directly at the camera with a warm, inviting smile. He gestures subtly towards the Glossier products on the counter (which are now prominently displayed).; expression: Confident, trustworthy, inviting, and encouraging..
+
+------------------------------------------------------------------------------
+24. ENDING / CALL TO ACTION
+------------------------------------------------------------------------------
+- End Screen: Glossier · Ready to elevate? Shop the new beauty essentials exclusively at Glossier.com. Tap 'Learn More' to begin your journey.
+- CTA Text: Ready to elevate? Shop the new beauty essentials exclusively at Glossier.com. Tap 'Learn More' to begin your journey.
+
+
+------------------------------------------------------------------------------
+25. RENDERING SETTINGS
+------------------------------------------------------------------------------
+- Platform: Instagram Reels
+- Resolution: 1080x1920
+- FPS: 30
+- Aspect Ratio: 9:16
+- Codec: H.264 High / H.265 optional for archive
+- HDR: False
+- Bitrate: 8–15 Mbps for 1080p delivery
+- Output Format: mp4
+- Compression: H.264 high profile
+- Duration: 30
+
+------------------------------------------------------------------------------
+26. PLATFORM OPTIMIZATION
+------------------------------------------------------------------------------
+- Instagram: aspect=9:16; length=15–30s preferred; notes=Captions on; first 3s hook critical
+- Youtube: aspect=16:9 or 9:16 Shorts; length=30s+ ok; notes=End screen + cards
+- Tiktok: aspect=9:16; length=15–30s; notes=Native feel, fast hook
+- Facebook: aspect=1:1 or 9:16; length=15–30s; notes=Captions mandatory; silent-autoplay
+- Linkedin: aspect=1:1 or 16:9; length=15–30s; notes=Professional tone; soft CTA
+- Pinterest: aspect=9:16 or 2:3; length=15–30s; notes=Lifestyle stills energy
+- Website: aspect=9:16; length=30s; notes=Hero banner / PDP embed
+- Heygen: aspect=9:16; length=30s; notes=talking_photo + image background payload
+- Primary Platform: Instagram Reels
+
+------------------------------------------------------------------------------
+27. PROVIDER SETTINGS
+------------------------------------------------------------------------------
+- heygen: FILLED
+- gemini_video: STUB (reserved)
+- veo: STUB (reserved)
+- runway: STUB (reserved)
+- kling: STUB (reserved)
+- pika: STUB (reserved)
+- luma: STUB (reserved)
+  HeyGen avatar: history:795d132d6ae7:avatar
+  HeyGen voice: en-GB-RyanNeural
+  HeyGen resolution: 1080x1920
+  HeyGen scenes: 5
+
+------------------------------------------------------------------------------
+28. AI PROMPT PACKAGE
+------------------------------------------------------------------------------
+MASTER PROMPT:
+  Create a 30s 9:16 commercial for Glossier. Objective: Sales & Conversions. USP: Glossier offers a beauty/skincare collection, positioning itself as the exclusive. Presenter matching Modern Skincare Enthusiast. Visual style: modern ecommerce. End with CTA: Ready to elevate? Shop the new beauty essentials exclusively at Glossier.com. Tap 'Learn More' to begin your journey..
+
+NEGATIVE PROMPT:
+  Do not change wardrobe mid-video; do not invent new background architecture; no distorted hands/faces; no watermark; no competing logos; no oversaturated grade; no text overlapping face; no inconsistent lighting direction.
+
+CAMERA PROMPT: ARRI ALEXA Mini LF, 50mm prime, ISO 400, f/2.8, shutter 1/60, WB Daylight (5600K), 30fps, Rule of thirds, balanced framing.
+LIGHTING PROMPT: Key: Soft, diffused natural light from the left window, creating gentle highlights on his right side.; Fill: Natural ambient light.; Temp: Daylight, slightly warm.; Softness: Soft diffused light.
+MOTION PROMPT: Body: Relaxed yet poised, good posture, natural weight shift.; Head: Smooth, deliberate head turns to acknowledge the camera or objects.; Eyes: Direct eye contact with the lens when addressing the audience, natural gaze when interacting with products.; Idle: Micro-movements to avoid robotic stillness
+VOICE PROMPT: Ryan (UK Male - Trustworthy) (male, British English), style: Professional, inviting, and encouraging., speed 1.0, energy Balanced and engaging
+BACKGROUND PROMPT: Modern minimalist bathroom with clean lines and a functional design., Bathroom / Vanity Area, Floating light wood vanity cabinet with three drawers/doors, a white marble countertop with two integrated sinks, and a matching light wood floating shelf below the vanity., Clean, serene, sophisticated, and inviting., Bright, clear daylight implied by the soft, strong light from the large window., Daylight, slightly warm.
+
+SCENE PROMPTS:
+  Scene 1: Medium Shot Tripod on 50mm prime, Static, then a very slow, subtle push-in as the character makes eye contact., Daylight, slightly warm. light from Soft, diffused natural light from the left window, creating gentle highlights on his right side.. Presenter The presenter stands thoughtfully in front of the vanity, hand on chin as in the avatar, looking slightly off-camera as if pondering. He then slowly turns his head to make eye contact with the camera., Contemplative, then engaging and confident., in Modern bathroom with light walls and a floating vanity..
+  Scene 2: Medium Close-Up (MCU) Slider on 85mm portrait lens, Slow, subtle slider movement from right to left, focusing on his face and the products., Daylight. light from Soft, diffused natural light from the left, casting a gentle shadow on the right side of his face.. Presenter The presenter looks down at the generic skincare products on the counter with a slight frown, then sighs subtly. He gestures dismissively with one hand towards the products, indicating lack of satisfaction., Slightly frustrated, questioning, then seeking a solution., in Modern bathroom..
+  Scene 3: Medium Shot Handheld (stabilized) on 35mm, A slight, smooth push-in as he picks up the product, then a subtle re-frame to include the product clearly., Daylight. light from Soft, diffused natural light from the left, illuminating the product clearly.. Presenter The presenter's expression brightens. He reaches for one of the Glossier-branded bottles (implied to be among the products) on the counter, picks it up, and holds it with a sense of discovery and appreciation., Curious, discovering, inviting., in Modern bathroom..
+  Scene 4: Close-Up Orbit on 85mm portrait lens, Slow, subtle orbit around the character from left to right as he applies the product and then turns to the camera. Ends on a direct close-up., Daylight, slightly warm. light from Soft, diffused natural light from the left, subtly enhancing the glow on his skin.. Presenter The presenter applies a small amount of the Glossier product to his face (e.g., a serum or moisturizer). He looks into the mirror with satisfaction, then turns to the camera with a confident, radiant expression, showcasing his 'refined glow'., Satisfied, confident, radiant., in Modern bathroom..
+  Scene 5: Medium Shot Tripod on 50mm prime, Static, holding the confident pose., Daylight, slightly warm. light from Soft, diffused natural light from the left, creating a balanced and flattering light.. Presenter The presenter stands confidently, looking directly at the camera with a warm, inviting smile. He gestures subtly towards the Glossier products on the counter (which are now prominently displayed)., Confident, trustworthy, inviting, and encouraging., in Modern bathroom..
+
+------------------------------------------------------------------------------
+29. VALIDATION REPORT
+------------------------------------------------------------------------------
+- Passed: True
+- Summary: All critical quality checks passed (score 96/100)
+- Overall Score: 96/100
+  [PASS] cta_present: CTA text is present
+  [PASS] scenes_count: Expected 5 scenes, found 5
+  [PASS] duration_correct: Scene durations sum to 30.0s (target 30s)
+  [PASS] length: Length check 30s vs 30s
+  [PASS] platform_compatible: Platform=Instagram Reels, aspect=9:16
+  [PASS] brand_match: Brand 'Glossier' consistent across sections
+  [PASS] brand_consistency: Brand consistency alias
+  [PASS] persona_match: Persona 'Modern Skincare Enthusiast' consistent
+  [PASS] persona_consistency: Persona consistency alias
+  [PASS] dialogue_match: Every scene has dialogue or voiceover
+  [PASS] dialogue_consistency: Dialogue continuity alias
+  [PASS] grammar: Core marketing copy blocks present and non-trivial
+  [PASS] camera_match: All scenes include camera specs
+  [PASS] camera_continuity: Camera continuity alias
+  [PASS] scene_match: Scenes have purposes defined
+  [WARN] lighting_continuity: Lighting gaps=[] unique_directions=['soft, diffused natural light from the left, subtly enhancing the glow on his skin.', 'soft, diffused natural light from the left, illuminating the product clearly.', 'soft, diffused natural light from the left window, creating gentle highlights on his right side.', 'soft, diffused natural light from the left, creating a balanced and flattering light.', 'soft, diffused natural light from the left, casting a gentle shadow on the right side of his face.']
+  [PASS] clothing_continuity: Wardrobe continuity rule and appearance defined
+  [PASS] background_continuity: Background analysis and per-scene environment present
+  [PASS] product_consistency: Products section present
+  [PASS] creative_strategy: Creative strategy defined
+  [PASS] prompt_quality: Prompt package master + negative prompts present
+  [PASS] character_dna: Character DNA present
+  [PASS] scene_continuity: Scene continuity rules present
+
+------------------------------------------------------------------------------
+30. ASSET MANIFEST
+------------------------------------------------------------------------------
+- Avatar: history:795d132d6ae7:avatar
+- Background: history:795d132d6ae7:background
+- Logo: brand:Glossier:logo
+- Product Images: Beauty / skincare collection
+- Icons: brand icon set (minimal line)
+- Music: Modern electronic, chill-hop, or sophisticated acoustic.
+- Voice: en-GB-RyanNeural
+- Fonts: primary: Brand sans-serif display, secondary: Clean editorial sans, captions: Bold geometric sans for mobility readability
+- Animations: caption fade / logo bumper
+
+------------------------------------------------------------------------------
+31. ANALYTICS METADATA
+------------------------------------------------------------------------------
+- Campaign ID: 795d132d6ae7
+- Version: 2.0.0
+- Generation Time: 2026-07-16T09:12:59.475975+00:00
+- LLM Used: gemini-2.5-flash
+- Prompt Version: creative_package.v3
+- Model Version: gemini-2.5-flash
+- Language: English
+- Country: United Kingdom
+- Created By: ADNOVA Creative Director Pipeline
+- KPI: Sales & Conversions
+
+------------------------------------------------------------------------------
+32. FUTURE EXPANSION (RESERVED)
+------------------------------------------------------------------------------
+- Lip Sync: Planned — provider-specific lip sync pass
+- Subtitles: Planned — auto SRT/VTT export
+- Translations: Planned — multi-language package fork
+- A/B Variants: Planned — hook/CTA variants
+- Multiple Presenters: Planned — multi-avatar cutdowns
+- Interactive Video: Planned — clickable CTA layers
+- Localization: Planned — region currency/legal overlays
+- Dynamic CTA: Planned — feed-driven CTA swap
+
+------------------------------------------------------------------------------
+33. DIRECTOR NOTES
+------------------------------------------------------------------------------
+Produce a complete 30-second commercial for Glossier on Instagram Reels, aspect 9:16. Lock wardrobe, lighting direction, and background architecture. Deliver presenter DNA for Modern Skincare Enthusiast with voice Ryan (UK Male - Trustworthy). Hero product: Beauty / skincare collection. End on logo + CTA: "Ready to elevate? Shop the new beauty essentials exclusively at Glossier.com. Tap 'Learn More' to begin your journey.".
+
+==============================================================================
+END OF MASTER COMMERCIAL VIDEO GENERATION SCRIPT
+==============================================================================

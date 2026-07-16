@@ -1,0 +1,874 @@
+==============================================================================
+MASTER COMMERCIAL VIDEO GENERATION SCRIPT
+A–Z Complete Production Bible (Single Source Document)
+==============================================================================
+
+TITLE: ASOS — Promote ASOS Fashion marketplace and drive conversions
+PACKAGE ID: pkg_a8b131ac58c6
+SCHEMA: creative_package.v3
+CREATED: 2026-07-16T09:22:55.814346+00:00
+VERSION: 2.0.0
+AGENCY: ADNOVA
+LANGUAGE: English | COUNTRY: United Arab Emirates | REGION: 
+
+------------------------------------------------------------------------------
+0. CREATIVE BRIEF
+------------------------------------------------------------------------------
+- Campaign Objective: Sales & Conversions
+- Primary Message: Enter ASOS: your ultimate fashion marketplace, where the biggest brands meet your budget.
+- Secondary Message: Discover thousands of styles, from dresses to jeans, bags to sportswear – all while we keep your info safe and suggest exactly what you'll love.
+- Key Takeaway: Enter ASOS: your ultimate fashion marketplace, where the biggest brands meet your budget.
+- Target Emotion: Desire + confidence after the brand solution
+- Brand Promise: ASOS offers customers access to the biggest brands.
+- Success KPI: Sales & Conversions lift within campaign window
+- Video Goal: Promote ASOS Fashion marketplace and drive conversions
+
+------------------------------------------------------------------------------
+1. PROJECT METADATA
+------------------------------------------------------------------------------
+- Project Name: ASOS — Promote ASOS Fashion marketplace and drive conversions
+- Project ID: pkg_a8b131ac58c6
+- Brand: ASOS
+- Campaign ID: b0a751f09b8d
+- Client: ASOS
+- Campaign Owner: ADNOVA Creative Director
+- Timezone: UTC
+- Schema: creative_package.v3
+
+------------------------------------------------------------------------------
+2. CAMPAIGN & PLATFORM SPECIFICATIONS
+------------------------------------------------------------------------------
+- Campaign Goal: Promote ASOS Fashion marketplace and drive conversions
+- Campaign Type: Product Showcase
+- Marketing Objective: Sales & Conversions
+- Visual Style: modern ecommerce
+- Target Platform: Instagram Reels
+- Duration: 30 seconds
+- Aspect Ratio: 9:16
+- Resolution: 1080x1920
+- FPS: 30
+- Codec: H.264 High / H.265 optional for archive
+- HDR: False
+- Color Space: Rec.709
+- Bitrate: 8–15 Mbps for 1080p delivery
+- Output Format: mp4
+- Compression: H.264 high profile
+- Safe Area: Keep critical text within 10% margins
+- CTA: Sign Up
+
+------------------------------------------------------------------------------
+3. BRAND INTELLIGENCE
+------------------------------------------------------------------------------
+- Brand Name: ASOS
+- Industry: fashion
+- USP: ASOS offers customers access to the biggest brands.
+- Personality: Try disabling your extensions, Confident, Modern, Aspirational
+- Tone: Try disabling your extensions
+- Brand Voice: Try disabling your extensions, Confident, Modern, Aspirational, Inclusive, Stylish
+- Colors: #000000, #ffffff, rgb(255,255,255), rgb(207,19,69), #858585
+- Logo Rules: Use official brand logo on end screen; maintain clear space; never cover presenter face.
+
+------------------------------------------------------------------------------
+4. PRODUCT INTELLIGENCE
+------------------------------------------------------------------------------
+
+PRODUCT 1 (HERO)
+- Product Name: Fashion marketplace
+- SKU: ASOS-HERO-001
+- Category: fashion
+- Variants: Women's Bags & Purses, Women's Gifts, Women's Partywear, Skirts, Women's Tops, Blouses, Women's Jeans, Women's Shirts, Women's Sportswear, Women's Trousers
+- Hero Product: True
+- Benefits: Discover thousands of styles, from dresses to jeans, bags to sportswear – all while we keep your info safe and suggest exactly what you'll love.
+- Pain Points Solved: Checking your identity helps us to keep your information safe from fraudsters, We like to keep you up-to-date with the latest ASOS benefits, and help you get the best from our products and services, We use a third party to help make recommendations about product suggestions
+- Price Position: Accessible premium
+- Visual Priority: Primary — keep product readable in MCU/CU shots
+- Product Placement Rules: Hold or frame product clear of face; do not obscure logo; maintain brand orientation.
+
+PRODUCT 2
+- Product Name: Women's Bags & Purses
+- SKU: ASOS-SEC-001
+- Category: fashion
+- Hero Product: False
+- Price Position: Supporting assortment
+- Visual Priority: Secondary — appear only if scripted
+- Product Placement Rules: Do not compete with hero product framing.
+
+PRODUCT 3
+- Product Name: Women's Gifts
+- SKU: ASOS-SEC-002
+- Category: fashion
+- Hero Product: False
+- Price Position: Supporting assortment
+- Visual Priority: Secondary — appear only if scripted
+- Product Placement Rules: Do not compete with hero product framing.
+
+PRODUCT 4
+- Product Name: Women's Partywear
+- SKU: ASOS-SEC-003
+- Category: fashion
+- Hero Product: False
+- Price Position: Supporting assortment
+- Visual Priority: Secondary — appear only if scripted
+- Product Placement Rules: Do not compete with hero product framing.
+
+------------------------------------------------------------------------------
+5. AUDIENCE INTELLIGENCE
+------------------------------------------------------------------------------
+- Primary Audience: The Fashion-Forward Shopper
+- Age: over 16
+- Gender: All genders
+- Location: United Arab Emirates
+- Income: Budget
+- Lifestyle: This individual is over 16, Of all genders, Eco-conscious, And tech-savvy, Staying informed about benefits, And receiving relevant product suggestions
+- Buying Behaviour: Access to the biggest brands, Staying fashion-forward, Finding good value (budget)
+- Pain Points: Checking your identity helps us to keep your information safe from fraudsters, We like to keep you up-to-date with the latest ASOS benefits, and help you get the best from our products and services, We use a third party to help make recommendations about product suggestions
+- Motivations: Access to the biggest brands, Staying fashion-forward, Finding good value (budget)
+- Platforms Used: Instagram Reels
+
+------------------------------------------------------------------------------
+6. PERSONA INTELLIGENCE
+------------------------------------------------------------------------------
+- Name: The Fashion-Forward Shopper
+- Age: over 16
+- Gender: All genders
+- Occupation: Relatable professional
+- Lifestyle: This individual is over 16, Of all genders, Eco-conscious, And tech-savvy, Staying informed about benefits, And receiving relevant product suggestions
+- Fashion: Light beige / off-white collared button-up shirt with sleeves rolled up, black tailored trousers.
+- Personality: Try disabling your extensions, Confident, Modern, Aspirational, Inclusive
+- Speech Style: Clear, direct, and confident, reflecting 'Straight talking' and 'Just the essentials.' It should be informative and empowering, aligning with 'You're in control,' while maintaining a friendly and approachable tone.
+- Walking Style: Confident, natural stride, purpose-driven.
+- Smile Style: Warm, genuine, and approachable smile, varying in intensity based on the script.
+- Confidence: High, approachable
+- Energy: Balanced and engaging
+- Expressions: Empathetic and inviting., Reflective, then empathetic., Confident and welcoming., Engaging and trustworthy., Energetic and enthusiastic.
+- Eye Contact: Primarily direct to camera lens
+- Body Language: Open and inviting
+- Accessories: None visible, except for a watch.
+
+------------------------------------------------------------------------------
+6B. CREATIVE STRATEGY
+------------------------------------------------------------------------------
+- Unique Selling Proposition (USP): ASOS offers customers access to the biggest brands.
+- Emotional Hook: Ever feel like staying fashion-forward means blowing your budget?
+- Emotional Journey: Curiosity → Tension → Relief → Desire → Trust → Action
+- Desired Viewer Action: Ready to redefine your style? Sign up for ASOS today and unlock endless fashion possibilities!
+- Success Metric: Sales & Conversions lift within campaign window
+- Brand Promise: ASOS offers customers access to the biggest brands.
+
+------------------------------------------------------------------------------
+7. MARKETING PSYCHOLOGY
+------------------------------------------------------------------------------
+- Pain Points: Checking your identity helps us to keep your information safe from fraudsters, We like to keep you up-to-date with the latest ASOS benefits, and help you get the best from our products and services, We use a third party to help make recommendations about product suggestions
+- Motivations: Access to the biggest brands, Staying fashion-forward, Finding good value (budget)
+
+AIDA:
+  - Attention: Ever feel like staying fashion-forward means blowing your budget?
+  - Interest: It's tough finding all your favorite brands in one secure, budget-friendly place, right? And getting personalized picks that truly get your style?
+  - Desire: Discover thousands of styles, from dresses to jeans, bags to sportswear – all while we keep your info safe and suggest exactly what you'll love.
+  - Action: Ready to redefine your style? Sign up for ASOS today and unlock endless fashion possibilities!
+PAS:
+  - Problem: It's tough finding all your favorite brands in one secure, budget-friendly place, right? And getting personalized picks that truly get your style?
+  - Agitate: Ever feel like staying fashion-forward means blowing your budget?
+  - Solve: Enter ASOS: your ultimate fashion marketplace, where the biggest brands meet your budget.
+BAB:
+  - Before: It's tough finding all your favorite brands in one secure, budget-friendly place, right? And getting personalized picks that truly get your style?
+  - After: Discover thousands of styles, from dresses to jeans, bags to sportswear – all while we keep your info safe and suggest exactly what you'll love.
+  - Bridge: Enter ASOS: your ultimate fashion marketplace, where the biggest brands meet your budget.
+FAB:
+  - Features: Enter ASOS: your ultimate fashion marketplace, where the biggest brands meet your budget.
+  - Advantages: Discover thousands of styles, from dresses to jeans, bags to sportswear – all while we keep your info safe and suggest exactly what you'll love.
+  - Benefits: Discover thousands of styles, from dresses to jeans, bags to sportswear – all while we keep your info safe and suggest exactly what you'll love.
+StoryBrand:
+  - Hero: The Fashion-Forward Shopper
+  - Problem: It's tough finding all your favorite brands in one secure, budget-friendly place, right? And getting personalized picks that truly get your style?
+  - Guide: ASOS
+  - Plan: Enter ASOS: your ultimate fashion marketplace, where the biggest brands meet your budget.
+  - Call To Action: Ready to redefine your style? Sign up for ASOS today and unlock endless fashion possibilities!
+  - Success: Discover thousands of styles, from dresses to jeans, bags to sportswear – all while we keep your info safe and suggest exactly what you'll love.
+  - Failure Avoided: It's tough finding all your favorite brands in one secure, budget-friendly place, right? And getting personalized picks that truly get your style?
+Hero Journey:
+  - Ordinary World: This individual is over 16, Of all genders, Eco-conscious, And tech-savvy
+  - Call To Adventure: Ever feel like staying fashion-forward means blowing your budget?
+  - Mentor Brand: ASOS
+  - Trials: It's tough finding all your favorite brands in one secure, budget-friendly place, right? And getting personalized picks that truly get your style?
+  - Reward: Discover thousands of styles, from dresses to jeans, bags to sportswear – all while we keep your info safe and suggest exactly what you'll love.
+  - Return With Elixir: Ready to redefine your style? Sign up for ASOS today and unlock endless fashion possibilities!
+- Social Proof: Join millions worldwide who trust ASOS to keep their style fresh and their shopping secure.
+- Scarcity: Limited campaign offer window
+- Authority: fashion credibility via brand story and trust line
+- Trust Signals: Join millions worldwide who trust ASOS to keep their style fresh and their shopping secure., ASOS offers customers access to the biggest brands.
+- Loss Aversion: Without action, viewer stays stuck with: It's tough finding all your favorite brands in one secure, budget-friendly place, right? And getting personalized picks that truly get your style?
+
+------------------------------------------------------------------------------
+8. BRAND VISUAL IDENTITY
+------------------------------------------------------------------------------
+- Primary Colors: #000000, #ffffff, rgb(255,255,255)
+- Secondary Colors: rgb(207,19,69), #858585
+- Accent Colors: #858585
+- Typography: primary: Brand sans-serif display, secondary: Clean editorial sans, captions: Bold geometric sans for mobility readability
+- Logo Rules: Use official brand logo on end screen; maintain clear space; never cover presenter face.
+- Logo Placement: End screen centered; optional lower-third watermark reserved; never cover presenter face
+- Icon Style: Minimal line icons matching brand weight
+- Illustration Style: Clean commercial photography-first; minimal illustration
+- Overlay Style: High-contrast captions on soft dark scrim; brand-palette accents only
+- Visual Mood: modern ecommerce
+- Graphic Style: Clean commercial overlays, high contrast text on soft scrim
+- Animation Style: Subtle fade / slide-up captions; logo soft-ease end bumper
+- Brand Guidelines: Use only brand palette hex values on overlays, Maintain wardrobe and lighting continuity across scenes, Logo only on end screen unless scripted, Captions respect 10% safe margins, Brand voice traits: Try disabling your extensions, Confident, Modern, Aspirational, Inclusive, Stylish
+- Brand Consistency Rules: Use only brand palette hex values on overlays, Maintain wardrobe and lighting continuity across scenes, Logo only on end screen unless scripted, Captions respect 10% safe margins
+
+------------------------------------------------------------------------------
+9. CHARACTER DNA
+------------------------------------------------------------------------------
+- Role: Brand spokesperson / ideal-customer presenter
+- Occupation: Relatable professional
+- Energy: Balanced and engaging
+- Confidence: High, approachable
+- Personality: Try disabling your extensions, Confident, Modern, Aspirational, Inclusive
+- Speech Style: Clear, direct, and confident, reflecting 'Straight talking' and 'Just the essentials.' It should be informative and empowering, aligning with 'You're in control,' while maintaining a friendly and approachable tone.
+- Speaking Style: Clear, direct, and confident, reflecting 'Straight talking' and 'Just the essentials.' It should be informative and empowering, aligning with 'You're in control,' while maintaining a friendly and approachable tone.
+- Lifestyle: This individual is over 16, Of all genders, Eco-conscious, And tech-savvy, Staying informed about benefits, And receiving relevant product suggestions
+- Body Language: Open and inviting
+- Movement Style: Relaxed but attentive posture, often with a slight weight shift.
+- Walking Style: Confident, natural stride, purpose-driven.
+- Gesture Style: Moderate, open hand gestures to emphasize points, natural interaction with the phone.
+- Eye Contact: Primarily direct to camera lens
+- Smile Type: Warm, genuine, and approachable smile, varying in intensity based on the script.
+- Personality Traits: Try disabling your extensions, Confident, Modern, Aspirational, Inclusive
+
+------------------------------------------------------------------------------
+10. CHARACTER APPEARANCE
+------------------------------------------------------------------------------
+- Height: Approx. 5'10" - 6'0"
+- Weight: Athletic / lean build
+- Body Type: Lean and fit
+- Hair: Short, neatly styled dark hair.
+- Hair Color: Dark brown / black
+- Hair Style: Modern, slightly swept back on top, faded sides.
+- Eye Color: Dark brown
+- Skin Tone: Warm tan skin tone
+- Face Shape: Oval to slightly angular
+- Beard: Light, neatly trimmed stubble/beard
+- Makeup: Natural, minimal
+- Nails: Clean, unpolished
+- Jewelry: None visible, except for a watch.
+- Watch: Silver-toned watch with a dark face on the left wrist.
+- Bag: Black cross-body messenger bag with a prominent red 'ASOS' logo on the front.
+- Shoes: White sneakers with red and black accents.
+- Dress / Outfit: Light beige / off-white collared button-up shirt with sleeves rolled up, black tailored trousers.
+- Fabric: Shirt appears to be a lightweight linen or cotton blend; trousers are a smooth, possibly wool blend or synthetic fabric.
+- Brand Color Alignment: #000000, #ffffff, rgb(255,255,255), rgb(207,19,69), #858585
+
+------------------------------------------------------------------------------
+11. WARDROBE
+------------------------------------------------------------------------------
+- Primary Outfit: Light beige / off-white collared button-up shirt with sleeves rolled up, black tailored trousers.
+- Fabric: Shirt appears to be a lightweight linen or cotton blend; trousers are a smooth, possibly wool blend or synthetic fabric.
+- Accessories: jewelry: None visible, except for a watch., watch: Silver-toned watch with a dark face on the left wrist., bag: Black cross-body messenger bag with a prominent red 'ASOS' logo on the front., shoes: White sneakers with red and black accents.
+- Color Alignment: #000000, #ffffff, rgb(255,255,255), rgb(207,19,69), #858585
+- Continuity Rule: Identical wardrobe across all scenes unless a scripted change is explicit.
+
+------------------------------------------------------------------------------
+12. ENVIRONMENT PACKAGE
+------------------------------------------------------------------------------
+- Architecture: Modern, multi-story buildings with light-colored facades (white, beige) and contemporary design, featuring some red accents on window frames and awnings. High-rise structures are visible in the distant background.
+- Room: Outdoor urban street / pedestrian promenade with commercial spaces and a cafe area.
+- Furniture: Outdoor cafe seating (white umbrellas, black tables, black chairs), red minimalist benches, and abstract sculptures.
+- Plants: Several mature palm trees are strategically placed along the promenade, casting soft shadows.
+- Props: Modern abstract art sculptures (some resembling clocks, others with black and red splatters), outdoor cafe setup.
+- Weather: Bright, clear sky with a slight atmospheric haze, indicative of a warm, sunny day.
+- Season: Current / timeless
+- Time of Day: Daylight, slightly warm.
+- Mood: Vibrant, modern, clean, and inviting urban atmosphere.
+- Textures: Smooth paving stones, glass, concrete, building plaster, foliage of palm trees, and metal elements on furniture.
+- Materials: As visible in background image
+
+------------------------------------------------------------------------------
+12B. BACKGROUND ANALYSIS
+------------------------------------------------------------------------------
+- Architecture: Modern, multi-story buildings with light-colored facades (white, beige) and contemporary design, featuring some red accents on window frames and awnings. High-rise structures are visible in the distant background.
+- Room Type: Outdoor urban street / pedestrian promenade with commercial spaces and a cafe area.
+- Perspective: Wide street view, looking down a boulevard with buildings lining both sides, creating a clear vanishing point in the distance. The perspective is slightly elevated, suggesting a wide, open urban space.
+- Floor: Light grey / off-white large format tiled pavement, clean and well-maintained.
+- Walls: Predominantly light-colored (white, cream) building facades, some with large red-framed windows and dark commercial storefronts.
+- Furniture: Outdoor cafe seating (white umbrellas, black tables, black chairs), red minimalist benches, and abstract sculptures.
+- Plants: Several mature palm trees are strategically placed along the promenade, casting soft shadows.
+- Decor: Modern abstract art sculptures (some resembling clocks, others with black and red splatters), outdoor cafe setup.
+- Weather: Bright, clear sky with a slight atmospheric haze, indicative of a warm, sunny day.
+- Lighting: Natural daylight, bright and even ambient light with soft, diffused shadows. The primary light source appears to be from above and slightly to the left, creating gentle highlights and minimal contrast.
+- Mood: Vibrant, modern, clean, and inviting urban atmosphere.
+- Textures: Smooth paving stones, glass, concrete, building plaster, foliage of palm trees, and metal elements on furniture.
+- Materials: As visible in background image
+- Camera Position: Eye-level with a standing person, providing a clear view down the street.
+- Negative Space: Significant open space in the foreground and mid-ground, perfect for character movement and interaction, with architectural elements providing a structured backdrop.
+
+------------------------------------------------------------------------------
+13. LIGHTING PACKAGE
+------------------------------------------------------------------------------
+- Key Light: Natural daylight, soft overhead light with subtle fill from the environment.
+- Fill Light: Natural ambient light.
+- Back Light: Subtle separation from background when available in plate
+- Practical Lights: Reuse practicals visible in background image only
+- Natural Light: Sunny with clear skies.
+- Color Temperature: Daylight, slightly warm.
+- Shadow Softness: Soft diffused light.
+- Contrast Ratio: Medium contrast to maintain a natural, bright daylight feel.
+- Reflection: Avoid specular clips on product packaging
+- Continuity Rule: Keep key direction, temperature, and softness identical across all scenes.
+
+------------------------------------------------------------------------------
+14. CAMERA PACKAGE
+------------------------------------------------------------------------------
+- Camera Body: ARRI ALEXA Mini LF
+- Lens: Zeiss Supreme Prime
+- Focal Length: 50mm
+- ISO: 800
+- Aperture: f/2.8
+- Shutter: 1/60
+- White Balance: Daylight (5600K)
+- FPS: 30
+- Composition: Dynamic framing with leading lines from architecture, character often positioned off-center.
+- Framing: Headroom and lead room adjusted for movement and gaze.
+- Safe Area: Keep faces, logos, and CTA text inside 10% margins
+- Camera Height: Eye-level
+- Camera Distance: Medium shot to close-up emphasis
+- Movement: Smooth, subtle tracking or push-in, handheld for natural feel
+- Shot Type: Medium shot to close-up emphasis
+- Rule of Thirds: True
+- Leading Lines: Utilize the street and building lines to guide the viewer's eye towards the subject and deeper into the scene.
+
+------------------------------------------------------------------------------
+15. CINEMATIC LANGUAGE
+------------------------------------------------------------------------------
+- Genre: Commercial brand film
+- Visual Style: Modern ecommerce, clean, bright, and aspirational.
+- Film Look: Clean, contemporary, high-definition commercial with vibrant colors and sharp details.
+- Color Grade: Bright and airy, slightly desaturated tones with ASOS brand colors (red, black, white) popping. Warm highlights, neutral shadows.
+- Contrast: Medium contrast to maintain a natural, bright daylight feel.
+- Film Stock: Digital clean, high dynamic range.
+- Mood: Confident, energetic, inspiring, and accessible.
+- Transitions: Primarily quick, clean cuts to maintain pace, with occasional subtle cross-dissolves for smoother scene changes.
+- Pacing: Fast-paced and dynamic, suitable for Instagram Reels, with moments of focus on product interaction.
+
+------------------------------------------------------------------------------
+16. SCENE CONTINUITY
+------------------------------------------------------------------------------
+- Character Position: Keep subject framed consistently relative to background vanishing lines
+- Background Continuity: Reuse the same uploaded background plate across all scenes
+- Wardrobe Continuity: Identical wardrobe across all scenes unless a scripted change is explicit.
+- Product Continuity: Same hero product SKU, orientation, and packaging finish throughout
+- Lighting Continuity: Keep key direction, temperature, and softness identical across all scenes.
+- Camera Continuity: Stay within declared lens kit and white balance; avoid unexplained jump cuts in exposure
+- Weather Continuity: Lock weather/atmosphere: Bright, clear sky with a slight atmospheric haze, indicative of a warm, sunny day.
+- Time Continuity: Lock time of day: Daylight, slightly warm.
+
+------------------------------------------------------------------------------
+17. MOTION PACKAGE
+------------------------------------------------------------------------------
+- Body Motion: Relaxed but attentive posture, often with a slight weight shift.
+- Head Motion: Smooth, deliberate head turns to engage with the camera or survey the environment.
+- Eye Motion: Direct, engaging eye contact with the lens when speaking, occasionally glancing at the phone screen or surroundings.
+- Hair Motion: Subtle natural hair movement; no wind unless in plate
+- Fabric Motion: Soft fabric response to gesture only
+- Walking Speed: Confident, natural stride, purpose-driven.
+- Breathing: Subtle, relaxed breathing.
+- Blinking: Natural, infrequent blinking.
+- Idle Animation: Micro-movements to avoid robotic stillness
+- Talking: Clear, articulate delivery with natural conversational flow and varied intonation.
+- Hand Gestures: Moderate, open hand gestures to emphasize points, natural interaction with the phone.
+- Smile: Warm, genuine, and approachable smile, varying in intensity based on the script.
+
+------------------------------------------------------------------------------
+18. PRODUCT INTERACTION
+------------------------------------------------------------------------------
+- Holding: Comfortably holding the smartphone in one hand (left), natural grip.
+- Showing: Holding the phone slightly towards the camera to display the ASOS interface, ensuring screen is visible.
+- Opening: Swiping up/tapping on the phone screen to open the ASOS app or website.
+- Using: Scrolling through product feeds, tapping on items, adding to cart (simulated).
+- Rotating: Subtle rotation of the phone to show different aspects of the app or product listings.
+- Picking: Smooth, deliberate action of picking up or putting away the phone.
+- Pointing: Gentle tap or swipe on the screen to highlight features, or pointing to the ASOS logo on the bag.
+- Demonstrating: Showcasing the ease of navigation and variety of products within the ASOS app.
+
+------------------------------------------------------------------------------
+19. FULL COMMERCIAL SCRIPT (MARKETING COPY)
+------------------------------------------------------------------------------
+HOOK: Ever feel like staying fashion-forward means blowing your budget?
+
+PROBLEM: It's tough finding all your favorite brands in one secure, budget-friendly place, right? And getting personalized picks that truly get your style?
+
+SOLUTION: Enter ASOS: your ultimate fashion marketplace, where the biggest brands meet your budget.
+
+BENEFITS: Discover thousands of styles, from dresses to jeans, bags to sportswear – all while we keep your info safe and suggest exactly what you'll love.
+
+TRUST: Join millions worldwide who trust ASOS to keep their style fresh and their shopping secure.
+
+CTA: Ready to redefine your style? Sign up for ASOS today and unlock endless fashion possibilities!
+
+TIMED VOICEOVER SECTIONS:
+  [Hook | 5s] Ever feel like staying fashion-forward means blowing your budget?
+  [Problem | 5s] It's tough finding all your favorite brands in one secure, budget-friendly place, right? And getting personalized picks that truly get your style?
+  [Solution | 5s] Enter ASOS: your ultimate fashion marketplace, where the biggest brands meet your budget.
+  [Benefits | 5s] Discover thousands of styles, from dresses to jeans, bags to sportswear – all while we keep your info safe and suggest exactly what you'll love.
+  [Trust | 5s] Join millions worldwide who trust ASOS to keep their style fresh and their shopping secure.
+  [CTA | 5s] Ready to redefine your style? Sign up for ASOS today and unlock endless fashion possibilities!
+
+------------------------------------------------------------------------------
+20. VOICE PACKAGE
+------------------------------------------------------------------------------
+- Voice Name: Fatima (AE Female - Professional)
+- Voice ID: en-AE-FatimaNeural
+- Gender: female
+- Language: English
+- Accent: Middle Eastern Accented English
+- Emotion / Style: Clear, direct, and confident, reflecting 'Straight talking' and 'Just the essentials.' It should be informative and empowering, aligning with 'You're in control,' while maintaining a friendly and approachable tone.
+- Pitch: 0
+- Speed: 1.0
+- Energy: Balanced and engaging
+- Pauses: Natural commas and CTA breaths
+- Pronunciation: Clear brand and product names
+
+------------------------------------------------------------------------------
+21. AUDIO PACKAGE
+------------------------------------------------------------------------------
+- Voice: voice_name: Fatima (AE Female - Professional), voice_id: en-AE-FatimaNeural, gender: female, language: English, accent: Middle Eastern Accented English, emotion: Clear, direct, and confident, reflecting 'Straight talking' and 'Just the essentials.' It should be informative and empowering, aligning with 'You're in control,' while maintaining a friendly and approachable tone., pitch: 0, speed: 1.0, energy: Balanced and engaging, pauses: Natural commas and CTA breaths, pronunciation: Clear brand and product names, profile: {'voice_id': 'en-AE-FatimaNeural', 'voice_name': 'Fatima (AE Female - Professional)', 'language': 'English', 'accent': 'Middle Eastern Accented English', 'gender': 'female', 'style': "Clear, direct, and confident, reflecting 'Straight talking' and 'Just the essentials.' It should be informative and empowering, aligning with 'You're in control,' while maintaining a friendly and approachable tone."}
+- Music: Upbeat, modern electronic pop or indie-pop.
+- Background Music: Upbeat, modern electronic pop or indie-pop.
+- Ambient: City street ambience.
+- Room Tone: City street ambience.
+- SFX: {'scene_number': 1, 'sfx': 'Subtle ambient city bustle (distant traffic, light chatter).', 'ambience': 'City street ambience.'}, {'scene_number': 2, 'sfx': "Subtle 'ding' or 'notification' sound effect as he glances at his phone.", 'ambience': 'City street ambience.'}, {'scene_number': 3, 'sfx': "Subtle 'whoosh' or 'reveal' sound as the ASOS app is shown on screen.", 'ambience': 'City street ambience, slightly more pronounced.'}, {'scene_number': 4, 'sfx': "Subtle 'swipes' and 'taps' as he interacts with the phone, soft ambient tram sounds in the distance.", 'ambience': 'Dynamic city street ambience with faint tram sounds.'}, {'scene_number': 5, 'sfx': "Soft 'whoosh' or 'sparkle' sound as the ASOS logo appears on screen, followed by a final, upbeat musical flourish.", 'ambience': 'City street ambience fades out slightly.'}
+- Transitions: Subtle whoosh / soft cut tails only when supporting visual transitions
+- Mix Notes: VO front and center; music ducked under speech; SFX sparse and branded
+- Tempo: Mid-to-fast tempo
+- BPM: 120
+- Voice EQ: Broadcast VO: gentle high-shelf, de-ess if needed
+
+------------------------------------------------------------------------------
+22. CAPTION / GRAPHICS PACKAGE
+------------------------------------------------------------------------------
+- Header: ASOS
+- Lower Third: The Fashion-Forward Shopper | ASOS
+- Product Name: Fashion marketplace
+- Benefits Text: Discover thousands of styles, from dresses to jeans, bags to sportswear – all while we keep your info safe and suggest exactly what you'll love.
+- CTA Text: Ready to redefine your style? Sign up for ASOS today and unlock endless fashion possibilities!
+- End Screen: ASOS · Ready to redefine your style? Sign up for ASOS today and unlock endless fashion possibilities!
+- Captions Style: Clean commercial overlays, high contrast text on soft scrim
+- Animation Style: Subtle fade / slide-up captions; logo soft-ease end bumper
+
+------------------------------------------------------------------------------
+23. SCENE-BY-SCENE PRODUCTION PACKAGE (5 SCENES / 30s)
+------------------------------------------------------------------------------
+MARKETING TIMELINE (Hook → CTA):
+  0.0–5.0s | Hook: Ever feel like staying fashion-forward means blowing your budget?
+  5.0–10.0s | Problem: It's tough finding all your favorite brands in one secure, budget-friendly place, right? And getting personalized picks that truly get your style?
+  10.0–15.0s | Solution: Enter ASOS: your ultimate fashion marketplace, where the biggest brands meet your budget.
+  15.0–20.0s | Benefits: Discover thousands of styles, from dresses to jeans, bags to sportswear – all while we keep your info safe and suggest exactly what you'll love.
+  20.0–25.0s | Trust: Join millions worldwide who trust ASOS to keep their style fresh and their shopping secure.
+  25.0–30.0s | CTA: Ready to redefine your style? Sign up for ASOS today and unlock endless fashion possibilities!
+
+SCENE TIMELINE:
+  Scene 1: 0.0s–5.0s (5.0s) — Hook - capture user attention with a relatable pain point.
+  Scene 2: 5.0s–10.0s (5.0s) — Problem - articulate the viewer's challenge.
+  Scene 3: 10.0s–15.0s (5.0s) — Solution - introduce ASOS as the answer.
+  Scene 4: 15.0s–25.0s (10.0s) — Benefits + Trust - elaborate on offerings and build credibility.
+  Scene 5: 25.0s–30.0s (5.0s) — CTA - prompt the viewer to take action.
+
+**********************************************************************
+SCENE 1 — Hook - capture user attention with a relatable pain point.
+**********************************************************************
+Timing: 0.0s → 5.0s (5.0s)
+Location: Modern urban street with commercial buildings and cafe seating.
+Transition: Cut
+
+CAMERA:
+  Type: Steadicam
+  Lens: 50mm prime
+  Distance: Medium Shot (from waist up)
+  Movement: Slowly tracking backward as the character walks forward, maintaining consistent distance.
+  Framing: Character centered, with leading lines of the street guiding focus.
+  Angle: Eye-level
+  Focus: Shallow depth of field, character sharp, background softly blurred.
+
+LIGHTING:
+  Direction: Natural daylight, soft overhead light with subtle fill from the environment.
+  Temperature: Daylight, slightly warm.
+  Softness: Soft diffused light.
+  Intensity: Natural ambient light.
+  Weather: Sunny with clear skies.
+
+ENVIRONMENT:
+  Architecture: Modern light-colored buildings with red accents, creating a clean urban backdrop.
+  Furniture: Minimalist red benches and distant cafe seating visible on the sides.
+  Decor: Abstract sculptures in the mid-ground.
+
+CHARACTER:
+  Action: Walking towards the camera, looking directly at the lens, holding his phone, with a thoughtful, slightly questioning expression.
+  Gestures: Slight shrug with hands, implying a common dilemma, then a subtle lift of the phone.
+  Expression: Empathetic and inviting.
+  Smile: Subtle, questioning smile.
+  Eye Contact: Direct eye contact with the lens, engaging the viewer.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "Ever feel like staying fashion-forward means blowing your budget?"
+
+MUSIC / SFX:
+  Music: Upbeat, modern electronic pop intro track begins, mid-tempo.
+  SFX: Subtle ambient city bustle (distant traffic, light chatter).
+  Ambience: City street ambience.
+
+ON-SCREEN TEXT:
+  Captions: "Ever feel like staying fashion-forward means blowing your budget?"
+
+GENERATIVE VIDEO PROMPT:
+  A Steadicam Medium Shot (from waist up) shot on a 50mm prime lens, Slowly tracking backward as the character walks forward, maintaining consistent distance. movement, Character centered, with leading lines of the street guiding focus. framing. Environment: Modern light-colored buildings with red accents, creating a clean urban backdrop.. Lighting: Natural daylight, soft overhead light with subtle fill from the environment., Daylight, slightly warm.. Presenter: Walking towards the camera, looking directly at the lens, holding his phone, with a thoughtful, slightly questioning expression.; expression: Empathetic and inviting..
+
+**********************************************************************
+SCENE 2 — Problem - articulate the viewer's challenge.
+**********************************************************************
+Timing: 5.0s → 10.0s (5.0s)
+Location: Modern urban street with commercial buildings and cafe seating.
+Transition: Cut
+
+CAMERA:
+  Type: Handheld (simulated for slight natural motion)
+  Lens: 85mm portrait lens
+  Distance: Medium Close-up (chest up), focusing on his face and phone.
+  Movement: Slight push-in to emphasize the expression.
+  Framing: Character slightly off-center, allowing for visual space around the phone.
+  Angle: Eye-level
+  Focus: Shallow depth of field, sharp on character's face and phone, background softly blurred with bokeh.
+
+LIGHTING:
+  Direction: Natural daylight, soft fill light from the side.
+  Temperature: Daylight.
+  Softness: Soft diffused light.
+  Intensity: Natural ambient light.
+  Weather: Sunny.
+
+ENVIRONMENT:
+  Architecture: Softly blurred modern buildings in the background, providing context without distraction.
+  Furniture: Out of focus cafe umbrellas or palm trees in the background.
+  Decor: Subtly visible abstract sculptures.
+
+CHARACTER:
+  Action: Pauses walking, looks down at his phone with a slightly frustrated or reflective expression, then glances up at the camera.
+  Gestures: Subtle head shake, then a gesture with the phone towards the screen, as if showing a common online shopping dilemma.
+  Expression: Reflective, then empathetic.
+  Smile: No, concerned/thoughtful.
+  Eye Contact: Briefly looks at phone, then back to camera.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "It's tough finding all your favorite brands in one secure, budget-friendly place, right? And getting personalized picks that truly get your style?"
+
+MUSIC / SFX:
+  Music: Music continues, slightly more reflective during the 'problem' phrase.
+  SFX: Subtle 'ding' or 'notification' sound effect as he glances at his phone.
+  Ambience: City street ambience.
+
+ON-SCREEN TEXT:
+  Captions: "Tough finding brands + budget + personalization?"
+
+GENERATIVE VIDEO PROMPT:
+  A Handheld (simulated for slight natural motion) Medium Close-up (chest up), focusing on his face and phone. shot on a 85mm portrait lens lens, Slight push-in to emphasize the expression. movement, Character slightly off-center, allowing for visual space around the phone. framing. Environment: Softly blurred modern buildings in the background, providing context without distraction.. Lighting: Natural daylight, soft fill light from the side., Daylight.. Presenter: Pauses walking, looks down at his phone with a slightly frustrated or reflective expression, then glances up at the camera.; expression: Reflective, then empathetic..
+
+**********************************************************************
+SCENE 3 — Solution - introduce ASOS as the answer.
+**********************************************************************
+Timing: 10.0s → 15.0s (5.0s)
+Location: Modern urban street with commercial buildings.
+Transition: Cut
+
+CAMERA:
+  Type: Slider
+  Lens: 35mm wide-angle prime
+  Distance: Medium Shot, slightly wider to show more of the environment.
+  Movement: Smooth, slow slider movement from left to right, subtly revealing the urban environment.
+  Framing: Character positioned to the right of the frame, with the phone clearly visible and the ASOS logo on his bag prominent.
+  Angle: Eye-level
+  Focus: Character and phone in sharp focus, background slightly soft but recognizable.
+
+LIGHTING:
+  Direction: Natural daylight, even and bright.
+  Temperature: Daylight.
+  Softness: Soft diffused light.
+  Intensity: Natural ambient light.
+  Weather: Sunny.
+
+ENVIRONMENT:
+  Architecture: Modern buildings with clean lines and red accents, framing the shot.
+  Furniture: Distant elements of cafe seating or benches.
+  Decor: Abstract sculptures in the mid-ground.
+
+CHARACTER:
+  Action: A confident smile, holding the phone up slightly to reveal the ASOS app interface, gesturing towards the screen.
+  Gestures: Open hand gesture presenting the phone, then a subtle nod of approval.
+  Expression: Confident and welcoming.
+  Smile: Warm, confident smile.
+  Eye Contact: Direct eye contact, then briefly to the phone, then back to camera.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "Enter ASOS: your ultimate fashion marketplace, where the biggest brands meet your budget."
+
+MUSIC / SFX:
+  Music: Music becomes more uplifting and energetic, with a noticeable beat drop.
+  SFX: Subtle 'whoosh' or 'reveal' sound as the ASOS app is shown on screen.
+  Ambience: City street ambience, slightly more pronounced.
+
+ON-SCREEN TEXT:
+  Captions: "ASOS: Your ultimate fashion marketplace!"
+  Headlines: "ASOS: Biggest Brands, Your Budget."
+  Product Highlights: ASOS App Interface Shown
+
+GENERATIVE VIDEO PROMPT:
+  A Slider Medium Shot, slightly wider to show more of the environment. shot on a 35mm wide-angle prime lens, Smooth, slow slider movement from left to right, subtly revealing the urban environment. movement, Character positioned to the right of the frame, with the phone clearly visible and the ASOS logo on his bag prominent. framing. Environment: Modern buildings with clean lines and red accents, framing the shot.. Lighting: Natural daylight, even and bright., Daylight.. Presenter: A confident smile, holding the phone up slightly to reveal the ASOS app interface, gesturing towards the screen.; expression: Confident and welcoming..
+
+**********************************************************************
+SCENE 4 — Benefits + Trust - elaborate on offerings and build credibility.
+**********************************************************************
+Timing: 15.0s → 25.0s (10.0s)
+Location: Modern urban street, near the tram line.
+Transition: Cut
+
+CAMERA:
+  Type: Tracking shot (from the side)
+  Lens: 50mm prime
+  Distance: Medium Shot (full body visible as he walks)
+  Movement: Tracking alongside the character as he walks, keeping him in the frame. Then a slight push-in when he makes eye contact for 'trust'.
+  Framing: Character dynamically positioned in the frame, allowing for movement and showing the environment.
+  Angle: Eye-level
+  Focus: Character sharp, with the tram and city elements forming a dynamic, slightly blurred background.
+
+LIGHTING:
+  Direction: Natural daylight, consistent with previous scenes.
+  Temperature: Daylight.
+  Softness: Soft diffused light.
+  Intensity: Natural ambient light.
+  Weather: Sunny.
+
+ENVIRONMENT:
+  Architecture: Modern buildings, with the tram line and a tram visible in the background, showcasing the active urban setting.
+  Furniture: Palm trees and distant street furniture.
+  Decor: Abstract sculptures continue to be part of the visual language.
+
+CHARACTER:
+  Action: Walking confidently along the street, occasionally looking at his phone and swiping, then making eye contact with the camera, a reassuring smile. He gestures to the ASOS bag on his hip.
+  Gestures: Swipes on phone to simulate browsing, points to the ASOS logo on his bag, then a reassuring hand gesture towards the viewer.
+  Expression: Engaging and trustworthy.
+  Smile: Reassuring, confident smile.
+  Eye Contact: Alternates between looking at the phone and engaging the camera.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "Discover thousands of styles, from dresses to jeans, bags to sportswear – all while we keep your info safe and suggest exactly what you'll love. Join millions worldwide who trust ASOS to keep their style fresh and their shopping secure."
+
+MUSIC / SFX:
+  Music: Music builds slightly, becoming more empowering and confident.
+  SFX: Subtle 'swipes' and 'taps' as he interacts with the phone, soft ambient tram sounds in the distance.
+  Ambience: Dynamic city street ambience with faint tram sounds.
+
+ON-SCREEN TEXT:
+  Captions: "Thousands of styles. Secure shopping. Personalized picks. Join millions!"
+  Headlines: "Shop Smart. Shop Secure. Shop ASOS."
+  Product Highlights: Wide Range of Styles, Secure Shopping, Personalized Suggestions
+
+GENERATIVE VIDEO PROMPT:
+  A Tracking shot (from the side) Medium Shot (full body visible as he walks) shot on a 50mm prime lens, Tracking alongside the character as he walks, keeping him in the frame. Then a slight push-in when he makes eye contact for 'trust'. movement, Character dynamically positioned in the frame, allowing for movement and showing the environment. framing. Environment: Modern buildings, with the tram line and a tram visible in the background, showcasing the active urban setting.. Lighting: Natural daylight, consistent with previous scenes., Daylight.. Presenter: Walking confidently along the street, occasionally looking at his phone and swiping, then making eye contact with the camera, a reassuring smile. He gestures to the ASOS bag on his hip.; expression: Engaging and trustworthy..
+
+**********************************************************************
+SCENE 5 — CTA - prompt the viewer to take action.
+**********************************************************************
+Timing: 25.0s → 30.0s (5.0s)
+Location: Modern urban street, near a clear, open section.
+Transition: Cut to final graphic
+
+CAMERA:
+  Type: Tripod / Static
+  Lens: 50mm prime
+  Distance: Medium Close-up (chest up), focusing on the character's face and the phone.
+  Movement: Static shot, possibly a very subtle, almost imperceptible push-in to emphasize the final call to action.
+  Framing: Character centered, with the ASOS logo on the bag and the phone screen clearly visible.
+  Angle: Eye-level
+  Focus: Sharp focus on the character and the phone, background gently blurred.
+
+LIGHTING:
+  Direction: Natural daylight, bright and even.
+  Temperature: Daylight.
+  Softness: Soft diffused light.
+  Intensity: Natural ambient light.
+  Weather: Sunny.
+
+ENVIRONMENT:
+  Architecture: Clean, modern building facade in the background, minimal distractions.
+  Furniture: Minimal, out-of-focus elements.
+  Decor: Clean background.
+
+CHARACTER:
+  Action: Stops, turns fully to face the camera, holding the phone clearly displaying the ASOS app, a broad, inviting smile.
+  Gestures: Extends the phone slightly towards the camera, a welcoming open-hand gesture with the other hand.
+  Expression: Energetic and enthusiastic.
+  Smile: Broad, genuine, inviting smile.
+  Eye Contact: Direct and strong eye contact.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "Ready to redefine your style? Sign up for ASOS today and unlock endless fashion possibilities!"
+
+MUSIC / SFX:
+  Music: Music swells to a positive, energetic crescendo, then fades slightly for voiceover clarity.
+  SFX: Soft 'whoosh' or 'sparkle' sound as the ASOS logo appears on screen, followed by a final, upbeat musical flourish.
+  Ambience: City street ambience fades out slightly.
+
+ON-SCREEN TEXT:
+  Captions: "Redefine your style! Sign up for ASOS today!"
+  Headlines: "SIGN UP FOR ASOS NOW!"
+  Product Highlights: Unlock Endless Fashion Possibilities!
+
+GENERATIVE VIDEO PROMPT:
+  A Tripod / Static Medium Close-up (chest up), focusing on the character's face and the phone. shot on a 50mm prime lens, Static shot, possibly a very subtle, almost imperceptible push-in to emphasize the final call to action. movement, Character centered, with the ASOS logo on the bag and the phone screen clearly visible. framing. Environment: Clean, modern building facade in the background, minimal distractions.. Lighting: Natural daylight, bright and even., Daylight.. Presenter: Stops, turns fully to face the camera, holding the phone clearly displaying the ASOS app, a broad, inviting smile.; expression: Energetic and enthusiastic..
+
+------------------------------------------------------------------------------
+24. ENDING / CALL TO ACTION
+------------------------------------------------------------------------------
+- End Screen: ASOS · Ready to redefine your style? Sign up for ASOS today and unlock endless fashion possibilities!
+- CTA Text: Ready to redefine your style? Sign up for ASOS today and unlock endless fashion possibilities!
+
+
+------------------------------------------------------------------------------
+25. RENDERING SETTINGS
+------------------------------------------------------------------------------
+- Platform: Instagram Reels
+- Resolution: 1080x1920
+- FPS: 30
+- Aspect Ratio: 9:16
+- Codec: H.264 High / H.265 optional for archive
+- HDR: False
+- Bitrate: 8–15 Mbps for 1080p delivery
+- Output Format: mp4
+- Compression: H.264 high profile
+- Duration: 30
+
+------------------------------------------------------------------------------
+26. PLATFORM OPTIMIZATION
+------------------------------------------------------------------------------
+- Instagram: aspect=9:16; length=15–30s preferred; notes=Captions on; first 3s hook critical
+- Youtube: aspect=16:9 or 9:16 Shorts; length=30s+ ok; notes=End screen + cards
+- Tiktok: aspect=9:16; length=15–30s; notes=Native feel, fast hook
+- Facebook: aspect=1:1 or 9:16; length=15–30s; notes=Captions mandatory; silent-autoplay
+- Linkedin: aspect=1:1 or 16:9; length=15–30s; notes=Professional tone; soft CTA
+- Pinterest: aspect=9:16 or 2:3; length=15–30s; notes=Lifestyle stills energy
+- Website: aspect=9:16; length=30s; notes=Hero banner / PDP embed
+- Heygen: aspect=9:16; length=30s; notes=talking_photo + image background payload
+- Primary Platform: Instagram Reels
+
+------------------------------------------------------------------------------
+27. PROVIDER SETTINGS
+------------------------------------------------------------------------------
+- heygen: FILLED
+- gemini_video: STUB (reserved)
+- veo: STUB (reserved)
+- runway: STUB (reserved)
+- kling: STUB (reserved)
+- pika: STUB (reserved)
+- luma: STUB (reserved)
+  HeyGen avatar: history:b0a751f09b8d:avatar
+  HeyGen voice: en-AE-FatimaNeural
+  HeyGen resolution: 1080x1920
+  HeyGen scenes: 5
+
+------------------------------------------------------------------------------
+28. AI PROMPT PACKAGE
+------------------------------------------------------------------------------
+MASTER PROMPT:
+  Create a 30s 9:16 commercial for ASOS. Objective: Sales & Conversions. USP: ASOS offers customers access to the biggest brands.. Presenter matching The Fashion-Forward Shopper. Visual style: Modern ecommerce, clean, bright, and aspirational.. End with CTA: Ready to redefine your style? Sign up for ASOS today and unlock endless fashion possibilities!.
+
+NEGATIVE PROMPT:
+  Do not change wardrobe mid-video; do not invent new background architecture; no distorted hands/faces; no watermark; no competing logos; no oversaturated grade; no text overlapping face; no inconsistent lighting direction.
+
+CAMERA PROMPT: ARRI ALEXA Mini LF, Zeiss Supreme Prime, ISO 800, f/2.8, shutter 1/60, WB Daylight (5600K), 30fps, Dynamic framing with leading lines from architecture, character often positioned off-center.
+LIGHTING PROMPT: Key: Natural daylight, soft overhead light with subtle fill from the environment.; Fill: Natural ambient light.; Temp: Daylight, slightly warm.; Softness: Soft diffused light.
+MOTION PROMPT: Body: Relaxed but attentive posture, often with a slight weight shift.; Head: Smooth, deliberate head turns to engage with the camera or survey the environment.; Eyes: Direct, engaging eye contact with the lens when speaking, occasionally glancing at the phone screen or surroundings.; Idle: Micro-movements to avoid robotic stillness
+VOICE PROMPT: Fatima (AE Female - Professional) (female, Middle Eastern Accented English), style: Clear, direct, and confident, reflecting 'Straight talking' and 'Just the essentials.' It should be informative and empowering, aligning with 'You're in control,' while maintaining a friendly and approachable tone., speed 1.0, energy Balanced and engaging
+BACKGROUND PROMPT: Modern, multi-story buildings with light-colored facades (white, beige) and contemporary design, featuring some red accents on window frames and awnings. High-rise structures are visible in the distant background., Outdoor urban street / pedestrian promenade with commercial spaces and a cafe area., Outdoor cafe seating (white umbrellas, black tables, black chairs), red minimalist benches, and abstract sculptures., Vibrant, modern, clean, and inviting urban atmosphere., Bright, clear sky with a slight atmospheric haze, indicative of a warm, sunny day., Daylight, slightly warm.
+
+SCENE PROMPTS:
+  Scene 1: Medium Shot (from waist up) Steadicam on 50mm prime, Slowly tracking backward as the character walks forward, maintaining consistent distance., Daylight, slightly warm. light from Natural daylight, soft overhead light with subtle fill from the environment.. Presenter Walking towards the camera, looking directly at the lens, holding his phone, with a thoughtful, slightly questioning expression., Empathetic and inviting., in Modern light-colored buildings with red accents, creating a clean urban backdrop..
+  Scene 2: Medium Close-up (chest up), focusing on his face and phone. Handheld (simulated for slight natural motion) on 85mm portrait lens, Slight push-in to emphasize the expression., Daylight. light from Natural daylight, soft fill light from the side.. Presenter Pauses walking, looks down at his phone with a slightly frustrated or reflective expression, then glances up at the camera., Reflective, then empathetic., in Softly blurred modern buildings in the background, providing context without distraction..
+  Scene 3: Medium Shot, slightly wider to show more of the environment. Slider on 35mm wide-angle prime, Smooth, slow slider movement from left to right, subtly revealing the urban environment., Daylight. light from Natural daylight, even and bright.. Presenter A confident smile, holding the phone up slightly to reveal the ASOS app interface, gesturing towards the screen., Confident and welcoming., in Modern buildings with clean lines and red accents, framing the shot..
+  Scene 4: Medium Shot (full body visible as he walks) Tracking shot (from the side) on 50mm prime, Tracking alongside the character as he walks, keeping him in the frame. Then a slight push-in when he makes eye contact for 'trust'., Daylight. light from Natural daylight, consistent with previous scenes.. Presenter Walking confidently along the street, occasionally looking at his phone and swiping, then making eye contact with the camera, a reassuring smile. He gestures to the ASOS bag on his hip., Engaging and trustworthy., in Modern buildings, with the tram line and a tram visible in the background, showcasing the active urban setting..
+  Scene 5: Medium Close-up (chest up), focusing on the character's face and the phone. Tripod / Static on 50mm prime, Static shot, possibly a very subtle, almost imperceptible push-in to emphasize the final call to action., Daylight. light from Natural daylight, bright and even.. Presenter Stops, turns fully to face the camera, holding the phone clearly displaying the ASOS app, a broad, inviting smile., Energetic and enthusiastic., in Clean, modern building facade in the background, minimal distractions..
+
+------------------------------------------------------------------------------
+29. VALIDATION REPORT
+------------------------------------------------------------------------------
+- Passed: True
+- Summary: All critical quality checks passed (score 96/100)
+- Overall Score: 96/100
+  [PASS] cta_present: CTA text is present
+  [PASS] scenes_count: Expected 5 scenes, found 5
+  [PASS] duration_correct: Scene durations sum to 30.0s (target 30s)
+  [PASS] length: Length check 30s vs 30s
+  [PASS] platform_compatible: Platform=Instagram Reels, aspect=9:16
+  [PASS] brand_match: Brand 'ASOS' consistent across sections
+  [PASS] brand_consistency: Brand consistency alias
+  [PASS] persona_match: Persona 'The Fashion-Forward Shopper' consistent
+  [PASS] persona_consistency: Persona consistency alias
+  [PASS] dialogue_match: Every scene has dialogue or voiceover
+  [PASS] dialogue_consistency: Dialogue continuity alias
+  [PASS] grammar: Core marketing copy blocks present and non-trivial
+  [PASS] camera_match: All scenes include camera specs
+  [PASS] camera_continuity: Camera continuity alias
+  [PASS] scene_match: Scenes have purposes defined
+  [WARN] lighting_continuity: Lighting gaps=[] unique_directions=['natural daylight, even and bright.', 'natural daylight, consistent with previous scenes.', 'natural daylight, soft overhead light with subtle fill from the environment.', 'natural daylight, soft fill light from the side.', 'natural daylight, bright and even.']
+  [PASS] clothing_continuity: Wardrobe continuity rule and appearance defined
+  [PASS] background_continuity: Background analysis and per-scene environment present
+  [PASS] product_consistency: Products section present
+  [PASS] creative_strategy: Creative strategy defined
+  [PASS] prompt_quality: Prompt package master + negative prompts present
+  [PASS] character_dna: Character DNA present
+  [PASS] scene_continuity: Scene continuity rules present
+
+------------------------------------------------------------------------------
+30. ASSET MANIFEST
+------------------------------------------------------------------------------
+- Avatar: history:b0a751f09b8d:avatar
+- Background: history:b0a751f09b8d:background
+- Logo: brand:ASOS:logo
+- Product Images: Fashion marketplace, Women's Bags & Purses, Women's Gifts, Women's Partywear
+- Icons: brand icon set (minimal line)
+- Music: Upbeat, modern electronic pop or indie-pop.
+- Voice: en-AE-FatimaNeural
+- Fonts: primary: Brand sans-serif display, secondary: Clean editorial sans, captions: Bold geometric sans for mobility readability
+- Animations: caption fade / logo bumper
+
+------------------------------------------------------------------------------
+31. ANALYTICS METADATA
+------------------------------------------------------------------------------
+- Campaign ID: b0a751f09b8d
+- Version: 2.0.0
+- Generation Time: 2026-07-16T09:22:55.814346+00:00
+- LLM Used: gemini-2.5-flash
+- Prompt Version: creative_package.v3
+- Model Version: gemini-2.5-flash
+- Language: English
+- Country: United Arab Emirates
+- Created By: ADNOVA Creative Director Pipeline
+- KPI: Sales & Conversions
+
+------------------------------------------------------------------------------
+32. FUTURE EXPANSION (RESERVED)
+------------------------------------------------------------------------------
+- Lip Sync: Planned — provider-specific lip sync pass
+- Subtitles: Planned — auto SRT/VTT export
+- Translations: Planned — multi-language package fork
+- A/B Variants: Planned — hook/CTA variants
+- Multiple Presenters: Planned — multi-avatar cutdowns
+- Interactive Video: Planned — clickable CTA layers
+- Localization: Planned — region currency/legal overlays
+- Dynamic CTA: Planned — feed-driven CTA swap
+
+------------------------------------------------------------------------------
+33. DIRECTOR NOTES
+------------------------------------------------------------------------------
+Produce a complete 30-second commercial for ASOS on Instagram Reels, aspect 9:16. Lock wardrobe, lighting direction, and background architecture. Deliver presenter DNA for The Fashion-Forward Shopper with voice Fatima (AE Female - Professional). Hero product: Fashion marketplace. End on logo + CTA: "Ready to redefine your style? Sign up for ASOS today and unlock endless fashion possibilities!".
+
+==============================================================================
+END OF MASTER COMMERCIAL VIDEO GENERATION SCRIPT
+==============================================================================

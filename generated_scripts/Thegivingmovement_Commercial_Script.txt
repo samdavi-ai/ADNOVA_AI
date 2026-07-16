@@ -1,0 +1,845 @@
+==============================================================================
+MASTER COMMERCIAL VIDEO GENERATION SCRIPT
+A–Z Complete Production Bible (Single Source Document)
+==============================================================================
+
+TITLE: Thegivingmovement — Promote Thegivingmovement Activewear / streetwear collection and drive conversions
+PACKAGE ID: pkg_aa741a749bf7
+SCHEMA: creative_package.v3
+CREATED: 2026-07-16T09:21:03.647720+00:00
+VERSION: 2.0.0
+AGENCY: ADNOVA
+LANGUAGE: English | COUNTRY: United Arab Emirates | REGION: 
+
+------------------------------------------------------------------------------
+0. CREATIVE BRIEF
+------------------------------------------------------------------------------
+- Campaign Objective: Sales & Conversions
+- Primary Message: Discover Thegivingmovement – born in Dubai, we blend cutting-edge fashion with ethical production, offering sustainable activewear and streetwear.
+- Secondary Message: Experience ultimate comfort, superior quality, and a modern aesthetic that transitions seamlessly from your workout to your city adventures. Look good, feel good, do good.
+- Key Takeaway: Discover Thegivingmovement – born in Dubai, we blend cutting-edge fashion with ethical production, offering sustainable activewear and streetwear.
+- Target Emotion: Desire + confidence after the brand solution
+- Brand Promise: Sustainable Activewear & Streetwear Clothing | Born in Dubai | Gym Clothing & Workout Clothes
+- Success KPI: Sales & Conversions lift within campaign window
+- Video Goal: Promote Thegivingmovement Activewear / streetwear collection and drive conversions
+
+------------------------------------------------------------------------------
+1. PROJECT METADATA
+------------------------------------------------------------------------------
+- Project Name: Thegivingmovement — Promote Thegivingmovement Activewear / streetwear collection and drive conversions
+- Project ID: pkg_aa741a749bf7
+- Brand: Thegivingmovement
+- Campaign ID: 7e1c7012bb28
+- Client: Thegivingmovement
+- Campaign Owner: ADNOVA Creative Director
+- Timezone: UTC
+- Schema: creative_package.v3
+
+------------------------------------------------------------------------------
+2. CAMPAIGN & PLATFORM SPECIFICATIONS
+------------------------------------------------------------------------------
+- Campaign Goal: Promote Thegivingmovement Activewear / streetwear collection and drive conversions
+- Campaign Type: Product Showcase
+- Marketing Objective: Sales & Conversions
+- Visual Style: modern ecommerce
+- Target Platform: Instagram Reels
+- Duration: 30 seconds
+- Aspect Ratio: 9:16
+- Resolution: 1080x1920
+- FPS: 30
+- Codec: H.264 High / H.265 optional for archive
+- HDR: False
+- Color Space: Rec.709
+- Bitrate: 8–15 Mbps for 1080p delivery
+- Output Format: mp4
+- Compression: H.264 high profile
+- Safe Area: Keep critical text within 10% margins
+- CTA: Learn More
+
+------------------------------------------------------------------------------
+3. BRAND INTELLIGENCE
+------------------------------------------------------------------------------
+- Brand Name: Thegivingmovement
+- Industry: activewear
+- USP: Sustainable Activewear & Streetwear Clothing | Born in Dubai | Gym Clothing & Workout Clothes
+- Personality: Shop new drops, Get inspired, Track orders, Friendly
+- Tone: Friendly
+- Brand Voice: Shop new drops, Get inspired, Track orders, Friendly
+- Colors: rgb(52,58,64), #000000, rgb(255,255,255), #343a40, rgb(34,34,34), #ff0000, rgb(31,31,31)
+- Logo Rules: Use official brand logo on end screen; maintain clear space; never cover presenter face.
+
+------------------------------------------------------------------------------
+4. PRODUCT INTELLIGENCE
+------------------------------------------------------------------------------
+
+PRODUCT 1 (HERO)
+- Product Name: Activewear / streetwear collection
+- SKU: Thegivingmovement-HERO-001
+- Category: activewear
+- Hero Product: True
+- Benefits: Experience ultimate comfort, superior quality, and a modern aesthetic that transitions seamlessly from your workout to your city adventures. Look good, feel good, do good.
+- Pain Points Solved: Depending on the product you have acquired, it may be necessary to keep a record of the transaction for business purposes or to enable us to respond to your concerns, Complaints, claims, concerns, or questions regarding third-party products should be directed to the third-party, GIVEAWAYS#TheGivingMovement GiveawayWe are calling on our conscious followers to help us continue to grow our movement, so we can keep creating a positive impact on the planet & humanity, together
+- Price Position: Accessible premium
+- Visual Priority: Primary — keep product readable in MCU/CU shots
+- Product Placement Rules: Hold or frame product clear of face; do not obscure logo; maintain brand orientation.
+
+------------------------------------------------------------------------------
+5. AUDIENCE INTELLIGENCE
+------------------------------------------------------------------------------
+- Primary Audience: Primary ideal client
+- Age: 25-44
+- Gender: All genders
+- Location: United Arab Emirates
+- Income: Budget
+- Lifestyle: Streetwear collection, Active lifestyle, Performance-minded, Community driven, Wellness focused, Mobile first
+- Buying Behaviour: Sustainable Activewear & Streetwear Clothing, Born in Dubai, Gym Clothing & Workout Clothes
+- Pain Points: Depending on the product you have acquired, it may be necessary to keep a record of the transaction for business purposes or to enable us to respond to your concerns, Complaints, claims, concerns, or questions regarding third-party products should be directed to the third-party, GIVEAWAYS#TheGivingMovement GiveawayWe are calling on our conscious followers to help us continue to grow our movement, so we can keep creating a positive impact on the planet & humanity, together
+- Motivations: Sustainable Activewear & Streetwear Clothing, Born in Dubai, Gym Clothing & Workout Clothes
+- Platforms Used: Instagram Reels
+
+------------------------------------------------------------------------------
+6. PERSONA INTELLIGENCE
+------------------------------------------------------------------------------
+- Name: Primary ideal client
+- Age: 25-44
+- Gender: All genders
+- Occupation: Relatable professional
+- Lifestyle: Streetwear collection, Active lifestyle, Performance-minded, Community driven, Wellness focused, Mobile first
+- Fashion: A layered activewear/streetwear ensemble consisting of a light beige/tan long-sleeve collared shirt, a dark grey/black sleeveless vest worn over it, and black athletic pants with a subtle dark grey stripe down the side.
+- Personality: Shop new drops, Get inspired, Track orders, Friendly
+- Speech Style: Friendly, Shop new drops, get inspired, track orders, and stay in the know - all on our app, medium pace
+- Walking Style: Confident and purposeful stride, not overly fast but with a sense of direction.
+- Smile Style: Confident, genuine, and friendly smile, conveying approachability and well-being.
+- Confidence: High, approachable
+- Energy: Balanced and engaging
+- Expressions: Thoughtful, transitioning to empathetic and engaging., Empathetic and understanding, acknowledging the challenge., Confident, welcoming, and proud., Confident, relaxed, and satisfied., Confident, inspiring, and inviting.
+- Eye Contact: Primarily direct to camera lens
+- Body Language: Open and inviting
+- Accessories: None visible.
+
+------------------------------------------------------------------------------
+6B. CREATIVE STRATEGY
+------------------------------------------------------------------------------
+- Unique Selling Proposition (USP): Sustainable Activewear & Streetwear Clothing | Born in Dubai | Gym Clothing & Workout Clothes
+- Emotional Hook: Tired of activewear that doesn't quite fit your conscious lifestyle or your street style?
+- Emotional Journey: Curiosity → Tension → Relief → Desire → Trust → Action
+- Desired Viewer Action: Ready to upgrade your wardrobe with purpose? Explore our new drops today. Learn More.
+- Success Metric: Sales & Conversions lift within campaign window
+- Brand Promise: Sustainable Activewear & Streetwear Clothing | Born in Dubai | Gym Clothing & Workout Clothes
+
+------------------------------------------------------------------------------
+7. MARKETING PSYCHOLOGY
+------------------------------------------------------------------------------
+- Pain Points: Depending on the product you have acquired, it may be necessary to keep a record of the transaction for business purposes or to enable us to respond to your concerns, Complaints, claims, concerns, or questions regarding third-party products should be directed to the third-party, GIVEAWAYS#TheGivingMovement GiveawayWe are calling on our conscious followers to help us continue to grow our movement, so we can keep creating a positive impact on the planet & humanity, together
+- Motivations: Sustainable Activewear & Streetwear Clothing, Born in Dubai, Gym Clothing & Workout Clothes
+
+AIDA:
+  - Attention: Tired of activewear that doesn't quite fit your conscious lifestyle or your street style?
+  - Interest: It's a challenge to find versatile pieces that are both high-performance for the gym and effortlessly chic for everyday wear, all while being sustainable.
+  - Desire: Experience ultimate comfort, superior quality, and a modern aesthetic that transitions seamlessly from your workout to your city adventures. Look good, feel good, do good.
+  - Action: Ready to upgrade your wardrobe with purpose? Explore our new drops today. Learn More.
+PAS:
+  - Problem: It's a challenge to find versatile pieces that are both high-performance for the gym and effortlessly chic for everyday wear, all while being sustainable.
+  - Agitate: Tired of activewear that doesn't quite fit your conscious lifestyle or your street style?
+  - Solve: Discover Thegivingmovement – born in Dubai, we blend cutting-edge fashion with ethical production, offering sustainable activewear and streetwear.
+BAB:
+  - Before: It's a challenge to find versatile pieces that are both high-performance for the gym and effortlessly chic for everyday wear, all while being sustainable.
+  - After: Experience ultimate comfort, superior quality, and a modern aesthetic that transitions seamlessly from your workout to your city adventures. Look good, feel good, do good.
+  - Bridge: Discover Thegivingmovement – born in Dubai, we blend cutting-edge fashion with ethical production, offering sustainable activewear and streetwear.
+FAB:
+  - Features: Discover Thegivingmovement – born in Dubai, we blend cutting-edge fashion with ethical production, offering sustainable activewear and streetwear.
+  - Advantages: Experience ultimate comfort, superior quality, and a modern aesthetic that transitions seamlessly from your workout to your city adventures. Look good, feel good, do good.
+  - Benefits: Experience ultimate comfort, superior quality, and a modern aesthetic that transitions seamlessly from your workout to your city adventures. Look good, feel good, do good.
+StoryBrand:
+  - Hero: Primary ideal client
+  - Problem: It's a challenge to find versatile pieces that are both high-performance for the gym and effortlessly chic for everyday wear, all while being sustainable.
+  - Guide: Thegivingmovement
+  - Plan: Discover Thegivingmovement – born in Dubai, we blend cutting-edge fashion with ethical production, offering sustainable activewear and streetwear.
+  - Call To Action: Ready to upgrade your wardrobe with purpose? Explore our new drops today. Learn More.
+  - Success: Experience ultimate comfort, superior quality, and a modern aesthetic that transitions seamlessly from your workout to your city adventures. Look good, feel good, do good.
+  - Failure Avoided: It's a challenge to find versatile pieces that are both high-performance for the gym and effortlessly chic for everyday wear, all while being sustainable.
+Hero Journey:
+  - Ordinary World: Streetwear collection, Active lifestyle, Performance-minded, Community driven
+  - Call To Adventure: Tired of activewear that doesn't quite fit your conscious lifestyle or your street style?
+  - Mentor Brand: Thegivingmovement
+  - Trials: It's a challenge to find versatile pieces that are both high-performance for the gym and effortlessly chic for everyday wear, all while being sustainable.
+  - Reward: Experience ultimate comfort, superior quality, and a modern aesthetic that transitions seamlessly from your workout to your city adventures. Look good, feel good, do good.
+  - Return With Elixir: Ready to upgrade your wardrobe with purpose? Explore our new drops today. Learn More.
+- Social Proof: Join thousands in our global movement. We're creating a positive impact on the planet & humanity, one stylish, sustainable piece at a time.
+- Scarcity: Limited campaign offer window
+- Authority: activewear credibility via brand story and trust line
+- Trust Signals: Join thousands in our global movement. We're creating a positive impact on the planet & humanity, one stylish, sustainable piece at a time., Sustainable Activewear & Streetwear Clothing | Born in Dubai | Gym Clothing & Workout Clothes
+- Loss Aversion: Without action, viewer stays stuck with: It's a challenge to find versatile pieces that are both high-performance for the gym and effortlessly chic for everyday wear, all while being sustainable.
+
+------------------------------------------------------------------------------
+8. BRAND VISUAL IDENTITY
+------------------------------------------------------------------------------
+- Primary Colors: rgb(52,58,64), #000000, rgb(255,255,255)
+- Secondary Colors: #343a40, rgb(34,34,34), #ff0000
+- Accent Colors: rgb(31,31,31)
+- Typography: primary: Brand sans-serif display, secondary: Clean editorial sans, captions: Bold geometric sans for mobility readability
+- Logo Rules: Use official brand logo on end screen; maintain clear space; never cover presenter face.
+- Logo Placement: End screen centered; optional lower-third watermark reserved; never cover presenter face
+- Icon Style: Minimal line icons matching brand weight
+- Illustration Style: Clean commercial photography-first; minimal illustration
+- Overlay Style: High-contrast captions on soft dark scrim; brand-palette accents only
+- Visual Mood: modern ecommerce
+- Graphic Style: Clean commercial overlays, high contrast text on soft scrim
+- Animation Style: Subtle fade / slide-up captions; logo soft-ease end bumper
+- Brand Guidelines: Use only brand palette hex values on overlays, Maintain wardrobe and lighting continuity across scenes, Logo only on end screen unless scripted, Captions respect 10% safe margins, Brand voice traits: Shop new drops, Get inspired, Track orders, Friendly
+- Brand Consistency Rules: Use only brand palette hex values on overlays, Maintain wardrobe and lighting continuity across scenes, Logo only on end screen unless scripted, Captions respect 10% safe margins
+
+------------------------------------------------------------------------------
+9. CHARACTER DNA
+------------------------------------------------------------------------------
+- Role: Brand spokesperson / ideal-customer presenter
+- Occupation: Relatable professional
+- Energy: Balanced and engaging
+- Confidence: High, approachable
+- Personality: Shop new drops, Get inspired, Track orders, Friendly
+- Speech Style: Friendly, Shop new drops, get inspired, track orders, and stay in the know - all on our app, medium pace
+- Speaking Style: Friendly, Shop new drops, get inspired, track orders, and stay in the know - all on our app, medium pace
+- Lifestyle: Streetwear collection, Active lifestyle, Performance-minded, Community driven, Wellness focused, Mobile first
+- Body Language: Open and inviting
+- Movement Style: Relaxed and balanced posture, with natural weight shifts. Engaged and open.
+- Walking Style: Confident and purposeful stride, not overly fast but with a sense of direction.
+- Gesture Style: Minimal but expressive hand gestures; open palms when emphasizing points, natural holding of the water bottle.
+- Eye Contact: Primarily direct to camera lens
+- Smile Type: Confident, genuine, and friendly smile, conveying approachability and well-being.
+- Personality Traits: Shop new drops, Get inspired, Track orders, Friendly
+
+------------------------------------------------------------------------------
+10. CHARACTER APPEARANCE
+------------------------------------------------------------------------------
+- Height: Approximately 5'10" - 6'0" (178-183 cm).
+- Weight: Lean, athletic build.
+- Body Type: Athletic and fit.
+- Hair: Short, dark brown hair.
+- Hair Color: Dark brown/black.
+- Hair Style: Neatly styled, slightly parted to the side, well-groomed.
+- Eye Color: Dark brown.
+- Skin Tone: Medium to olive skin tone.
+- Face Shape: Oval face shape.
+- Beard: Short, well-trimmed beard and mustache, connecting.
+- Makeup: Natural, no visible makeup.
+- Nails: Clean and short.
+- Jewelry: None visible.
+- Watch: Dark-colored smartwatch on his left wrist.
+- Bag: None.
+- Shoes: Dark grey/black athletic sneakers with white soles and grey laces.
+- Dress / Outfit: A layered activewear/streetwear ensemble consisting of a light beige/tan long-sleeve collared shirt, a dark grey/black sleeveless vest worn over it, and black athletic pants with a subtle dark grey stripe down the side.
+- Fabric: The shirt appears to be a breathable, possibly cotton or linen blend. The vest and pants are likely made of performance or synthetic fabrics suitable for activewear.
+- Brand Color Alignment: rgb(52,58,64), #000000, rgb(255,255,255), #343a40, rgb(34,34,34), #ff0000, rgb(31,31,31)
+
+------------------------------------------------------------------------------
+11. WARDROBE
+------------------------------------------------------------------------------
+- Primary Outfit: A layered activewear/streetwear ensemble consisting of a light beige/tan long-sleeve collared shirt, a dark grey/black sleeveless vest worn over it, and black athletic pants with a subtle dark grey stripe down the side.
+- Fabric: The shirt appears to be a breathable, possibly cotton or linen blend. The vest and pants are likely made of performance or synthetic fabrics suitable for activewear.
+- Accessories: jewelry: None visible., watch: Dark-colored smartwatch on his left wrist., bag: None., shoes: Dark grey/black athletic sneakers with white soles and grey laces.
+- Color Alignment: rgb(52,58,64), #000000, rgb(255,255,255), #343a40, rgb(34,34,34), #ff0000, rgb(31,31,31)
+- Continuity Rule: Identical wardrobe across all scenes unless a scripted change is explicit.
+
+------------------------------------------------------------------------------
+12. ENVIRONMENT PACKAGE
+------------------------------------------------------------------------------
+- Architecture: Modern skyscrapers and high-rise buildings form a prominent city skyline in the distance, characteristic of Dubai.
+- Room: Outdoor desert landscape bordering a modern metropolis.
+- Furniture: N/A (outdoor environment).
+- Plants: Rows of tall palm trees line the road separating the desert from the city.
+- Props: N/A (natural and urban landscape).
+- Weather: Clear skies with a soft, hazy atmosphere, indicating a golden hour or sunset condition.
+- Season: Current / timeless
+- Time of Day: Warm, golden hour.
+- Mood: Aspirational, serene, majestic, and modern with a touch of natural grandeur.
+- Textures: Fine, rippled texture of the sand dunes, smooth surface of the road, and reflective, varied textures of modern glass and concrete on the skyscrapers.
+- Materials: As visible in background image
+
+------------------------------------------------------------------------------
+12B. BACKGROUND ANALYSIS
+------------------------------------------------------------------------------
+- Architecture: Modern skyscrapers and high-rise buildings form a prominent city skyline in the distance, characteristic of Dubai.
+- Room Type: Outdoor desert landscape bordering a modern metropolis.
+- Perspective: A wide, expansive view with sand dunes in the foreground creating natural leading lines towards a paved road lined with palm trees, which then leads to the distant city skyline. The vanishing point is towards the far horizon where the city meets the sky.
+- Floor: Rippled, golden-brown sand dunes in the foreground, transitioning to a dark asphalt road.
+- Walls: N/A (outdoor environment).
+- Furniture: N/A (outdoor environment).
+- Plants: Rows of tall palm trees line the road separating the desert from the city.
+- Decor: N/A (natural and urban landscape).
+- Weather: Clear skies with a soft, hazy atmosphere, indicating a golden hour or sunset condition.
+- Lighting: Warm, soft, and golden light originating from the right side of the frame, casting long, diffused shadows across the sand dunes. The city buildings reflect this warm light, creating a glowing effect. The overall lighting is natural and ambient from a low sun.
+- Mood: Aspirational, serene, majestic, and modern with a touch of natural grandeur.
+- Textures: Fine, rippled texture of the sand dunes, smooth surface of the road, and reflective, varied textures of modern glass and concrete on the skyscrapers.
+- Materials: As visible in background image
+- Camera Position: Slightly elevated, offering a panoramic view that encompasses both the natural desert and the urban skyline.
+- Negative Space: Vast open sky above the city and expansive desert dunes in the foreground and midground.
+
+------------------------------------------------------------------------------
+13. LIGHTING PACKAGE
+------------------------------------------------------------------------------
+- Key Light: Warm, golden light from the right, casting soft shadows.
+- Fill Light: Natural ambient light from the setting sun.
+- Back Light: Subtle separation from background when available in plate
+- Practical Lights: Reuse practicals visible in background image only
+- Natural Light: Sunny, clear with a golden haze.
+- Color Temperature: Warm, golden hour.
+- Shadow Softness: Soft, diffused light.
+- Contrast Ratio: Medium contrast to maintain detail in both highlights and shadows, providing a rich, cinematic image.
+- Reflection: Avoid specular clips on product packaging
+- Continuity Rule: Keep key direction, temperature, and softness identical across all scenes.
+
+------------------------------------------------------------------------------
+14. CAMERA PACKAGE
+------------------------------------------------------------------------------
+- Camera Body: ARRI ALEXA Mini LF
+- Lens: 50mm prime
+- Focal Length: 50mm
+- ISO: 800
+- Aperture: f/2.8
+- Shutter: 1/50
+- White Balance: Warm Daylight (5000K-5600K with a warm tint to enhance sunset)
+- FPS: 30
+- Composition: Rule of thirds, utilizing the natural leading lines of the environment.
+- Framing: Subject generally positioned slightly off-center for dynamic composition.
+- Safe Area: Keep faces, logos, and CTA text inside 10% margins
+- Camera Height: Eye-level with the presenter.
+- Camera Distance: Medium Shot to Medium Close-Up.
+- Movement: Smooth, controlled movements (e.g., subtle push-ins, gentle tracking).
+- Shot Type: Medium Shot to Medium Close-Up.
+- Rule of Thirds: True
+- Leading Lines: The ripples in the sand dunes and the road leading towards the city skyline will be used to guide the viewer's eye.
+
+------------------------------------------------------------------------------
+15. CINEMATIC LANGUAGE
+------------------------------------------------------------------------------
+- Genre: Commercial brand film
+- Visual Style: Modern ecommerce, clean, aspirational, and slightly luxurious.
+- Film Look: Clean, contemporary commercial with a warm, golden hour aesthetic.
+- Color Grade: Warm and golden, enhancing the sunset tones of the environment, with earthy undertones that align with the brand's sustainable message. Medium saturation.
+- Contrast: Medium contrast to maintain detail in both highlights and shadows, providing a rich, cinematic image.
+- Film Stock: Digital clean, high-resolution.
+- Mood: Aspirational, confident, serene, and dynamic.
+- Transitions: Smooth cuts, with occasional subtle cross-dissolves for seamless scene changes.
+- Pacing: Medium-fast, suitable for Instagram Reels, maintaining engagement throughout the 30-second duration.
+
+------------------------------------------------------------------------------
+16. SCENE CONTINUITY
+------------------------------------------------------------------------------
+- Character Position: Keep subject framed consistently relative to background vanishing lines
+- Background Continuity: Reuse the same uploaded background plate across all scenes
+- Wardrobe Continuity: Identical wardrobe across all scenes unless a scripted change is explicit.
+- Product Continuity: Same hero product SKU, orientation, and packaging finish throughout
+- Lighting Continuity: Keep key direction, temperature, and softness identical across all scenes.
+- Camera Continuity: Stay within declared lens kit and white balance; avoid unexplained jump cuts in exposure
+- Weather Continuity: Lock weather/atmosphere: Clear skies with a soft, hazy atmosphere, indicating a golden hour or sunset condition.
+- Time Continuity: Lock time of day: Warm, golden hour.
+
+------------------------------------------------------------------------------
+17. MOTION PACKAGE
+------------------------------------------------------------------------------
+- Body Motion: Relaxed and balanced posture, with natural weight shifts. Engaged and open.
+- Head Motion: Smooth, deliberate turns to engage with the camera or survey the expansive environment.
+- Eye Motion: Direct eye contact when addressing the camera, natural gaze when interacting with the surroundings.
+- Hair Motion: Subtle natural hair movement; no wind unless in plate
+- Fabric Motion: Soft fabric response to gesture only
+- Walking Speed: Confident and purposeful stride, not overly fast but with a sense of direction.
+- Breathing: Subtle, natural breathing.
+- Blinking: Natural and relaxed blinking pattern.
+- Idle Animation: Micro-movements to avoid robotic stillness
+- Talking: Clear, articulate delivery with a medium pace and engaging tone. Natural pauses.
+- Hand Gestures: Minimal but expressive hand gestures; open palms when emphasizing points, natural holding of the water bottle.
+- Smile: Confident, genuine, and friendly smile, conveying approachability and well-being.
+
+------------------------------------------------------------------------------
+18. PRODUCT INTERACTION
+------------------------------------------------------------------------------
+- Holding: Natural, comfortable, and confident grip on the water bottle, integrated as part of his active lifestyle.
+- Showing: Subtle presentation of the activewear outfit through confident posture and natural movement, with the water bottle as an accessory to the lifestyle.
+- Opening: N/A.
+- Using: Taking a natural sip from the water bottle, or a light, casual stretch that showcases the flexibility of the clothing.
+- Rotating: N/A.
+- Picking: N/A (product, water bottle, is already held).
+- Pointing: Gentle, sweeping gesture towards the city skyline or the expansive environment to signify 'city adventures' or 'global movement'.
+- Demonstrating: Showcasing the versatility and comfort of the clothing through fluid, natural movements that suggest a seamless transition from workout to city life.
+
+------------------------------------------------------------------------------
+19. FULL COMMERCIAL SCRIPT (MARKETING COPY)
+------------------------------------------------------------------------------
+HOOK: Tired of activewear that doesn't quite fit your conscious lifestyle or your street style?
+
+PROBLEM: It's a challenge to find versatile pieces that are both high-performance for the gym and effortlessly chic for everyday wear, all while being sustainable.
+
+SOLUTION: Discover Thegivingmovement – born in Dubai, we blend cutting-edge fashion with ethical production, offering sustainable activewear and streetwear.
+
+BENEFITS: Experience ultimate comfort, superior quality, and a modern aesthetic that transitions seamlessly from your workout to your city adventures. Look good, feel good, do good.
+
+TRUST: Join thousands in our global movement. We're creating a positive impact on the planet & humanity, one stylish, sustainable piece at a time.
+
+CTA: Ready to upgrade your wardrobe with purpose? Explore our new drops today. Learn More.
+
+FULL NARRATION: Tired of activewear that doesn't quite fit your conscious lifestyle or your street style? It's a challenge to find versatile pieces that are both high-performance for the gym and effortlessly chic for everyday wear, all while being sustainable. Discover Thegivingmovement – born in Dubai, we blend cutting-edge fashion with ethical production, offering sustainable activewear and streetwear. Experience ultimate comfort, superior quality, and a modern aesthetic that transitions seamlessly from your workout to your city adventures. Look good, feel good, do good. Join thousands in our global movement. We're creating a positive impact on the planet & humanity, one stylish, sustainable piece at a time. Ready to upgrade your wardrobe with purpose? Explore our new drops today. Learn More.
+
+TIMED VOICEOVER SECTIONS:
+  [Hook | 5s] Tired of activewear that doesn't quite fit your conscious lifestyle or your street style?
+  [Problem | 5s] It's a challenge to find versatile pieces that are both high-performance for the gym and effortlessly chic for everyday wear, all while being sustainable.
+  [Solution | 5s] Discover Thegivingmovement – born in Dubai, we blend cutting-edge fashion with ethical production, offering sustainable activewear and streetwear.
+  [Benefits | 5s] Experience ultimate comfort, superior quality, and a modern aesthetic that transitions seamlessly from your workout to your city adventures. Look good, feel good, do good.
+  [Trust | 5s] Join thousands in our global movement. We're creating a positive impact on the planet & humanity, one stylish, sustainable piece at a time.
+  [CTA | 5s] Ready to upgrade your wardrobe with purpose? Explore our new drops today. Learn More.
+
+------------------------------------------------------------------------------
+20. VOICE PACKAGE
+------------------------------------------------------------------------------
+- Voice Name: Fatima (AE Female - Professional)
+- Voice ID: en-AE-FatimaNeural
+- Gender: female
+- Language: English
+- Accent: Middle Eastern Accented English
+- Emotion / Style: Friendly, Shop new drops, get inspired, track orders, and stay in the know - all on our app, medium pace
+- Pitch: 0
+- Speed: 1.0
+- Energy: Balanced and engaging
+- Pauses: Natural commas and CTA breaths
+- Pronunciation: Clear brand and product names
+
+------------------------------------------------------------------------------
+21. AUDIO PACKAGE
+------------------------------------------------------------------------------
+- Voice: voice_name: Fatima (AE Female - Professional), voice_id: en-AE-FatimaNeural, gender: female, language: English, accent: Middle Eastern Accented English, emotion: Friendly, Shop new drops, get inspired, track orders, and stay in the know - all on our app, medium pace, pitch: 0, speed: 1.0, energy: Balanced and engaging, pauses: Natural commas and CTA breaths, pronunciation: Clear brand and product names, profile: {'voice_id': 'en-AE-FatimaNeural', 'voice_name': 'Fatima (AE Female - Professional)', 'language': 'English', 'accent': 'Middle Eastern Accented English', 'gender': 'female', 'style': 'Friendly, Shop new drops, get inspired, track orders, and stay in the know - all on our app, medium pace'}
+- Music: Uplifting, contemporary electronic/chill-hop with subtle ambient and possibly Middle Eastern melodic influences.
+- Background Music: Uplifting, contemporary electronic/chill-hop with subtle ambient and possibly Middle Eastern melodic influences.
+- Ambient: Distant city hum, faint breeze.
+- Room Tone: Distant city hum, faint breeze.
+- SFX: {'scene_number': 1, 'sfx': 'Subtle desert wind ambience, distant city hum.', 'ambience': 'Distant city hum, faint breeze.'}, {'scene_number': 2, 'sfx': 'None.', 'ambience': 'Distant city hum.'}, {'scene_number': 3, 'sfx': 'Subtle atmospheric whoosh as the camera orbits.', 'ambience': 'Distant city sounds, desert breeze.'}, {'scene_number': 4, 'sfx': 'Subtle sound of a water bottle being opened/closed, faint fabric rustle.', 'ambience': 'Soft ambient sounds of the environment.'}, {'scene_number': 5, 'sfx': 'Subtle positive chime/swoosh for CTA reveal.', 'ambience': 'Fading ambient sounds.'}
+- Transitions: Subtle whoosh / soft cut tails only when supporting visual transitions
+- Mix Notes: VO front and center; music ducked under speech; SFX sparse and branded
+- Tempo: Mid-tempo
+- BPM: 100
+- Voice EQ: Broadcast VO: gentle high-shelf, de-ess if needed
+
+------------------------------------------------------------------------------
+22. CAPTION / GRAPHICS PACKAGE
+------------------------------------------------------------------------------
+- Header: Thegivingmovement
+- Lower Third: Primary ideal client | Thegivingmovement
+- Product Name: Activewear / streetwear collection
+- Benefits Text: Experience ultimate comfort, superior quality, and a modern aesthetic that transitions seamlessly from your workout to your city adventures. Look good, feel good, do good.
+- CTA Text: Ready to upgrade your wardrobe with purpose? Explore our new drops today. Learn More.
+- End Screen: Thegivingmovement · Ready to upgrade your wardrobe with purpose? Explore our new drops today. Learn More.
+- Captions Style: Clean commercial overlays, high contrast text on soft scrim
+- Animation Style: Subtle fade / slide-up captions; logo soft-ease end bumper
+
+------------------------------------------------------------------------------
+23. SCENE-BY-SCENE PRODUCTION PACKAGE (5 SCENES / 30s)
+------------------------------------------------------------------------------
+MARKETING TIMELINE (Hook → CTA):
+  0.0–5.0s | Hook: Tired of activewear that doesn't quite fit your conscious lifestyle or your street style?
+  5.0–10.0s | Problem: It's a challenge to find versatile pieces that are both high-performance for the gym and effortlessly chic for everyday wear, all while being sustainable.
+  10.0–15.0s | Solution: Discover Thegivingmovement – born in Dubai, we blend cutting-edge fashion with ethical production, offering sustainable activewear and streetwear.
+  15.0–20.0s | Benefits: Experience ultimate comfort, superior quality, and a modern aesthetic that transitions seamlessly from your workout to your city adventures. Look good, feel good, do good.
+  20.0–25.0s | Trust: Join thousands in our global movement. We're creating a positive impact on the planet & humanity, one stylish, sustainable piece at a time.
+  25.0–30.0s | CTA: Ready to upgrade your wardrobe with purpose? Explore our new drops today. Learn More.
+
+SCENE TIMELINE:
+  Scene 1: 0.0s–6.0s (6.0s) — Hook - capture user attention by presenting a relatable pain point.
+  Scene 2: 6.0s–12.0s (6.0s) — Problem - articulate the challenge of finding versatile, sustainable activewear.
+  Scene 3: 12.0s–18.0s (6.0s) — Solution - introduce Thegivingmovement and its core offering.
+  Scene 4: 18.0s–24.0s (6.0s) — Benefits - highlight comfort, quality, aesthetic, and seamless transition.
+  Scene 5: 24.0s–30.0s (6.0s) — Trust & CTA - build community trust and drive conversion.
+
+**********************************************************************
+SCENE 1 — Hook - capture user attention by presenting a relatable pain point.
+**********************************************************************
+Timing: 0.0s → 6.0s (6.0s)
+Location: Vast desert landscape with Dubai's skyline in the distance at sunset.
+Transition: Cut
+
+CAMERA:
+  Type: Steadicam
+  Lens: 50mm prime
+  Distance: Medium Shot
+  Movement: Slow, subtle push-in towards the presenter.
+  Framing: Presenter framed to the right of the rule of thirds, with the vast desert and city skyline providing context.
+  Angle: Eye-level
+  Focus: Shallow depth of field, sharp focus on the presenter, soft background bokeh of the desert and city.
+
+LIGHTING:
+  Direction: Warm, golden light from the right, casting soft shadows.
+  Temperature: Warm, golden hour.
+  Softness: Soft, diffused light.
+  Intensity: Natural ambient light from the setting sun.
+  Weather: Sunny, clear with a golden haze.
+
+ENVIRONMENT:
+  Architecture: Modern skyscrapers of Dubai visible in the mid-distance.
+  Furniture: None.
+  Decor: Natural desert landscape, palm trees lining the distant road.
+
+CHARACTER:
+  Action: Standing confidently, holding a water bottle. Initially, he looks slightly contemplative, then slowly turns his gaze to make direct eye contact with the camera.
+  Gestures: Subtle shift in weight, then a confident, open posture as he looks at the camera.
+  Expression: Thoughtful, transitioning to empathetic and engaging.
+  Smile: Subtle
+  Eye Contact: Initially looking slightly off-camera, then establishes direct eye contact with the lens.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "Tired of activewear that doesn't quite fit your conscious lifestyle or your street style?"
+
+MUSIC / SFX:
+  Music: Uplifting, contemporary electronic track begins softly, with a reflective quality.
+  SFX: Subtle desert wind ambience, distant city hum.
+  Ambience: Distant city hum, faint breeze.
+
+ON-SCREEN TEXT:
+  Captions: "Tired of activewear that doesn't fit your conscious lifestyle or street style?"
+
+GENERATIVE VIDEO PROMPT:
+  A Steadicam Medium Shot shot on a 50mm prime lens, Slow, subtle push-in towards the presenter. movement, Presenter framed to the right of the rule of thirds, with the vast desert and city skyline providing context. framing. Environment: Modern skyscrapers of Dubai visible in the mid-distance.. Lighting: Warm, golden light from the right, casting soft shadows., Warm, golden hour.. Presenter: Standing confidently, holding a water bottle. Initially, he looks slightly contemplative, then slowly turns his gaze to make direct eye contact with the camera.; expression: Thoughtful, transitioning to empathetic and engaging..
+
+**********************************************************************
+SCENE 2 — Problem - articulate the challenge of finding versatile, sustainable activewear.
+**********************************************************************
+Timing: 6.0s → 12.0s (6.0s)
+Location: Vast desert landscape with Dubai's skyline in the distance at sunset.
+Transition: Cut
+
+CAMERA:
+  Type: Steadicam
+  Lens: 85mm portrait lens
+  Distance: Medium Close-Up
+  Movement: Subtle pan to follow the character's head turn towards the city, then back.
+  Framing: Presenter centered, highlighting facial expression and upper body movement.
+  Angle: Eye-level
+  Focus: Shallow depth of field, sharp focus on the presenter's face, blurring the background slightly more to emphasize his message.
+
+LIGHTING:
+  Direction: Warm, golden light from the right, creating soft rim light.
+  Temperature: Warm, golden hour.
+  Softness: Soft, diffused light.
+  Intensity: Natural ambient light, with a slight emphasis on the presenter.
+  Weather: Sunny, clear with a golden haze.
+
+ENVIRONMENT:
+  Architecture: Dubai skyline still visible, but softer due to shallower depth of field.
+  Furniture: None.
+  Decor: Distant desert dunes and city forms a soft, warm backdrop.
+
+CHARACTER:
+  Action: Presenter maintains eye contact, then gestures slightly with his free hand, looking briefly towards the city skyline as if to emphasize the 'city adventures' aspect.
+  Gestures: A slight head tilt, then a subtle, open-hand gesture towards the distant city, conveying the challenge of versatility.
+  Expression: Empathetic and understanding, acknowledging the challenge.
+  Smile: No
+  Eye Contact: Direct eye contact, briefly shifts gaze towards the city, then back to the camera.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "It's a challenge to find versatile pieces that are both high-performance for the gym and effortlessly chic for everyday wear, all while being sustainable."
+
+MUSIC / SFX:
+  Music: Music continues, subtly building in intensity.
+  SFX: None.
+  Ambience: Distant city hum.
+
+ON-SCREEN TEXT:
+  Captions: "Challenge: Versatile, high-performance, chic, AND sustainable?"
+
+GENERATIVE VIDEO PROMPT:
+  A Steadicam Medium Close-Up shot on a 85mm portrait lens lens, Subtle pan to follow the character's head turn towards the city, then back. movement, Presenter centered, highlighting facial expression and upper body movement. framing. Environment: Dubai skyline still visible, but softer due to shallower depth of field.. Lighting: Warm, golden light from the right, creating soft rim light., Warm, golden hour.. Presenter: Presenter maintains eye contact, then gestures slightly with his free hand, looking briefly towards the city skyline as if to emphasize the 'city adventures' aspect.; expression: Empathetic and understanding, acknowledging the challenge..
+
+**********************************************************************
+SCENE 3 — Solution - introduce Thegivingmovement and its core offering.
+**********************************************************************
+Timing: 12.0s → 18.0s (6.0s)
+Location: Vast desert landscape with Dubai's skyline in the distance at sunset.
+Transition: Cross-dissolve
+
+CAMERA:
+  Type: Orbit / Steadicam
+  Lens: 35mm wide-angle
+  Distance: Wide Shot
+  Movement: A slow, gentle orbit around the presenter, revealing more of the vast desert and city landscape.
+  Framing: Presenter centered or slightly to the left, showcasing him within the grand scale of Dubai's iconic landscape.
+  Angle: Eye-level
+  Focus: Deep depth of field, keeping both the presenter and the distant city skyline in relatively sharp focus.
+
+LIGHTING:
+  Direction: Warm, golden light from the right, illuminating the presenter and environment evenly.
+  Temperature: Warm, golden hour.
+  Softness: Soft, diffused light.
+  Intensity: Natural ambient light, broad and encompassing.
+  Weather: Sunny, clear with a golden haze.
+
+ENVIRONMENT:
+  Architecture: Prominent Dubai skyline, emphasizing the 'Born in Dubai' aspect.
+  Furniture: None.
+  Decor: Expansive desert dunes, palm trees, and modern city architecture.
+
+CHARACTER:
+  Action: Presenter opens his arms slightly in an expansive gesture, embracing the environment, then returns to a confident stance, looking directly at the camera.
+  Gestures: Open-arm gesture, a confident and welcoming smile.
+  Expression: Confident, welcoming, and proud.
+  Smile: Yes
+  Eye Contact: Direct eye contact with the lens.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "Discover Thegivingmovement – born in Dubai, we blend cutting-edge fashion with ethical production, offering sustainable activewear and streetwear."
+
+MUSIC / SFX:
+  Music: Music swells, becoming more energetic and positive.
+  SFX: Subtle atmospheric whoosh as the camera orbits.
+  Ambience: Distant city sounds, desert breeze.
+
+ON-SCREEN TEXT:
+  Captions: "Discover Thegivingmovement: Born in Dubai. Sustainable Activewear & Streetwear."
+  Headlines: "THEGIVINGMOVEMENT"
+
+GENERATIVE VIDEO PROMPT:
+  A Orbit / Steadicam Wide Shot shot on a 35mm wide-angle lens, A slow, gentle orbit around the presenter, revealing more of the vast desert and city landscape. movement, Presenter centered or slightly to the left, showcasing him within the grand scale of Dubai's iconic landscape. framing. Environment: Prominent Dubai skyline, emphasizing the 'Born in Dubai' aspect.. Lighting: Warm, golden light from the right, illuminating the presenter and environment evenly., Warm, golden hour.. Presenter: Presenter opens his arms slightly in an expansive gesture, embracing the environment, then returns to a confident stance, looking directly at the camera.; expression: Confident, welcoming, and proud..
+
+**********************************************************************
+SCENE 4 — Benefits - highlight comfort, quality, aesthetic, and seamless transition.
+**********************************************************************
+Timing: 18.0s → 24.0s (6.0s)
+Location: Vast desert landscape with Dubai's skyline in the distance at sunset.
+Transition: Cut
+
+CAMERA:
+  Type: Tracking Shot / Steadicam
+  Lens: 50mm prime
+  Distance: Medium Shot
+  Movement: Gentle tracking forward as the presenter takes a step, maintaining a consistent distance.
+  Framing: Presenter slightly off-center, allowing for dynamic movement within the frame.
+  Angle: Eye-level
+  Focus: Shallow depth of field, sharp focus on the presenter and his clothing details, with the background softly blurred.
+
+LIGHTING:
+  Direction: Warm, golden light from the right, highlighting the textures of his clothing.
+  Temperature: Warm, golden hour.
+  Softness: Soft, diffused light.
+  Intensity: Natural ambient light with good exposure on the subject.
+  Weather: Sunny, clear with a golden haze.
+
+ENVIRONMENT:
+  Architecture: Distant Dubai skyline, softly rendered.
+  Furniture: None.
+  Decor: Desert dunes and distant city provide a stylish context.
+
+CHARACTER:
+  Action: Presenter takes a confident, smooth step forward, perhaps a subtle stretch of his arm or torso, then takes a natural sip from his water bottle, making eye contact.
+  Gestures: Confident stride, subtle movement showcasing clothing flexibility, taking a sip from the bottle.
+  Expression: Confident, relaxed, and satisfied.
+  Smile: Yes
+  Eye Contact: Direct eye contact, engaging and reassuring.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "Experience ultimate comfort, superior quality, and a modern aesthetic that transitions seamlessly from your workout to your city adventures. Look good, feel good, do good."
+
+MUSIC / SFX:
+  Music: Music becomes slightly more upbeat and inspiring.
+  SFX: Subtle sound of a water bottle being opened/closed, faint fabric rustle.
+  Ambience: Soft ambient sounds of the environment.
+
+ON-SCREEN TEXT:
+  Captions: "Ultimate Comfort. Superior Quality. Modern Aesthetic. Workout to City."
+  Product Highlights: Look good, Feel good, Do good.
+
+GENERATIVE VIDEO PROMPT:
+  A Tracking Shot / Steadicam Medium Shot shot on a 50mm prime lens, Gentle tracking forward as the presenter takes a step, maintaining a consistent distance. movement, Presenter slightly off-center, allowing for dynamic movement within the frame. framing. Environment: Distant Dubai skyline, softly rendered.. Lighting: Warm, golden light from the right, highlighting the textures of his clothing., Warm, golden hour.. Presenter: Presenter takes a confident, smooth step forward, perhaps a subtle stretch of his arm or torso, then takes a natural sip from his water bottle, making eye contact.; expression: Confident, relaxed, and satisfied..
+
+**********************************************************************
+SCENE 5 — Trust & CTA - build community trust and drive conversion.
+**********************************************************************
+Timing: 24.0s → 30.0s (6.0s)
+Location: Vast desert landscape with Dubai's skyline in the distance at sunset.
+Transition: Cut
+
+CAMERA:
+  Type: Tripod / Static
+  Lens: 85mm portrait lens
+  Distance: Medium Close-Up
+  Movement: Static shot, then a very subtle, slow zoom out towards the end to make space for the CTA text.
+  Framing: Presenter fills the frame, centered, with adequate negative space at the bottom for text overlays.
+  Angle: Eye-level
+  Focus: Sharp focus on the presenter's face and upper body, with a soft, pleasing bokeh in the background.
+
+LIGHTING:
+  Direction: Warm, golden light from the right, creating a pleasant glow.
+  Temperature: Warm, golden hour.
+  Softness: Soft, diffused light.
+  Intensity: Natural ambient light, well-balanced.
+  Weather: Sunny, clear with a golden haze.
+
+ENVIRONMENT:
+  Architecture: Softly blurred Dubai skyline, serving as an aspirational backdrop.
+  Furniture: None.
+  Decor: Blurred desert and city create a rich, warm background.
+
+CHARACTER:
+  Action: Presenter stands confidently, making direct eye contact, delivering the final message with a warm, inviting smile. He might subtly gesture towards the bottom of the screen where the CTA text will appear.
+  Gestures: Open, inviting gesture towards the viewer, possibly a slight nod of encouragement, subtle gesture downwards for CTA.
+  Expression: Confident, inspiring, and inviting.
+  Smile: Yes
+  Eye Contact: Direct eye contact with the lens, warm and inviting.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "Join thousands in our global movement. We're creating a positive impact on the planet & humanity, one stylish, sustainable piece at a time. Ready to upgrade your wardrobe with purpose? Explore our new drops today. Learn More."
+
+MUSIC / SFX:
+  Music: Music reaches a crescendo, then gently fades out, leaving a positive and memorable impression.
+  SFX: Subtle positive chime/swoosh for CTA reveal.
+  Ambience: Fading ambient sounds.
+
+ON-SCREEN TEXT:
+  Captions: "Join Our Global Movement. Positive Impact. Upgrade Your Wardrobe."
+  Headlines: "EXPLORE NEW DROPS TODAY!"
+
+GENERATIVE VIDEO PROMPT:
+  A Tripod / Static Medium Close-Up shot on a 85mm portrait lens lens, Static shot, then a very subtle, slow zoom out towards the end to make space for the CTA text. movement, Presenter fills the frame, centered, with adequate negative space at the bottom for text overlays. framing. Environment: Softly blurred Dubai skyline, serving as an aspirational backdrop.. Lighting: Warm, golden light from the right, creating a pleasant glow., Warm, golden hour.. Presenter: Presenter stands confidently, making direct eye contact, delivering the final message with a warm, inviting smile. He might subtly gesture towards the bottom of the screen where the CTA text will appear.; expression: Confident, inspiring, and inviting..
+
+------------------------------------------------------------------------------
+24. ENDING / CALL TO ACTION
+------------------------------------------------------------------------------
+- End Screen: Thegivingmovement · Ready to upgrade your wardrobe with purpose? Explore our new drops today. Learn More.
+- CTA Text: Ready to upgrade your wardrobe with purpose? Explore our new drops today. Learn More.
+
+
+------------------------------------------------------------------------------
+25. RENDERING SETTINGS
+------------------------------------------------------------------------------
+- Platform: Instagram Reels
+- Resolution: 1080x1920
+- FPS: 30
+- Aspect Ratio: 9:16
+- Codec: H.264 High / H.265 optional for archive
+- HDR: False
+- Bitrate: 8–15 Mbps for 1080p delivery
+- Output Format: mp4
+- Compression: H.264 high profile
+- Duration: 30
+
+------------------------------------------------------------------------------
+26. PLATFORM OPTIMIZATION
+------------------------------------------------------------------------------
+- Instagram: aspect=9:16; length=15–30s preferred; notes=Captions on; first 3s hook critical
+- Youtube: aspect=16:9 or 9:16 Shorts; length=30s+ ok; notes=End screen + cards
+- Tiktok: aspect=9:16; length=15–30s; notes=Native feel, fast hook
+- Facebook: aspect=1:1 or 9:16; length=15–30s; notes=Captions mandatory; silent-autoplay
+- Linkedin: aspect=1:1 or 16:9; length=15–30s; notes=Professional tone; soft CTA
+- Pinterest: aspect=9:16 or 2:3; length=15–30s; notes=Lifestyle stills energy
+- Website: aspect=9:16; length=30s; notes=Hero banner / PDP embed
+- Heygen: aspect=9:16; length=30s; notes=talking_photo + image background payload
+- Primary Platform: Instagram Reels
+
+------------------------------------------------------------------------------
+27. PROVIDER SETTINGS
+------------------------------------------------------------------------------
+- heygen: FILLED
+- gemini_video: STUB (reserved)
+- veo: STUB (reserved)
+- runway: STUB (reserved)
+- kling: STUB (reserved)
+- pika: STUB (reserved)
+- luma: STUB (reserved)
+  HeyGen avatar: history:7e1c7012bb28:avatar
+  HeyGen voice: en-AE-FatimaNeural
+  HeyGen resolution: 1080x1920
+  HeyGen scenes: 5
+
+------------------------------------------------------------------------------
+28. AI PROMPT PACKAGE
+------------------------------------------------------------------------------
+MASTER PROMPT:
+  Create a 30s 9:16 commercial for Thegivingmovement. Objective: Sales & Conversions. USP: Sustainable Activewear & Streetwear Clothing | Born in Dubai | Gym Clothing & Workout Clothes. Presenter matching Primary ideal client. Visual style: Modern ecommerce, clean, aspirational, and slightly luxurious.. End with CTA: Ready to upgrade your wardrobe with purpose? Explore our new drops today. Learn More..
+
+NEGATIVE PROMPT:
+  Do not change wardrobe mid-video; do not invent new background architecture; no distorted hands/faces; no watermark; no competing logos; no oversaturated grade; no text overlapping face; no inconsistent lighting direction.
+
+CAMERA PROMPT: ARRI ALEXA Mini LF, 50mm prime, ISO 800, f/2.8, shutter 1/50, WB Warm Daylight (5000K-5600K with a warm tint to enhance sunset), 30fps, Rule of thirds, utilizing the natural leading lines of the environment.
+LIGHTING PROMPT: Key: Warm, golden light from the right, casting soft shadows.; Fill: Natural ambient light from the setting sun.; Temp: Warm, golden hour.; Softness: Soft, diffused light.
+MOTION PROMPT: Body: Relaxed and balanced posture, with natural weight shifts. Engaged and open.; Head: Smooth, deliberate turns to engage with the camera or survey the expansive environment.; Eyes: Direct eye contact when addressing the camera, natural gaze when interacting with the surroundings.; Idle: Micro-movements to avoid robotic stillness
+VOICE PROMPT: Fatima (AE Female - Professional) (female, Middle Eastern Accented English), style: Friendly, Shop new drops, get inspired, track orders, and stay in the know - all on our app, medium pace, speed 1.0, energy Balanced and engaging
+BACKGROUND PROMPT: Modern skyscrapers and high-rise buildings form a prominent city skyline in the distance, characteristic of Dubai., Outdoor desert landscape bordering a modern metropolis., N/A (outdoor environment)., Aspirational, serene, majestic, and modern with a touch of natural grandeur., Clear skies with a soft, hazy atmosphere, indicating a golden hour or sunset condition., Warm, golden hour.
+
+SCENE PROMPTS:
+  Scene 1: Medium Shot Steadicam on 50mm prime, Slow, subtle push-in towards the presenter., Warm, golden hour. light from Warm, golden light from the right, casting soft shadows.. Presenter Standing confidently, holding a water bottle. Initially, he looks slightly contemplative, then slowly turns his gaze to make direct eye contact with the camera., Thoughtful, transitioning to empathetic and engaging., in Modern skyscrapers of Dubai visible in the mid-distance..
+  Scene 2: Medium Close-Up Steadicam on 85mm portrait lens, Subtle pan to follow the character's head turn towards the city, then back., Warm, golden hour. light from Warm, golden light from the right, creating soft rim light.. Presenter Presenter maintains eye contact, then gestures slightly with his free hand, looking briefly towards the city skyline as if to emphasize the 'city adventures' aspect., Empathetic and understanding, acknowledging the challenge., in Dubai skyline still visible, but softer due to shallower depth of field..
+  Scene 3: Wide Shot Orbit / Steadicam on 35mm wide-angle, A slow, gentle orbit around the presenter, revealing more of the vast desert and city landscape., Warm, golden hour. light from Warm, golden light from the right, illuminating the presenter and environment evenly.. Presenter Presenter opens his arms slightly in an expansive gesture, embracing the environment, then returns to a confident stance, looking directly at the camera., Confident, welcoming, and proud., in Prominent Dubai skyline, emphasizing the 'Born in Dubai' aspect..
+  Scene 4: Medium Shot Tracking Shot / Steadicam on 50mm prime, Gentle tracking forward as the presenter takes a step, maintaining a consistent distance., Warm, golden hour. light from Warm, golden light from the right, highlighting the textures of his clothing.. Presenter Presenter takes a confident, smooth step forward, perhaps a subtle stretch of his arm or torso, then takes a natural sip from his water bottle, making eye contact., Confident, relaxed, and satisfied., in Distant Dubai skyline, softly rendered..
+  Scene 5: Medium Close-Up Tripod / Static on 85mm portrait lens, Static shot, then a very subtle, slow zoom out towards the end to make space for the CTA text., Warm, golden hour. light from Warm, golden light from the right, creating a pleasant glow.. Presenter Presenter stands confidently, making direct eye contact, delivering the final message with a warm, inviting smile. He might subtly gesture towards the bottom of the screen where the CTA text will appear., Confident, inspiring, and inviting., in Softly blurred Dubai skyline, serving as an aspirational backdrop..
+
+------------------------------------------------------------------------------
+29. VALIDATION REPORT
+------------------------------------------------------------------------------
+- Passed: True
+- Summary: All critical quality checks passed (score 96/100)
+- Overall Score: 96/100
+  [PASS] cta_present: CTA text is present
+  [PASS] scenes_count: Expected 5 scenes, found 5
+  [PASS] duration_correct: Scene durations sum to 30.0s (target 30s)
+  [PASS] length: Length check 30s vs 30s
+  [PASS] platform_compatible: Platform=Instagram Reels, aspect=9:16
+  [PASS] brand_match: Brand 'Thegivingmovement' consistent across sections
+  [PASS] brand_consistency: Brand consistency alias
+  [PASS] persona_match: Persona 'Primary ideal client' consistent
+  [PASS] persona_consistency: Persona consistency alias
+  [PASS] dialogue_match: Every scene has dialogue or voiceover
+  [PASS] dialogue_consistency: Dialogue continuity alias
+  [PASS] grammar: Core marketing copy blocks present and non-trivial
+  [PASS] camera_match: All scenes include camera specs
+  [PASS] camera_continuity: Camera continuity alias
+  [PASS] scene_match: Scenes have purposes defined
+  [WARN] lighting_continuity: Lighting gaps=[] unique_directions=['warm, golden light from the right, highlighting the textures of his clothing.', 'warm, golden light from the right, illuminating the presenter and environment evenly.', 'warm, golden light from the right, creating a pleasant glow.', 'warm, golden light from the right, creating soft rim light.', 'warm, golden light from the right, casting soft shadows.']
+  [PASS] clothing_continuity: Wardrobe continuity rule and appearance defined
+  [PASS] background_continuity: Background analysis and per-scene environment present
+  [PASS] product_consistency: Products section present
+  [PASS] creative_strategy: Creative strategy defined
+  [PASS] prompt_quality: Prompt package master + negative prompts present
+  [PASS] character_dna: Character DNA present
+  [PASS] scene_continuity: Scene continuity rules present
+
+------------------------------------------------------------------------------
+30. ASSET MANIFEST
+------------------------------------------------------------------------------
+- Avatar: history:7e1c7012bb28:avatar
+- Background: history:7e1c7012bb28:background
+- Logo: brand:Thegivingmovement:logo
+- Product Images: Activewear / streetwear collection
+- Icons: brand icon set (minimal line)
+- Music: Uplifting, contemporary electronic/chill-hop with subtle ambient and possibly Middle Eastern melodic influences.
+- Voice: en-AE-FatimaNeural
+- Fonts: primary: Brand sans-serif display, secondary: Clean editorial sans, captions: Bold geometric sans for mobility readability
+- Animations: caption fade / logo bumper
+
+------------------------------------------------------------------------------
+31. ANALYTICS METADATA
+------------------------------------------------------------------------------
+- Campaign ID: 7e1c7012bb28
+- Version: 2.0.0
+- Generation Time: 2026-07-16T09:21:03.647720+00:00
+- LLM Used: gemini-2.5-flash
+- Prompt Version: creative_package.v3
+- Model Version: gemini-2.5-flash
+- Language: English
+- Country: United Arab Emirates
+- Created By: ADNOVA Creative Director Pipeline
+- KPI: Sales & Conversions
+
+------------------------------------------------------------------------------
+32. FUTURE EXPANSION (RESERVED)
+------------------------------------------------------------------------------
+- Lip Sync: Planned — provider-specific lip sync pass
+- Subtitles: Planned — auto SRT/VTT export
+- Translations: Planned — multi-language package fork
+- A/B Variants: Planned — hook/CTA variants
+- Multiple Presenters: Planned — multi-avatar cutdowns
+- Interactive Video: Planned — clickable CTA layers
+- Localization: Planned — region currency/legal overlays
+- Dynamic CTA: Planned — feed-driven CTA swap
+
+------------------------------------------------------------------------------
+33. DIRECTOR NOTES
+------------------------------------------------------------------------------
+Produce a complete 30-second commercial for Thegivingmovement on Instagram Reels, aspect 9:16. Lock wardrobe, lighting direction, and background architecture. Deliver presenter DNA for Primary ideal client with voice Fatima (AE Female - Professional). Hero product: Activewear / streetwear collection. End on logo + CTA: "Ready to upgrade your wardrobe with purpose? Explore our new drops today. Learn More.".
+
+==============================================================================
+END OF MASTER COMMERCIAL VIDEO GENERATION SCRIPT
+==============================================================================

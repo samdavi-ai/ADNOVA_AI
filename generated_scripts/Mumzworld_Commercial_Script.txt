@@ -1,0 +1,870 @@
+==============================================================================
+MASTER COMMERCIAL VIDEO GENERATION SCRIPT
+A–Z Complete Production Bible (Single Source Document)
+==============================================================================
+
+TITLE: Mumzworld — Promote Mumzworld Baby / kids ecommerce products and drive conversions
+PACKAGE ID: pkg_1a5481b2b667
+SCHEMA: creative_package.v3
+CREATED: 2026-07-16T09:18:29.660535+00:00
+VERSION: 2.0.0
+AGENCY: ADNOVA
+LANGUAGE: English | COUNTRY: United Arab Emirates | REGION: 
+
+------------------------------------------------------------------------------
+0. CREATIVE BRIEF
+------------------------------------------------------------------------------
+- Campaign Objective: Sales & Conversions
+- Primary Message: Discover Mumzworld – your ultimate one-stop parenting shop, bringing everything you need right to your doorstep.
+- Secondary Message: From premium diapers and secure gear to educational toys and stylish clothes, simplify motherhood and achieve peace of mind.
+- Key Takeaway: Discover Mumzworld – your ultimate one-stop parenting shop, bringing everything you need right to your doorstep.
+- Target Emotion: Desire + confidence after the brand solution
+- Brand Promise: Your one-stop parenting shop
+- Success KPI: Sales & Conversions lift within campaign window
+- Video Goal: Promote Mumzworld Baby / kids ecommerce products and drive conversions
+
+------------------------------------------------------------------------------
+1. PROJECT METADATA
+------------------------------------------------------------------------------
+- Project Name: Mumzworld — Promote Mumzworld Baby / kids ecommerce products and drive conversions
+- Project ID: pkg_1a5481b2b667
+- Brand: Mumzworld
+- Campaign ID: 19087d526772
+- Client: Mumzworld
+- Campaign Owner: ADNOVA Creative Director
+- Timezone: UTC
+- Schema: creative_package.v3
+
+------------------------------------------------------------------------------
+2. CAMPAIGN & PLATFORM SPECIFICATIONS
+------------------------------------------------------------------------------
+- Campaign Goal: Promote Mumzworld Baby / kids ecommerce products and drive conversions
+- Campaign Type: Product Showcase
+- Marketing Objective: Sales & Conversions
+- Visual Style: modern ecommerce
+- Target Platform: Instagram Reels
+- Duration: 30 seconds
+- Aspect Ratio: 9:16
+- Resolution: 1080x1920
+- FPS: 30
+- Codec: H.264 High / H.265 optional for archive
+- HDR: False
+- Color Space: Rec.709
+- Bitrate: 8–15 Mbps for 1080p delivery
+- Output Format: mp4
+- Compression: H.264 high profile
+- Safe Area: Keep critical text within 10% margins
+- CTA: Sign Up
+
+------------------------------------------------------------------------------
+3. BRAND INTELLIGENCE
+------------------------------------------------------------------------------
+- Brand Name: Mumzworld
+- Industry: ecommerce
+- USP: Your one-stop parenting shop
+- Personality: Title: Your one-stop parenting shop, Professional, Helpful, Clear
+- Tone: Professional
+- Brand Voice: Title: Your one-stop parenting shop, Professional, Helpful, Clear, Friendly, Reliable
+- Colors: #ffffff, #673ab7, #cecece, #c30045, #cccccc, #1b4e8b, #003d6e, #43454c
+- Logo Rules: Use official brand logo on end screen; maintain clear space; never cover presenter face.
+
+------------------------------------------------------------------------------
+4. PRODUCT INTELLIGENCE
+------------------------------------------------------------------------------
+
+PRODUCT 1 (HERO)
+- Product Name: Baby / kids ecommerce products
+- SKU: Mumzworld-HERO-001
+- Category: ecommerce
+- Variants: Diapers, Feeding, Gear, Toys, Outdoor, Bath, Safety, Clothes, Nursery, Mumz
+- Hero Product: True
+- Benefits: From premium diapers and secure gear to educational toys and stylish clothes, simplify motherhood and achieve peace of mind.
+- Pain Points Solved: something is definitely not living up to the baby product scenario in Duba, UAE and the whole Middle East region
+- Price Position: Accessible premium
+- Visual Priority: Primary — keep product readable in MCU/CU shots
+- Product Placement Rules: Hold or frame product clear of face; do not obscure logo; maintain brand orientation.
+
+PRODUCT 2
+- Product Name: Diapers
+- SKU: Mumzworld-SEC-001
+- Category: ecommerce
+- Hero Product: False
+- Price Position: Supporting assortment
+- Visual Priority: Secondary — appear only if scripted
+- Product Placement Rules: Do not compete with hero product framing.
+
+PRODUCT 3
+- Product Name: Feeding
+- SKU: Mumzworld-SEC-002
+- Category: ecommerce
+- Hero Product: False
+- Price Position: Supporting assortment
+- Visual Priority: Secondary — appear only if scripted
+- Product Placement Rules: Do not compete with hero product framing.
+
+PRODUCT 4
+- Product Name: Gear
+- SKU: Mumzworld-SEC-003
+- Category: ecommerce
+- Hero Product: False
+- Price Position: Supporting assortment
+- Visual Priority: Secondary — appear only if scripted
+- Product Placement Rules: Do not compete with hero product framing.
+
+------------------------------------------------------------------------------
+5. AUDIENCE INTELLIGENCE
+------------------------------------------------------------------------------
+- Primary Audience: The Modern Mum
+- Age: 25-44
+- Location: United Arab Emirates
+- Income: Budget
+- Lifestyle: With a budget income, Digitally native, Value conscious, Quality seeking, Research before buy, Mobile first
+- Pain Points: something is definitely not living up to the baby product scenario in Duba, UAE and the whole Middle East region
+- Platforms Used: Instagram Reels
+
+------------------------------------------------------------------------------
+6. PERSONA INTELLIGENCE
+------------------------------------------------------------------------------
+- Name: The Modern Mum
+- Age: 25-44
+- Occupation: Relatable professional
+- Lifestyle: With a budget income, Digitally native, Value conscious, Quality seeking, Research before buy, Mobile first
+- Fashion: A light beige / tan linen-blend button-up shirt worn open over a white crew-neck t-shirt, paired with dark navy blue tailored trousers.
+- Personality: Title: Your one-stop parenting shop, Professional, Helpful, Clear, Friendly
+- Speech Style: A professional, reassuring, and helpful voice, maintaining a clear and moderate pace to convey trust and expertise as a one-stop parenting shop.
+- Walking Style: Graceful and purposeful.
+- Smile Style: Genuine and reassuring, conveying trust and empathy.
+- Confidence: High, approachable
+- Energy: Balanced and engaging
+- Expressions: Empathetic and engaging., Empathetic, understanding, slightly concerned., Confident, reassuring, friendly., Serene, content, peaceful., Warm, confident, inviting.
+- Eye Contact: Primarily direct to camera lens
+- Body Language: Open and inviting
+- Accessories: Small, discreet stud earrings.
+
+------------------------------------------------------------------------------
+6B. CREATIVE STRATEGY
+------------------------------------------------------------------------------
+- Unique Selling Proposition (USP): Your one-stop parenting shop
+- Emotional Hook: Modern Mum, are you tired of the endless search for quality baby products in the Middle East?
+- Emotional Journey: Curiosity → Tension → Relief → Desire → Trust → Action
+- Desired Viewer Action: Ready to simplify your parenting life? Sign up at Mumzworld today and unlock a world of quality and convenience!
+- Success Metric: Sales & Conversions lift within campaign window
+- Brand Promise: Your one-stop parenting shop
+
+------------------------------------------------------------------------------
+7. MARKETING PSYCHOLOGY
+------------------------------------------------------------------------------
+- Pain Points: something is definitely not living up to the baby product scenario in Duba, UAE and the whole Middle East region
+
+
+AIDA:
+  - Attention: Modern Mum, are you tired of the endless search for quality baby products in the Middle East?
+  - Interest: The struggle for diverse, reliable options for your little one can feel overwhelming, can't it?
+  - Desire: From premium diapers and secure gear to educational toys and stylish clothes, simplify motherhood and achieve peace of mind.
+  - Action: Ready to simplify your parenting life? Sign up at Mumzworld today and unlock a world of quality and convenience!
+PAS:
+  - Problem: The struggle for diverse, reliable options for your little one can feel overwhelming, can't it?
+  - Agitate: Modern Mum, are you tired of the endless search for quality baby products in the Middle East?
+  - Solve: Discover Mumzworld – your ultimate one-stop parenting shop, bringing everything you need right to your doorstep.
+BAB:
+  - Before: The struggle for diverse, reliable options for your little one can feel overwhelming, can't it?
+  - After: From premium diapers and secure gear to educational toys and stylish clothes, simplify motherhood and achieve peace of mind.
+  - Bridge: Discover Mumzworld – your ultimate one-stop parenting shop, bringing everything you need right to your doorstep.
+FAB:
+  - Features: Discover Mumzworld – your ultimate one-stop parenting shop, bringing everything you need right to your doorstep.
+  - Advantages: From premium diapers and secure gear to educational toys and stylish clothes, simplify motherhood and achieve peace of mind.
+  - Benefits: From premium diapers and secure gear to educational toys and stylish clothes, simplify motherhood and achieve peace of mind.
+StoryBrand:
+  - Hero: The Modern Mum
+  - Problem: The struggle for diverse, reliable options for your little one can feel overwhelming, can't it?
+  - Guide: Mumzworld
+  - Plan: Discover Mumzworld – your ultimate one-stop parenting shop, bringing everything you need right to your doorstep.
+  - Call To Action: Ready to simplify your parenting life? Sign up at Mumzworld today and unlock a world of quality and convenience!
+  - Success: From premium diapers and secure gear to educational toys and stylish clothes, simplify motherhood and achieve peace of mind.
+  - Failure Avoided: The struggle for diverse, reliable options for your little one can feel overwhelming, can't it?
+Hero Journey:
+  - Ordinary World: With a budget income, Digitally native, Value conscious, Quality seeking
+  - Call To Adventure: Modern Mum, are you tired of the endless search for quality baby products in the Middle East?
+  - Mentor Brand: Mumzworld
+  - Trials: The struggle for diverse, reliable options for your little one can feel overwhelming, can't it?
+  - Reward: From premium diapers and secure gear to educational toys and stylish clothes, simplify motherhood and achieve peace of mind.
+  - Return With Elixir: Ready to simplify your parenting life? Sign up at Mumzworld today and unlock a world of quality and convenience!
+- Social Proof: Join over a million happy mums across the Middle East who trust Mumzworld for their parenting journey.
+- Scarcity: Limited campaign offer window
+- Authority: ecommerce credibility via brand story and trust line
+- Trust Signals: Join over a million happy mums across the Middle East who trust Mumzworld for their parenting journey., Your one-stop parenting shop
+- Loss Aversion: Without action, viewer stays stuck with: The struggle for diverse, reliable options for your little one can feel overwhelming, can't it?
+
+------------------------------------------------------------------------------
+8. BRAND VISUAL IDENTITY
+------------------------------------------------------------------------------
+- Primary Colors: #ffffff, #673ab7, #cecece
+- Secondary Colors: #c30045, #cccccc, #1b4e8b
+- Accent Colors: #003d6e, #43454c
+- Typography: primary: Brand sans-serif display, secondary: Clean editorial sans, captions: Bold geometric sans for mobility readability
+- Logo Rules: Use official brand logo on end screen; maintain clear space; never cover presenter face.
+- Logo Placement: End screen centered; optional lower-third watermark reserved; never cover presenter face
+- Icon Style: Minimal line icons matching brand weight
+- Illustration Style: Clean commercial photography-first; minimal illustration
+- Overlay Style: High-contrast captions on soft dark scrim; brand-palette accents only
+- Visual Mood: modern ecommerce
+- Graphic Style: Clean commercial overlays, high contrast text on soft scrim
+- Animation Style: Subtle fade / slide-up captions; logo soft-ease end bumper
+- Brand Guidelines: Use only brand palette hex values on overlays, Maintain wardrobe and lighting continuity across scenes, Logo only on end screen unless scripted, Captions respect 10% safe margins, Brand voice traits: Title: Your one-stop parenting shop, Professional, Helpful, Clear, Friendly, Reliable
+- Brand Consistency Rules: Use only brand palette hex values on overlays, Maintain wardrobe and lighting continuity across scenes, Logo only on end screen unless scripted, Captions respect 10% safe margins
+
+------------------------------------------------------------------------------
+9. CHARACTER DNA
+------------------------------------------------------------------------------
+- Role: Brand spokesperson / ideal-customer presenter
+- Occupation: Relatable professional
+- Energy: Balanced and engaging
+- Confidence: High, approachable
+- Personality: Title: Your one-stop parenting shop, Professional, Helpful, Clear, Friendly
+- Speech Style: A professional, reassuring, and helpful voice, maintaining a clear and moderate pace to convey trust and expertise as a one-stop parenting shop.
+- Speaking Style: A professional, reassuring, and helpful voice, maintaining a clear and moderate pace to convey trust and expertise as a one-stop parenting shop.
+- Lifestyle: With a budget income, Digitally native, Value conscious, Quality seeking, Research before buy, Mobile first
+- Body Language: Open and inviting
+- Movement Style: Confident and relaxed, with good posture.
+- Walking Style: Graceful and purposeful.
+- Gesture Style: Expressive but controlled, used to emphasize key points or interact with products (bag, plush toy).
+- Eye Contact: Primarily direct to camera lens
+- Smile Type: Genuine and reassuring, conveying trust and empathy.
+- Personality Traits: Title: Your one-stop parenting shop, Professional, Helpful, Clear, Friendly
+
+------------------------------------------------------------------------------
+10. CHARACTER APPEARANCE
+------------------------------------------------------------------------------
+- Height: Average
+- Weight: Slender
+- Body Type: Athletic / Slender
+- Hair: Long, dark brown, wavy hair, parted slightly to the side.
+- Hair Color: Dark brown
+- Hair Style: Wavy, flowing over shoulders.
+- Eye Color: Dark brown
+- Skin Tone: Medium olive
+- Face Shape: Oval
+- Beard: None
+- Makeup: Natural and sophisticated, with defined brows, subtle eye makeup (mascara, light eyeshadow), and a natural lip color.
+- Nails: Manicured, with light, natural-colored polish.
+- Jewelry: Small, discreet stud earrings.
+- Watch: Rose gold smart watch on the left wrist.
+- Bag: Light grey, structured tote bag with a purple 'm' logo and a matching grey bag charm/tag.
+- Shoes: Not visible in the avatar image.
+- Dress / Outfit: A light beige / tan linen-blend button-up shirt worn open over a white crew-neck t-shirt, paired with dark navy blue tailored trousers.
+- Fabric: Linen blend for the shirt, cotton for the t-shirt, and a smooth, possibly wool blend or synthetic, for the trousers.
+- Brand Color Alignment: #ffffff, #673ab7, #cecece, #c30045, #cccccc, #1b4e8b, #003d6e, #43454c
+
+------------------------------------------------------------------------------
+11. WARDROBE
+------------------------------------------------------------------------------
+- Primary Outfit: A light beige / tan linen-blend button-up shirt worn open over a white crew-neck t-shirt, paired with dark navy blue tailored trousers.
+- Fabric: Linen blend for the shirt, cotton for the t-shirt, and a smooth, possibly wool blend or synthetic, for the trousers.
+- Accessories: jewelry: Small, discreet stud earrings., watch: Rose gold smart watch on the left wrist., bag: Light grey, structured tote bag with a purple 'm' logo and a matching grey bag charm/tag., shoes: Not visible in the avatar image.
+- Color Alignment: #ffffff, #673ab7, #cecece, #c30045, #cccccc, #1b4e8b, #003d6e, #43454c
+- Continuity Rule: Identical wardrobe across all scenes unless a scripted change is explicit.
+
+------------------------------------------------------------------------------
+12. ENVIRONMENT PACKAGE
+------------------------------------------------------------------------------
+- Architecture: Modern, minimalist apartment with large floor-to-ceiling windows and light wood accents.
+- Room: Living room / Lounge area, possibly with a view of a city skyline, designed with a family-friendly aesthetic.
+- Furniture: A cream-colored sofa with throw pillows (one patterned, one solid light purple), a round light wood coffee table, and a tall, slender light wood bookshelf.
+- Plants: A small vase with dried floral arrangements (possibly pampas grass) on the coffee table.
+- Props: Bookshelf filled with children's toys (wooden blocks, miniature houses, educational items), books, and storage boxes (white and light purple). A framed abstract art piece with pastel colors (purple, beige, brown) hangs on the wall above the sofa. Cream-colored curtains frame the large window.
+- Weather: Sunny and clear, indicating a bright day with a blue sky, casting strong, warm sunlight and distinct shadows into the room.
+- Season: Current / timeless
+- Time of Day: Warm, daylight.
+- Mood: Calm, serene, modern, inviting, and warm, suggesting a comfortable home environment.
+- Textures: Smooth wooden surfaces, soft fabric of the sofa and curtains, textured rug, glass of the window, and various materials of the decor items.
+- Materials: As visible in background image
+
+------------------------------------------------------------------------------
+12B. BACKGROUND ANALYSIS
+------------------------------------------------------------------------------
+- Architecture: Modern, minimalist apartment with large floor-to-ceiling windows and light wood accents.
+- Room Type: Living room / Lounge area, possibly with a view of a city skyline, designed with a family-friendly aesthetic.
+- Perspective: Eye-level, looking into the room from a slightly wide angle, showcasing both the interior and exterior view.
+- Floor: Light-toned wooden flooring with a geometric patterned rug in pastel shades (light blue, grey, purple, white).
+- Walls: Light beige / off-white painted walls.
+- Furniture: A cream-colored sofa with throw pillows (one patterned, one solid light purple), a round light wood coffee table, and a tall, slender light wood bookshelf.
+- Plants: A small vase with dried floral arrangements (possibly pampas grass) on the coffee table.
+- Decor: Bookshelf filled with children's toys (wooden blocks, miniature houses, educational items), books, and storage boxes (white and light purple). A framed abstract art piece with pastel colors (purple, beige, brown) hangs on the wall above the sofa. Cream-colored curtains frame the large window.
+- Weather: Sunny and clear, indicating a bright day with a blue sky, casting strong, warm sunlight and distinct shadows into the room.
+- Lighting: Natural daylight from a large window on the left, providing a warm and bright illumination. Strong direct sunlight creates pronounced shadows on the floor and furniture. The overall lighting is soft with areas of intense direct sun.
+- Mood: Calm, serene, modern, inviting, and warm, suggesting a comfortable home environment.
+- Textures: Smooth wooden surfaces, soft fabric of the sofa and curtains, textured rug, glass of the window, and various materials of the decor items.
+- Materials: As visible in background image
+- Camera Position: Eye-level, positioned to capture the breadth of the room and the exterior view.
+- Negative Space: Ample open space in the foreground and mid-ground, particularly in front of the sofa and coffee table, suitable for character placement.
+
+------------------------------------------------------------------------------
+13. LIGHTING PACKAGE
+------------------------------------------------------------------------------
+- Key Light: Natural daylight from the large window on the left, casting warm light on the presenter's right side.
+- Fill Light: Natural ambient light with a key light effect from the window.
+- Back Light: Subtle separation from background when available in plate
+- Practical Lights: Reuse practicals visible in background image only
+- Natural Light: Sunny.
+- Color Temperature: Warm, daylight.
+- Shadow Softness: Soft diffused light with some harder highlights from direct sun.
+- Contrast Ratio: Medium contrast to maintain a soft yet clear image, managing highlights and shadows from natural light.
+- Reflection: Avoid specular clips on product packaging
+- Continuity Rule: Keep key direction, temperature, and softness identical across all scenes.
+
+------------------------------------------------------------------------------
+14. CAMERA PACKAGE
+------------------------------------------------------------------------------
+- Camera Body: ARRI Alexa Mini LF
+- Lens: 50mm Prime
+- Focal Length: 50mm
+- ISO: 400
+- Aperture: f/2.8
+- Shutter: 1/60
+- White Balance: Daylight
+- FPS: 30
+- Composition: Balanced, utilizing rule of thirds for subject placement.
+- Framing: Clean and professional, ensuring adequate headroom and lead room.
+- Safe Area: Keep faces, logos, and CTA text inside 10% margins
+- Camera Height: Eye-level
+- Camera Distance: Medium Shot to Close-up
+- Movement: Smooth, subtle pushes/pulls, occasional static shots
+- Shot Type: Medium Shot to Close-up
+- Rule of Thirds: True
+- Leading Lines: Utilize the strong vertical lines of the window frame and the horizontal lines of the sofa and bookshelf to guide the viewer's eye.
+
+------------------------------------------------------------------------------
+15. CINEMATIC LANGUAGE
+------------------------------------------------------------------------------
+- Genre: Commercial brand film
+- Visual Style: modern ecommerce
+- Film Look: Clean, contemporary, warm, and inviting with natural light.
+- Color Grade: Warm and natural, emphasizing the soft tones of the environment and the brand's subtle purple accents. Medium saturation.
+- Contrast: Medium contrast to maintain a soft yet clear image, managing highlights and shadows from natural light.
+- Film Stock: Digital clean
+- Mood: Reassuring, trustworthy, empathetic, and aspirational, reflecting peace of mind and simplified motherhood.
+- Transitions: Smooth cuts between scenes, with occasional subtle dissolves for softer transitions.
+- Pacing: Moderate and engaging, suitable for Instagram Reels, with clear pauses for VO delivery.
+
+------------------------------------------------------------------------------
+16. SCENE CONTINUITY
+------------------------------------------------------------------------------
+- Character Position: Keep subject framed consistently relative to background vanishing lines
+- Background Continuity: Reuse the same uploaded background plate across all scenes
+- Wardrobe Continuity: Identical wardrobe across all scenes unless a scripted change is explicit.
+- Product Continuity: Same hero product SKU, orientation, and packaging finish throughout
+- Lighting Continuity: Keep key direction, temperature, and softness identical across all scenes.
+- Camera Continuity: Stay within declared lens kit and white balance; avoid unexplained jump cuts in exposure
+- Weather Continuity: Lock weather/atmosphere: Sunny and clear, indicating a bright day with a blue sky, casting strong, warm sunlight and distinct shadows into the room.
+- Time Continuity: Lock time of day: Warm, daylight.
+
+------------------------------------------------------------------------------
+17. MOTION PACKAGE
+------------------------------------------------------------------------------
+- Body Motion: Confident and relaxed, with good posture.
+- Head Motion: Natural head turns to engage with the camera or emphasize a point.
+- Eye Motion: Direct eye contact with the lens for most of the dialogue, occasionally shifting gaze for emphasis or thought.
+- Hair Motion: Subtle natural hair movement; no wind unless in plate
+- Fabric Motion: Soft fabric response to gesture only
+- Walking Speed: Graceful and purposeful.
+- Breathing: Subtle and calm.
+- Blinking: Natural and infrequent.
+- Idle Animation: Micro-movements to avoid robotic stillness
+- Talking: Clear, articulate, warm, and reassuring delivery, with natural pauses.
+- Hand Gestures: Expressive but controlled, used to emphasize key points or interact with products (bag, plush toy).
+- Smile: Genuine and reassuring, conveying trust and empathy.
+
+------------------------------------------------------------------------------
+18. PRODUCT INTERACTION
+------------------------------------------------------------------------------
+- Holding: Secure and gentle, presenting products clearly to the camera.
+- Showing: Presenting the tote bag and plush toy as symbols of baby/kids products.
+- Opening: Not applicable for this product type in the current script.
+- Using: Gently placing the plush toy into the bag to symbolize convenience.
+- Rotating: Subtle rotation of the bag to show the logo.
+- Picking: Smooth and deliberate actions.
+- Pointing: Pointing to the bag or an implied screen for CTA.
+- Demonstrating: Demonstrating the convenience and quality through careful handling of the items.
+
+------------------------------------------------------------------------------
+19. FULL COMMERCIAL SCRIPT (MARKETING COPY)
+------------------------------------------------------------------------------
+HOOK: Modern Mum, are you tired of the endless search for quality baby products in the Middle East?
+
+PROBLEM: The struggle for diverse, reliable options for your little one can feel overwhelming, can't it?
+
+SOLUTION: Discover Mumzworld – your ultimate one-stop parenting shop, bringing everything you need right to your doorstep.
+
+BENEFITS: From premium diapers and secure gear to educational toys and stylish clothes, simplify motherhood and achieve peace of mind.
+
+TRUST: Join over a million happy mums across the Middle East who trust Mumzworld for their parenting journey.
+
+CTA: Ready to simplify your parenting life? Sign up at Mumzworld today and unlock a world of quality and convenience!
+
+FULL NARRATION: Modern Mum, are you tired of the endless search for quality baby products in the Middle East? The struggle for diverse, reliable options for your little one can feel overwhelming, can't it? Discover Mumzworld – your ultimate one-stop parenting shop, bringing everything you need right to your doorstep. From premium diapers and secure gear to educational toys and stylish clothes, simplify motherhood and achieve peace of mind. Join over a million happy mums across the Middle East who trust Mumzworld for their parenting journey. Ready to simplify your parenting life? Sign up at Mumzworld today and unlock a world of quality and convenience!
+
+TIMED VOICEOVER SECTIONS:
+  [Hook | 5s] Modern Mum, are you tired of the endless search for quality baby products in the Middle East?
+  [Problem | 5s] The struggle for diverse, reliable options for your little one can feel overwhelming, can't it?
+  [Solution | 5s] Discover Mumzworld – your ultimate one-stop parenting shop, bringing everything you need right to your doorstep.
+  [Benefits | 5s] From premium diapers and secure gear to educational toys and stylish clothes, simplify motherhood and achieve peace of mind.
+  [Trust | 5s] Join over a million happy mums across the Middle East who trust Mumzworld for their parenting journey.
+  [CTA | 5s] Ready to simplify your parenting life? Sign up at Mumzworld today and unlock a world of quality and convenience!
+
+------------------------------------------------------------------------------
+20. VOICE PACKAGE
+------------------------------------------------------------------------------
+- Voice Name: Fatima (AE Female - Professional)
+- Voice ID: en-AE-FatimaNeural
+- Gender: female
+- Language: English
+- Accent: Middle Eastern Accented English
+- Emotion / Style: A professional, reassuring, and helpful voice, maintaining a clear and moderate pace to convey trust and expertise as a one-stop parenting shop.
+- Pitch: 0
+- Speed: 1.0
+- Energy: Balanced and engaging
+- Pauses: Natural commas and CTA breaths
+- Pronunciation: Clear brand and product names
+
+------------------------------------------------------------------------------
+21. AUDIO PACKAGE
+------------------------------------------------------------------------------
+- Voice: voice_name: Fatima (AE Female - Professional), voice_id: en-AE-FatimaNeural, gender: female, language: English, accent: Middle Eastern Accented English, emotion: A professional, reassuring, and helpful voice, maintaining a clear and moderate pace to convey trust and expertise as a one-stop parenting shop., pitch: 0, speed: 1.0, energy: Balanced and engaging, pauses: Natural commas and CTA breaths, pronunciation: Clear brand and product names, profile: {'voice_id': 'en-AE-FatimaNeural', 'voice_name': 'Fatima (AE Female - Professional)', 'language': 'English', 'accent': 'Middle Eastern Accented English', 'gender': 'female', 'style': 'A professional, reassuring, and helpful voice, maintaining a clear and moderate pace to convey trust and expertise as a one-stop parenting shop.'}
+- Music: Gentle, uplifting, and modern acoustic or light electronic background music.
+- Background Music: Gentle, uplifting, and modern acoustic or light electronic background music.
+- Ambient: Soft, distant city hum.
+- Room Tone: Soft, distant city hum.
+- SFX: {'scene_number': 1, 'sfx': '', 'ambience': 'Soft, distant city hum.'}, {'scene_number': 2, 'sfx': '', 'ambience': 'Soft room tone.'}, {'scene_number': 3, 'sfx': "Subtle 'sparkle' or 'chime' sound effect.", 'ambience': 'Quiet indoor hum.'}, {'scene_number': 4, 'sfx': 'Soft rustle of fabric as toy is placed in bag.', 'ambience': 'Subtle room ambience.'}, {'scene_number': 5, 'sfx': "Subtle 'click' or 'whoosh' sound effect for the CTA.", 'ambience': 'Quiet room tone.'}
+- Transitions: Subtle whoosh / soft cut tails only when supporting visual transitions
+- Mix Notes: VO front and center; music ducked under speech; SFX sparse and branded
+- Tempo: Mid-tempo
+- BPM: 100
+- Voice EQ: Broadcast VO: gentle high-shelf, de-ess if needed
+
+------------------------------------------------------------------------------
+22. CAPTION / GRAPHICS PACKAGE
+------------------------------------------------------------------------------
+- Header: Mumzworld
+- Lower Third: The Modern Mum | Mumzworld
+- Product Name: Baby / kids ecommerce products
+- Benefits Text: From premium diapers and secure gear to educational toys and stylish clothes, simplify motherhood and achieve peace of mind.
+- CTA Text: Ready to simplify your parenting life? Sign up at Mumzworld today and unlock a world of quality and convenience!
+- End Screen: Mumzworld · Ready to simplify your parenting life? Sign up at Mumzworld today and unlock a world of quality and convenience!
+- Captions Style: Clean commercial overlays, high contrast text on soft scrim
+- Animation Style: Subtle fade / slide-up captions; logo soft-ease end bumper
+
+------------------------------------------------------------------------------
+23. SCENE-BY-SCENE PRODUCTION PACKAGE (5 SCENES / 30s)
+------------------------------------------------------------------------------
+MARKETING TIMELINE (Hook → CTA):
+  0.0–5.0s | Hook: Modern Mum, are you tired of the endless search for quality baby products in the Middle East?
+  5.0–10.0s | Problem: The struggle for diverse, reliable options for your little one can feel overwhelming, can't it?
+  10.0–15.0s | Solution: Discover Mumzworld – your ultimate one-stop parenting shop, bringing everything you need right to your doorstep.
+  15.0–20.0s | Benefits: From premium diapers and secure gear to educational toys and stylish clothes, simplify motherhood and achieve peace of mind.
+  20.0–25.0s | Trust: Join over a million happy mums across the Middle East who trust Mumzworld for their parenting journey.
+  25.0–30.0s | CTA: Ready to simplify your parenting life? Sign up at Mumzworld today and unlock a world of quality and convenience!
+
+SCENE TIMELINE:
+  Scene 1: 0.0s–6.0s (6.0s) — Hook - capture user attention by directly addressing the pain point.
+  Scene 2: 6.0s–12.0s (6.0s) — Problem - elaborate on the difficulty and overwhelm, building connection.
+  Scene 3: 12.0s–18.0s (6.0s) — Solution - introduce Mumzworld as the answer.
+  Scene 4: 18.0s–24.0s (6.0s) — Benefits - illustrate the range of products and the resulting peace of mind.
+  Scene 5: 24.0s–30.0s (6.0s) — Trust & CTA - build credibility and drive conversion.
+
+**********************************************************************
+SCENE 1 — Hook - capture user attention by directly addressing the pain point.
+**********************************************************************
+Timing: 0.0s → 6.0s (6.0s)
+Location: Modern living room with a city view, natural daylight.
+Transition: Cut
+
+CAMERA:
+  Type: Static
+  Lens: 50mm prime
+  Distance: Medium Shot
+  Movement: Slow, subtle push-in towards the presenter.
+  Framing: Rule of thirds, presenter slightly to the left, allowing space for text on the right.
+  Angle: Eye-level
+  Focus: Shallow depth of field, presenter sharp, background softly blurred.
+
+LIGHTING:
+  Direction: Natural daylight from the large window on the left, casting warm light on the presenter's right side.
+  Temperature: Warm, daylight.
+  Softness: Soft diffused light with some harder highlights from direct sun.
+  Intensity: Natural ambient light with a key light effect from the window.
+  Weather: Sunny.
+
+ENVIRONMENT:
+  Architecture: Modern apartment with large windows and light-colored walls.
+  Furniture: Slight glimpse of the sofa and coffee table in the background, out of focus.
+  Decor: Minimalist decor, soft colors.
+
+CHARACTER:
+  Action: Standing comfortably, holding the grey Mumzworld tote bag in one hand and the plush toy in the other, looking directly at the camera.
+  Gestures: Slight head tilt, a subtle empathetic expression, hands resting naturally with the items.
+  Expression: Empathetic and engaging.
+  Smile: Subtle
+  Eye Contact: Direct eye contact with lens.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "Modern Mum, are you tired of the endless search for quality baby products in the Middle East?"
+
+MUSIC / SFX:
+  Music: Gentle, uplifting, modern acoustic background music begins.
+  SFX: 
+  Ambience: Soft, distant city hum.
+
+ON-SCREEN TEXT:
+  Captions: "Tired of the endless search?"
+
+GENERATIVE VIDEO PROMPT:
+  A Static Medium Shot shot on a 50mm prime lens, Slow, subtle push-in towards the presenter. movement, Rule of thirds, presenter slightly to the left, allowing space for text on the right. framing. Environment: Modern apartment with large windows and light-colored walls.. Lighting: Natural daylight from the large window on the left, casting warm light on the presenter's right side., Warm, daylight.. Presenter: Standing comfortably, holding the grey Mumzworld tote bag in one hand and the plush toy in the other, looking directly at the camera.; expression: Empathetic and engaging..
+
+**********************************************************************
+SCENE 2 — Problem - elaborate on the difficulty and overwhelm, building connection.
+**********************************************************************
+Timing: 6.0s → 12.0s (6.0s)
+Location: Modern living room with a city view, natural daylight.
+Transition: Cut
+
+CAMERA:
+  Type: Static
+  Lens: 85mm portrait lens
+  Distance: Close-up
+  Movement: Static shot on presenter's face.
+  Framing: Centered, focusing on facial expression.
+  Angle: Eye-level
+  Focus: Very shallow depth of field, sharp on face, background heavily blurred.
+
+LIGHTING:
+  Direction: Natural daylight from the large window on the left, illuminating the presenter's face.
+  Temperature: Warm, daylight.
+  Softness: Soft, flattering light.
+  Intensity: Natural ambient light.
+  Weather: Sunny.
+
+ENVIRONMENT:
+  Architecture: Blurred background of the living room.
+  Furniture: Indistinguishable blurred shapes.
+  Decor: Indistinguishable blurred shapes.
+
+CHARACTER:
+  Action: Still holding the bag and toy, expression shifts to show slight understanding of the 'struggle'. A subtle nod or slight head shake.
+  Gestures: Hands subtly gesture with the toy, perhaps a slight tilt of the head, conveying shared experience.
+  Expression: Empathetic, understanding, slightly concerned.
+  Smile: No
+  Eye Contact: Direct eye contact, then briefly looks down thoughtfully, then back to camera.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "The struggle for diverse, reliable options for your little one can feel overwhelming, can't it?"
+
+MUSIC / SFX:
+  Music: Music continues, subtly underscores the narrative.
+  SFX: 
+  Ambience: Soft room tone.
+
+ON-SCREEN TEXT:
+  Captions: "Overwhelmed by limited options?"
+
+GENERATIVE VIDEO PROMPT:
+  A Static Close-up shot on a 85mm portrait lens lens, Static shot on presenter's face. movement, Centered, focusing on facial expression. framing. Environment: Blurred background of the living room.. Lighting: Natural daylight from the large window on the left, illuminating the presenter's face., Warm, daylight.. Presenter: Still holding the bag and toy, expression shifts to show slight understanding of the 'struggle'. A subtle nod or slight head shake.; expression: Empathetic, understanding, slightly concerned..
+
+**********************************************************************
+SCENE 3 — Solution - introduce Mumzworld as the answer.
+**********************************************************************
+Timing: 12.0s → 18.0s (6.0s)
+Location: Modern living room with a city view, natural daylight.
+Transition: Cut
+
+CAMERA:
+  Type: Slider
+  Lens: 50mm prime
+  Distance: Medium Shot
+  Movement: Slow, smooth slider movement slightly to the right, revealing more of the bag and logo.
+  Framing: Rule of thirds, bag becomes prominent.
+  Angle: Eye-level
+  Focus: Shallow depth of field, presenter and bag sharp, background softly blurred.
+
+LIGHTING:
+  Direction: Natural daylight from the window, balanced across the presenter and bag.
+  Temperature: Warm, daylight.
+  Softness: Soft, inviting light.
+  Intensity: Natural ambient light.
+  Weather: Sunny.
+
+ENVIRONMENT:
+  Architecture: Living room with blurred window view.
+  Furniture: Slightly more of the sofa and coffee table visible, still out of focus.
+  Decor: Hints of the modern decor.
+
+CHARACTER:
+  Action: Presenter smiles confidently, gently gestures towards the tote bag with the Mumzworld logo.
+  Gestures: Open hand gesture towards the bag, confident posture.
+  Expression: Confident, reassuring, friendly.
+  Smile: Yes
+  Eye Contact: Direct eye contact with lens.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "Discover Mumzworld – your ultimate one-stop parenting shop, bringing everything you need right to your doorstep."
+
+MUSIC / SFX:
+  Music: Music swells slightly, becomes more positive and uplifting. Gentle chime SFX for 'Mumzworld' reveal.
+  SFX: Subtle 'sparkle' or 'chime' sound effect.
+  Ambience: Quiet indoor hum.
+
+ON-SCREEN TEXT:
+  Captions: "Discover Mumzworld: Your One-Stop Parenting Shop!"
+  Headlines: "Mumzworld"
+
+GENERATIVE VIDEO PROMPT:
+  A Slider Medium Shot shot on a 50mm prime lens, Slow, smooth slider movement slightly to the right, revealing more of the bag and logo. movement, Rule of thirds, bag becomes prominent. framing. Environment: Living room with blurred window view.. Lighting: Natural daylight from the window, balanced across the presenter and bag., Warm, daylight.. Presenter: Presenter smiles confidently, gently gestures towards the tote bag with the Mumzworld logo.; expression: Confident, reassuring, friendly..
+
+**********************************************************************
+SCENE 4 — Benefits - illustrate the range of products and the resulting peace of mind.
+**********************************************************************
+Timing: 18.0s → 24.0s (6.0s)
+Location: Modern living room with a city view, natural daylight.
+Transition: Cut
+
+CAMERA:
+  Type: Static
+  Lens: 85mm portrait lens
+  Distance: Medium Close-up
+  Movement: Static, focusing on the interaction with the bag and the ensuing expression.
+  Framing: Centered on the presenter, with the bag and toy clearly visible.
+  Angle: Eye-level
+  Focus: Shallow depth of field, sharp on the presenter and bag, background very soft.
+
+LIGHTING:
+  Direction: Natural daylight from the window, creating a soft, warm glow.
+  Temperature: Warm, daylight.
+  Softness: Soft, diffused light, minimizing harsh shadows.
+  Intensity: Gentle, natural ambient light.
+  Weather: Sunny.
+
+ENVIRONMENT:
+  Architecture: Heavily blurred background of the living room.
+  Furniture: Blurred hints of sofa.
+  Decor: Blurred hints of decor.
+
+CHARACTER:
+  Action: Gently places the plush toy into the Mumzworld tote bag, then looks up at the camera with a serene, happy expression, perhaps a gentle nod.
+  Gestures: Delicate interaction with the toy and bag, then a calm, open-handed gesture towards herself.
+  Expression: Serene, content, peaceful.
+  Smile: Yes
+  Eye Contact: Looks at the bag, then back to direct eye contact with lens.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "From premium diapers and secure gear to educational toys and stylish clothes, simplify motherhood and achieve peace of mind."
+
+MUSIC / SFX:
+  Music: Music softens slightly, becomes more soothing and calm.
+  SFX: Soft rustle of fabric as toy is placed in bag.
+  Ambience: Subtle room ambience.
+
+ON-SCREEN TEXT:
+  Captions: "Premium Diapers, Secure Gear, Educational Toys & More!"
+  Headlines: "Simplify Motherhood, Achieve Peace of Mind"
+
+GENERATIVE VIDEO PROMPT:
+  A Static Medium Close-up shot on a 85mm portrait lens lens, Static, focusing on the interaction with the bag and the ensuing expression. movement, Centered on the presenter, with the bag and toy clearly visible. framing. Environment: Heavily blurred background of the living room.. Lighting: Natural daylight from the window, creating a soft, warm glow., Warm, daylight.. Presenter: Gently places the plush toy into the Mumzworld tote bag, then looks up at the camera with a serene, happy expression, perhaps a gentle nod.; expression: Serene, content, peaceful..
+
+**********************************************************************
+SCENE 5 — Trust & CTA - build credibility and drive conversion.
+**********************************************************************
+Timing: 24.0s → 30.0s (6.0s)
+Location: Modern living room with a city view, natural daylight.
+Transition: Cut
+
+CAMERA:
+  Type: Static
+  Lens: 50mm prime
+  Distance: Medium Shot
+  Movement: Slow push-in, then static for the CTA.
+  Framing: Centered, with space for CTA graphics.
+  Angle: Eye-level
+  Focus: Shallow depth of field, presenter and bag sharp, background softly blurred.
+
+LIGHTING:
+  Direction: Natural daylight from the window, bright and inviting.
+  Temperature: Warm, daylight.
+  Softness: Soft, professional lighting.
+  Intensity: Natural ambient light.
+  Weather: Sunny.
+
+ENVIRONMENT:
+  Architecture: Living room setting, with the bookshelf and sofa visible in soft focus.
+  Furniture: Sofa, coffee table, and bookshelf visible in the background.
+  Decor: Modern, family-friendly decor.
+
+CHARACTER:
+  Action: Standing tall, holding the Mumzworld bag, making direct eye contact, then confidently points to an implied screen/CTA graphic.
+  Gestures: Confident posture, open hand gesture towards the bag, then a clear pointing gesture.
+  Expression: Warm, confident, inviting.
+  Smile: Yes
+  Eye Contact: Direct eye contact with lens.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "Join over a million happy mums across the Middle East who trust Mumzworld for their parenting journey. Ready to simplify your parenting life? Sign up at Mumzworld today and unlock a world of quality and convenience!"
+
+MUSIC / SFX:
+  Music: Music swells slightly, then gently fades out towards the end.
+  SFX: Subtle 'click' or 'whoosh' sound effect for the CTA.
+  Ambience: Quiet room tone.
+
+ON-SCREEN TEXT:
+  Captions: "Trusted by Millions of Mums!"
+  Headlines: "SIGN UP AT MUMZWORLD TODAY!"
+  Product Highlights: Unlock Quality & Convenience!
+
+GENERATIVE VIDEO PROMPT:
+  A Static Medium Shot shot on a 50mm prime lens, Slow push-in, then static for the CTA. movement, Centered, with space for CTA graphics. framing. Environment: Living room setting, with the bookshelf and sofa visible in soft focus.. Lighting: Natural daylight from the window, bright and inviting., Warm, daylight.. Presenter: Standing tall, holding the Mumzworld bag, making direct eye contact, then confidently points to an implied screen/CTA graphic.; expression: Warm, confident, inviting..
+
+------------------------------------------------------------------------------
+24. ENDING / CALL TO ACTION
+------------------------------------------------------------------------------
+- End Screen: Mumzworld · Ready to simplify your parenting life? Sign up at Mumzworld today and unlock a world of quality and convenience!
+- CTA Text: Ready to simplify your parenting life? Sign up at Mumzworld today and unlock a world of quality and convenience!
+
+
+------------------------------------------------------------------------------
+25. RENDERING SETTINGS
+------------------------------------------------------------------------------
+- Platform: Instagram Reels
+- Resolution: 1080x1920
+- FPS: 30
+- Aspect Ratio: 9:16
+- Codec: H.264 High / H.265 optional for archive
+- HDR: False
+- Bitrate: 8–15 Mbps for 1080p delivery
+- Output Format: mp4
+- Compression: H.264 high profile
+- Duration: 30
+
+------------------------------------------------------------------------------
+26. PLATFORM OPTIMIZATION
+------------------------------------------------------------------------------
+- Instagram: aspect=9:16; length=15–30s preferred; notes=Captions on; first 3s hook critical
+- Youtube: aspect=16:9 or 9:16 Shorts; length=30s+ ok; notes=End screen + cards
+- Tiktok: aspect=9:16; length=15–30s; notes=Native feel, fast hook
+- Facebook: aspect=1:1 or 9:16; length=15–30s; notes=Captions mandatory; silent-autoplay
+- Linkedin: aspect=1:1 or 16:9; length=15–30s; notes=Professional tone; soft CTA
+- Pinterest: aspect=9:16 or 2:3; length=15–30s; notes=Lifestyle stills energy
+- Website: aspect=9:16; length=30s; notes=Hero banner / PDP embed
+- Heygen: aspect=9:16; length=30s; notes=talking_photo + image background payload
+- Primary Platform: Instagram Reels
+
+------------------------------------------------------------------------------
+27. PROVIDER SETTINGS
+------------------------------------------------------------------------------
+- heygen: FILLED
+- gemini_video: STUB (reserved)
+- veo: STUB (reserved)
+- runway: STUB (reserved)
+- kling: STUB (reserved)
+- pika: STUB (reserved)
+- luma: STUB (reserved)
+  HeyGen avatar: history:19087d526772:avatar
+  HeyGen voice: en-AE-FatimaNeural
+  HeyGen resolution: 1080x1920
+  HeyGen scenes: 5
+
+------------------------------------------------------------------------------
+28. AI PROMPT PACKAGE
+------------------------------------------------------------------------------
+MASTER PROMPT:
+  Create a 30s 9:16 commercial for Mumzworld. Objective: Sales & Conversions. USP: Your one-stop parenting shop. Presenter matching The Modern Mum. Visual style: modern ecommerce. End with CTA: Ready to simplify your parenting life? Sign up at Mumzworld today and unlock a world of quality and convenience!.
+
+NEGATIVE PROMPT:
+  Do not change wardrobe mid-video; do not invent new background architecture; no distorted hands/faces; no watermark; no competing logos; no oversaturated grade; no text overlapping face; no inconsistent lighting direction.
+
+CAMERA PROMPT: ARRI Alexa Mini LF, 50mm Prime, ISO 400, f/2.8, shutter 1/60, WB Daylight, 30fps, Balanced, utilizing rule of thirds for subject placement.
+LIGHTING PROMPT: Key: Natural daylight from the large window on the left, casting warm light on the presenter's right side.; Fill: Natural ambient light with a key light effect from the window.; Temp: Warm, daylight.; Softness: Soft diffused light with some harder highlights from direct sun.
+MOTION PROMPT: Body: Confident and relaxed, with good posture.; Head: Natural head turns to engage with the camera or emphasize a point.; Eyes: Direct eye contact with the lens for most of the dialogue, occasionally shifting gaze for emphasis or thought.; Idle: Micro-movements to avoid robotic stillness
+VOICE PROMPT: Fatima (AE Female - Professional) (female, Middle Eastern Accented English), style: A professional, reassuring, and helpful voice, maintaining a clear and moderate pace to convey trust and expertise as a one-stop parenting shop., speed 1.0, energy Balanced and engaging
+BACKGROUND PROMPT: Modern, minimalist apartment with large floor-to-ceiling windows and light wood accents., Living room / Lounge area, possibly with a view of a city skyline, designed with a family-friendly aesthetic., A cream-colored sofa with throw pillows (one patterned, one solid light purple), a round light wood coffee table, and a tall, slender light wood bookshelf., Calm, serene, modern, inviting, and warm, suggesting a comfortable home environment., Sunny and clear, indicating a bright day with a blue sky, casting strong, warm sunlight and distinct shadows into the room., Warm, daylight.
+
+SCENE PROMPTS:
+  Scene 1: Medium Shot Static on 50mm prime, Slow, subtle push-in towards the presenter., Warm, daylight. light from Natural daylight from the large window on the left, casting warm light on the presenter's right side.. Presenter Standing comfortably, holding the grey Mumzworld tote bag in one hand and the plush toy in the other, looking directly at the camera., Empathetic and engaging., in Modern apartment with large windows and light-colored walls..
+  Scene 2: Close-up Static on 85mm portrait lens, Static shot on presenter's face., Warm, daylight. light from Natural daylight from the large window on the left, illuminating the presenter's face.. Presenter Still holding the bag and toy, expression shifts to show slight understanding of the 'struggle'. A subtle nod or slight head shake., Empathetic, understanding, slightly concerned., in Blurred background of the living room..
+  Scene 3: Medium Shot Slider on 50mm prime, Slow, smooth slider movement slightly to the right, revealing more of the bag and logo., Warm, daylight. light from Natural daylight from the window, balanced across the presenter and bag.. Presenter Presenter smiles confidently, gently gestures towards the tote bag with the Mumzworld logo., Confident, reassuring, friendly., in Living room with blurred window view..
+  Scene 4: Medium Close-up Static on 85mm portrait lens, Static, focusing on the interaction with the bag and the ensuing expression., Warm, daylight. light from Natural daylight from the window, creating a soft, warm glow.. Presenter Gently places the plush toy into the Mumzworld tote bag, then looks up at the camera with a serene, happy expression, perhaps a gentle nod., Serene, content, peaceful., in Heavily blurred background of the living room..
+  Scene 5: Medium Shot Static on 50mm prime, Slow push-in, then static for the CTA., Warm, daylight. light from Natural daylight from the window, bright and inviting.. Presenter Standing tall, holding the Mumzworld bag, making direct eye contact, then confidently points to an implied screen/CTA graphic., Warm, confident, inviting., in Living room setting, with the bookshelf and sofa visible in soft focus..
+
+------------------------------------------------------------------------------
+29. VALIDATION REPORT
+------------------------------------------------------------------------------
+- Passed: True
+- Summary: All critical quality checks passed (score 96/100)
+- Overall Score: 96/100
+  [PASS] cta_present: CTA text is present
+  [PASS] scenes_count: Expected 5 scenes, found 5
+  [PASS] duration_correct: Scene durations sum to 30.0s (target 30s)
+  [PASS] length: Length check 30s vs 30s
+  [PASS] platform_compatible: Platform=Instagram Reels, aspect=9:16
+  [PASS] brand_match: Brand 'Mumzworld' consistent across sections
+  [PASS] brand_consistency: Brand consistency alias
+  [PASS] persona_match: Persona 'The Modern Mum' consistent
+  [PASS] persona_consistency: Persona consistency alias
+  [PASS] dialogue_match: Every scene has dialogue or voiceover
+  [PASS] dialogue_consistency: Dialogue continuity alias
+  [PASS] grammar: Core marketing copy blocks present and non-trivial
+  [PASS] camera_match: All scenes include camera specs
+  [PASS] camera_continuity: Camera continuity alias
+  [PASS] scene_match: Scenes have purposes defined
+  [WARN] lighting_continuity: Lighting gaps=[] unique_directions=['natural daylight from the window, bright and inviting.', "natural daylight from the large window on the left, casting warm light on the presenter's right side.", 'natural daylight from the window, balanced across the presenter and bag.', 'natural daylight from the window, creating a soft, warm glow.', "natural daylight from the large window on the left, illuminating the presenter's face."]
+  [PASS] clothing_continuity: Wardrobe continuity rule and appearance defined
+  [PASS] background_continuity: Background analysis and per-scene environment present
+  [PASS] product_consistency: Products section present
+  [PASS] creative_strategy: Creative strategy defined
+  [PASS] prompt_quality: Prompt package master + negative prompts present
+  [PASS] character_dna: Character DNA present
+  [PASS] scene_continuity: Scene continuity rules present
+
+------------------------------------------------------------------------------
+30. ASSET MANIFEST
+------------------------------------------------------------------------------
+- Avatar: history:19087d526772:avatar
+- Background: history:19087d526772:background
+- Logo: brand:Mumzworld:logo
+- Product Images: Baby / kids ecommerce products, Diapers, Feeding, Gear
+- Icons: brand icon set (minimal line)
+- Music: Gentle, uplifting, and modern acoustic or light electronic background music.
+- Voice: en-AE-FatimaNeural
+- Fonts: primary: Brand sans-serif display, secondary: Clean editorial sans, captions: Bold geometric sans for mobility readability
+- Animations: caption fade / logo bumper
+
+------------------------------------------------------------------------------
+31. ANALYTICS METADATA
+------------------------------------------------------------------------------
+- Campaign ID: 19087d526772
+- Version: 2.0.0
+- Generation Time: 2026-07-16T09:18:29.660535+00:00
+- LLM Used: gemini-2.5-flash
+- Prompt Version: creative_package.v3
+- Model Version: gemini-2.5-flash
+- Language: English
+- Country: United Arab Emirates
+- Created By: ADNOVA Creative Director Pipeline
+- KPI: Sales & Conversions
+
+------------------------------------------------------------------------------
+32. FUTURE EXPANSION (RESERVED)
+------------------------------------------------------------------------------
+- Lip Sync: Planned — provider-specific lip sync pass
+- Subtitles: Planned — auto SRT/VTT export
+- Translations: Planned — multi-language package fork
+- A/B Variants: Planned — hook/CTA variants
+- Multiple Presenters: Planned — multi-avatar cutdowns
+- Interactive Video: Planned — clickable CTA layers
+- Localization: Planned — region currency/legal overlays
+- Dynamic CTA: Planned — feed-driven CTA swap
+
+------------------------------------------------------------------------------
+33. DIRECTOR NOTES
+------------------------------------------------------------------------------
+Produce a complete 30-second commercial for Mumzworld on Instagram Reels, aspect 9:16. Lock wardrobe, lighting direction, and background architecture. Deliver presenter DNA for The Modern Mum with voice Fatima (AE Female - Professional). Hero product: Baby / kids ecommerce products. End on logo + CTA: "Ready to simplify your parenting life? Sign up at Mumzworld today and unlock a world of quality and convenience!".
+
+==============================================================================
+END OF MASTER COMMERCIAL VIDEO GENERATION SCRIPT
+==============================================================================

@@ -1,0 +1,871 @@
+==============================================================================
+MASTER COMMERCIAL VIDEO GENERATION SCRIPT
+A–Z Complete Production Bible (Single Source Document)
+==============================================================================
+
+TITLE: Khaadi — Promote Khaadi Fashion / lifestyle collection and drive conversions
+PACKAGE ID: pkg_0ec7118e05b1
+SCHEMA: creative_package.v3
+CREATED: 2026-07-16T09:24:35.009940+00:00
+VERSION: 2.0.0
+AGENCY: ADNOVA
+LANGUAGE: English | COUNTRY: Pakistan | REGION: 
+
+------------------------------------------------------------------------------
+0. CREATIVE BRIEF
+------------------------------------------------------------------------------
+- Campaign Objective: Sales & Conversions
+- Primary Message: Step into the vibrant world of Khaadi, where every style, stitch, and weave is crafted to celebrate your individuality.
+- Secondary Message: From our stunning Ready-to-Wear to our versatile Unstitched Fabrics, discover inspiring collections that offer exceptional value for money.
+- Key Takeaway: Step into the vibrant world of Khaadi, where every style, stitch, and weave is crafted to celebrate your individuality.
+- Target Emotion: Desire + confidence after the brand solution
+- Brand Promise: providing value for money while celebrating their uniqueness with every style, stitch and weave.
+- Success KPI: Sales & Conversions lift within campaign window
+- Video Goal: Promote Khaadi Fashion / lifestyle collection and drive conversions
+
+------------------------------------------------------------------------------
+1. PROJECT METADATA
+------------------------------------------------------------------------------
+- Project Name: Khaadi — Promote Khaadi Fashion / lifestyle collection and drive conversions
+- Project ID: pkg_0ec7118e05b1
+- Brand: Khaadi
+- Campaign ID: ad2c0e0a6d35
+- Client: Khaadi
+- Campaign Owner: ADNOVA Creative Director
+- Timezone: UTC
+- Schema: creative_package.v3
+
+------------------------------------------------------------------------------
+2. CAMPAIGN & PLATFORM SPECIFICATIONS
+------------------------------------------------------------------------------
+- Campaign Goal: Promote Khaadi Fashion / lifestyle collection and drive conversions
+- Campaign Type: Product Showcase
+- Marketing Objective: Sales & Conversions
+- Visual Style: modern ecommerce
+- Target Platform: Instagram Reels
+- Duration: 30 seconds
+- Aspect Ratio: 9:16
+- Resolution: 1080x1920
+- FPS: 30
+- Codec: H.264 High / H.265 optional for archive
+- HDR: False
+- Color Space: Rec.709
+- Bitrate: 8–15 Mbps for 1080p delivery
+- Output Format: mp4
+- Compression: H.264 high profile
+- Safe Area: Keep critical text within 10% margins
+- CTA: Sign Up
+
+------------------------------------------------------------------------------
+3. BRAND INTELLIGENCE
+------------------------------------------------------------------------------
+- Brand Name: Khaadi
+- Industry: fashion
+- USP: providing value for money while celebrating their uniqueness with every style, stitch and weave.
+- Personality: Unstitched Fabrics, Confident, Modern, Aspirational
+- Tone: Unstitched Fabrics
+- Brand Voice: Unstitched Fabrics, Confident, Modern, Aspirational, Inclusive, Stylish
+- Colors: #ffffff, #000000, #ff5c35, #dcdbdb, #2d2b2a, #404040, #fd6500, #8f8f8f
+- Logo Rules: Use official brand logo on end screen; maintain clear space; never cover presenter face.
+
+------------------------------------------------------------------------------
+4. PRODUCT INTELLIGENCE
+------------------------------------------------------------------------------
+
+PRODUCT 1 (HERO)
+- Product Name: Fashion / lifestyle collection
+- SKU: Khaadi-HERO-001
+- Category: fashion
+- Variants: Ready To Wear, Unstitched Fabrics, Fabrics, Tailored, Essentials, Fragrances
+- Hero Product: True
+- Benefits: From our stunning Ready-to-Wear to our versatile Unstitched Fabrics, discover inspiring collections that offer exceptional value for money.
+- Pain Points Solved: Hard to find high-quality fashion that feels worth the price, Too many generic fashion options with little personality, Want premium results without complicated routines
+- Price Position: Accessible premium
+- Visual Priority: Primary — keep product readable in MCU/CU shots
+- Product Placement Rules: Hold or frame product clear of face; do not obscure logo; maintain brand orientation.
+
+PRODUCT 2
+- Product Name: Ready To Wear
+- SKU: Khaadi-SEC-001
+- Category: fashion
+- Hero Product: False
+- Price Position: Supporting assortment
+- Visual Priority: Secondary — appear only if scripted
+- Product Placement Rules: Do not compete with hero product framing.
+
+PRODUCT 3
+- Product Name: Unstitched Fabrics
+- SKU: Khaadi-SEC-002
+- Category: fashion
+- Hero Product: False
+- Price Position: Supporting assortment
+- Visual Priority: Secondary — appear only if scripted
+- Product Placement Rules: Do not compete with hero product framing.
+
+PRODUCT 4
+- Product Name: Fabrics
+- SKU: Khaadi-SEC-003
+- Category: fashion
+- Hero Product: False
+- Price Position: Supporting assortment
+- Visual Priority: Secondary — appear only if scripted
+- Product Placement Rules: Do not compete with hero product framing.
+
+------------------------------------------------------------------------------
+5. AUDIENCE INTELLIGENCE
+------------------------------------------------------------------------------
+- Primary Audience: Primary ideal client
+- Gender: All genders
+- Location: Pakistan
+- Income: Budget
+- Lifestyle: women Interested in Fashion / lifestyle collection, Women Interested in Fashion, Lifestyle collection
+- Buying Behaviour: Wear your individuality, Inspiring and vibrant way, Value for money
+- Motivations: Wear your individuality, Inspiring and vibrant way, Value for money
+- Platforms Used: Instagram Reels
+
+------------------------------------------------------------------------------
+6. PERSONA INTELLIGENCE
+------------------------------------------------------------------------------
+- Name: Primary ideal client
+- Gender: All genders
+- Occupation: Relatable professional
+- Lifestyle: women Interested in Fashion / lifestyle collection, Women Interested in Fashion, Lifestyle collection
+- Fashion: A long, flowing tunic-style dress (kurta) in a rich burnt orange/red with intricate black and white traditional patterns, layered over a long black vest/jacket with similar patterns. Worn over light beige/off-white wide-leg trousers.
+- Personality: Unstitched Fabrics, Confident, Modern, Aspirational, Inclusive
+- Speech Style: Description: Shop at Khaadi Pakistan and buy Ready to Wear, Unstitched Fabrics, and explore our new collections on our online store, medium pace
+- Walking Style: Graceful and confident, with a natural stride.
+- Smile Style: Warm, genuine, and inviting, varying from subtle to full.
+- Confidence: High, approachable
+- Energy: Balanced and engaging
+- Expressions: Contemplative, slightly pensive, suggesting a search for something more., Searching, slightly weary, but still hopeful., Delighted, inspired, discovering., Confident, proud, knowledgeable., Confident, friendly, inviting, authentic.
+- Eye Contact: Primarily direct to camera lens
+- Body Language: Open and inviting
+- Accessories: Simple earrings (hoops or studs), a long necklace with a dark pendant and metallic accents.
+
+------------------------------------------------------------------------------
+6B. CREATIVE STRATEGY
+------------------------------------------------------------------------------
+- Unique Selling Proposition (USP): providing value for money while celebrating their uniqueness with every style, stitch and weave.
+- Emotional Hook: Feeling like your wardrobe doesn't quite capture your unique spirit?
+- Emotional Journey: Curiosity → Tension → Relief → Desire → Trust → Action
+- Desired Viewer Action: Don't just wear clothes, wear your story. Sign up today and explore your next favorite look!
+- Success Metric: Sales & Conversions lift within campaign window
+- Brand Promise: providing value for money while celebrating their uniqueness with every style, stitch and weave.
+
+------------------------------------------------------------------------------
+7. MARKETING PSYCHOLOGY
+------------------------------------------------------------------------------
+- Pain Points:
+- Motivations: Wear your individuality, Inspiring and vibrant way, Value for money
+
+AIDA:
+  - Attention: Feeling like your wardrobe doesn't quite capture your unique spirit?
+  - Interest: Tired of searching for fashion that truly reflects you, without compromising on value or inspiration?
+  - Desire: From our stunning Ready-to-Wear to our versatile Unstitched Fabrics, discover inspiring collections that offer exceptional value for money.
+  - Action: Don't just wear clothes, wear your story. Sign up today and explore your next favorite look!
+PAS:
+  - Problem: Tired of searching for fashion that truly reflects you, without compromising on value or inspiration?
+  - Agitate: Feeling like your wardrobe doesn't quite capture your unique spirit?
+  - Solve: Step into the vibrant world of Khaadi, where every style, stitch, and weave is crafted to celebrate your individuality.
+BAB:
+  - Before: Tired of searching for fashion that truly reflects you, without compromising on value or inspiration?
+  - After: From our stunning Ready-to-Wear to our versatile Unstitched Fabrics, discover inspiring collections that offer exceptional value for money.
+  - Bridge: Step into the vibrant world of Khaadi, where every style, stitch, and weave is crafted to celebrate your individuality.
+FAB:
+  - Features: Step into the vibrant world of Khaadi, where every style, stitch, and weave is crafted to celebrate your individuality.
+  - Advantages: From our stunning Ready-to-Wear to our versatile Unstitched Fabrics, discover inspiring collections that offer exceptional value for money.
+  - Benefits: From our stunning Ready-to-Wear to our versatile Unstitched Fabrics, discover inspiring collections that offer exceptional value for money.
+StoryBrand:
+  - Hero: Primary ideal client
+  - Problem: Tired of searching for fashion that truly reflects you, without compromising on value or inspiration?
+  - Guide: Khaadi
+  - Plan: Step into the vibrant world of Khaadi, where every style, stitch, and weave is crafted to celebrate your individuality.
+  - Call To Action: Don't just wear clothes, wear your story. Sign up today and explore your next favorite look!
+  - Success: From our stunning Ready-to-Wear to our versatile Unstitched Fabrics, discover inspiring collections that offer exceptional value for money.
+  - Failure Avoided: Tired of searching for fashion that truly reflects you, without compromising on value or inspiration?
+Hero Journey:
+  - Ordinary World: women Interested in Fashion / lifestyle collection, Women Interested in Fashion, Lifestyle collection
+  - Call To Adventure: Feeling like your wardrobe doesn't quite capture your unique spirit?
+  - Mentor Brand: Khaadi
+  - Trials: Tired of searching for fashion that truly reflects you, without compromising on value or inspiration?
+  - Reward: From our stunning Ready-to-Wear to our versatile Unstitched Fabrics, discover inspiring collections that offer exceptional value for money.
+  - Return With Elixir: Don't just wear clothes, wear your story. Sign up today and explore your next favorite look!
+- Social Proof: Join a community of fashion lovers across Pakistan who trust Khaadi to help them wear their individuality, every single day.
+- Scarcity: Limited campaign offer window
+- Authority: fashion credibility via brand story and trust line
+- Trust Signals: Join a community of fashion lovers across Pakistan who trust Khaadi to help them wear their individuality, every single day., providing value for money while celebrating their uniqueness with every style, stitch and weave.
+- Loss Aversion: Without action, viewer stays stuck with: Tired of searching for fashion that truly reflects you, without compromising on value or inspiration?
+
+------------------------------------------------------------------------------
+8. BRAND VISUAL IDENTITY
+------------------------------------------------------------------------------
+- Primary Colors: #ffffff, #000000, #ff5c35
+- Secondary Colors: #dcdbdb, #2d2b2a, #404040
+- Accent Colors: #fd6500, #8f8f8f
+- Typography: primary: Brand sans-serif display, secondary: Clean editorial sans, captions: Bold geometric sans for mobility readability
+- Logo Rules: Use official brand logo on end screen; maintain clear space; never cover presenter face.
+- Logo Placement: End screen centered; optional lower-third watermark reserved; never cover presenter face
+- Icon Style: Minimal line icons matching brand weight
+- Illustration Style: Clean commercial photography-first; minimal illustration
+- Overlay Style: High-contrast captions on soft dark scrim; brand-palette accents only
+- Visual Mood: modern ecommerce
+- Graphic Style: Clean commercial overlays, high contrast text on soft scrim
+- Animation Style: Subtle fade / slide-up captions; logo soft-ease end bumper
+- Brand Guidelines: Use only brand palette hex values on overlays, Maintain wardrobe and lighting continuity across scenes, Logo only on end screen unless scripted, Captions respect 10% safe margins, Brand voice traits: Unstitched Fabrics, Confident, Modern, Aspirational, Inclusive, Stylish
+- Brand Consistency Rules: Use only brand palette hex values on overlays, Maintain wardrobe and lighting continuity across scenes, Logo only on end screen unless scripted, Captions respect 10% safe margins
+
+------------------------------------------------------------------------------
+9. CHARACTER DNA
+------------------------------------------------------------------------------
+- Role: Brand spokesperson / ideal-customer presenter
+- Occupation: Relatable professional
+- Energy: Balanced and engaging
+- Confidence: High, approachable
+- Personality: Unstitched Fabrics, Confident, Modern, Aspirational, Inclusive
+- Speech Style: Description: Shop at Khaadi Pakistan and buy Ready to Wear, Unstitched Fabrics, and explore our new collections on our online store, medium pace
+- Speaking Style: Description: Shop at Khaadi Pakistan and buy Ready to Wear, Unstitched Fabrics, and explore our new collections on our online store, medium pace
+- Lifestyle: women Interested in Fashion / lifestyle collection, Women Interested in Fashion, Lifestyle collection
+- Body Language: Open and inviting
+- Movement Style: Relaxed and poised, with good posture, often leaning slightly or shifting weight naturally.
+- Walking Style: Graceful and confident, with a natural stride.
+- Gesture Style: Subtle and expressive, used to emphasize points or interact with products, not overly dramatic.
+- Eye Contact: Primarily direct to camera lens
+- Smile Type: Warm, genuine, and inviting, varying from subtle to full.
+- Personality Traits: Unstitched Fabrics, Confident, Modern, Aspirational, Inclusive
+
+------------------------------------------------------------------------------
+10. CHARACTER APPEARANCE
+------------------------------------------------------------------------------
+- Height: Approx. 5'5" - 5'7"
+- Weight: Slender to medium build
+- Body Type: Ectomorphic to Mesomorphic
+- Hair: Long, dark, wavy hair, parted slightly off-center.
+- Hair Color: Dark brown / black
+- Hair Style: Flowing, natural waves, falling over shoulders.
+- Eye Color: Dark brown
+- Skin Tone: Warm medium brown / olive
+- Face Shape: Oval to heart-shaped
+- Beard: None
+- Makeup: Subtle, natural makeup with defined brows, light eyeshadow, eyeliner, and a natural lip color.
+- Nails: Natural, possibly light polish or unpainted.
+- Jewelry: Simple earrings (hoops or studs), a long necklace with a dark pendant and metallic accents.
+- Watch: None visible
+- Bag: Small, black faux-leather shoulder bag with a tassel detail, worn across the body.
+- Shoes: Flat, open-toed sandals in a dark color (possibly black or dark brown) with a subtle metallic or textured strap.
+- Dress / Outfit: A long, flowing tunic-style dress (kurta) in a rich burnt orange/red with intricate black and white traditional patterns, layered over a long black vest/jacket with similar patterns. Worn over light beige/off-white wide-leg trousers.
+- Fabric: Cotton or linen blend, with a soft, breathable texture for the main dress and trousers, possibly a slightly heavier fabric for the layered vest.
+- Brand Color Alignment: #ffffff, #000000, #ff5c35, #dcdbdb, #2d2b2a, #404040, #fd6500, #8f8f8f
+
+------------------------------------------------------------------------------
+11. WARDROBE
+------------------------------------------------------------------------------
+- Primary Outfit: A long, flowing tunic-style dress (kurta) in a rich burnt orange/red with intricate black and white traditional patterns, layered over a long black vest/jacket with similar patterns. Worn over light beige/off-white wide-leg trousers.
+- Fabric: Cotton or linen blend, with a soft, breathable texture for the main dress and trousers, possibly a slightly heavier fabric for the layered vest.
+- Accessories: jewelry: Simple earrings (hoops or studs), a long necklace with a dark pendant and metallic accents., watch: None visible, bag: Small, black faux-leather shoulder bag with a tassel detail, worn across the body., shoes: Flat, open-toed sandals in a dark color (possibly black or dark brown) with a subtle metallic or textured strap.
+- Color Alignment: #ffffff, #000000, #ff5c35, #dcdbdb, #2d2b2a, #404040, #fd6500, #8f8f8f
+- Continuity Rule: Identical wardrobe across all scenes unless a scripted change is explicit.
+
+------------------------------------------------------------------------------
+12. ENVIRONMENT PACKAGE
+------------------------------------------------------------------------------
+- Architecture: The space features arched windows with a warm, earthy tone, possibly stucco or plaster, complemented by exposed red brick walls on the opposite side. Wooden beams are visible on the ceiling, creating a rustic yet modern aesthetic.
+- Room: Retail boutique or artisan studio with a focus on textiles and fashion.
+- Furniture: A large, intricately carved wooden display table as the centerpiece, wooden shelves with folded textiles, simple metal clothing racks, and a woven basket on the floor.
+- Plants: Several potted green plants, adding freshness and life to the space, placed on shelves and in large terracotta pots on the floor.
+- Props: Hanging textiles with intricate patterns draped over metal rods in the windows, folded fabrics on shelves, and a decorative woven basket. The overall decor suggests a blend of traditional craftsmanship and modern retail.
+- Weather: Implied sunny weather outside the windows, casting soft, natural daylight into the interior.
+- Season: Current / timeless
+- Time of Day: Warm daylight
+- Mood: Inviting, warm, artisanal, serene, and sophisticated, with a focus on natural materials and handcrafted aesthetics.
+- Textures: Smooth plaster/stucco, rough brick, intricately carved wood, woven fabrics, and polished concrete.
+- Materials: As visible in background image
+
+------------------------------------------------------------------------------
+12B. BACKGROUND ANALYSIS
+------------------------------------------------------------------------------
+- Architecture: The space features arched windows with a warm, earthy tone, possibly stucco or plaster, complemented by exposed red brick walls on the opposite side. Wooden beams are visible on the ceiling, creating a rustic yet modern aesthetic.
+- Room Type: Retail boutique or artisan studio with a focus on textiles and fashion.
+- Perspective: The camera is positioned at eye-level, offering a straight-on view of the central display table, with the arched windows providing depth to the left and a brick wall with clothing racks to the right, suggesting a two-point perspective.
+- Floor: Polished concrete or light grey tiled floor with subtle reflections, covered partly by a patterned area rug in warm, earthy tones.
+- Walls: Warm, light beige/tan walls with arched window cutouts and an accent wall of exposed red brick.
+- Furniture: A large, intricately carved wooden display table as the centerpiece, wooden shelves with folded textiles, simple metal clothing racks, and a woven basket on the floor.
+- Plants: Several potted green plants, adding freshness and life to the space, placed on shelves and in large terracotta pots on the floor.
+- Decor: Hanging textiles with intricate patterns draped over metal rods in the windows, folded fabrics on shelves, and a decorative woven basket. The overall decor suggests a blend of traditional craftsmanship and modern retail.
+- Weather: Implied sunny weather outside the windows, casting soft, natural daylight into the interior.
+- Lighting: Natural, soft, and warm daylight streaming in from the large arched windows, creating gentle shadows and an inviting glow. Overhead recessed lights provide additional ambient illumination, especially in areas further from the windows.
+- Mood: Inviting, warm, artisanal, serene, and sophisticated, with a focus on natural materials and handcrafted aesthetics.
+- Textures: Smooth plaster/stucco, rough brick, intricately carved wood, woven fabrics, and polished concrete.
+- Materials: As visible in background image
+- Camera Position: Eye-level, providing a clear and engaging view of the products and the overall environment.
+- Negative Space: Open floor space around the central table and along the brick wall, allowing for comfortable movement and product display. The areas near the windows also offer good negative space.
+
+------------------------------------------------------------------------------
+13. LIGHTING PACKAGE
+------------------------------------------------------------------------------
+- Key Light: Soft, warm daylight coming from the left (windows), creating gentle highlights on her face and clothes.
+- Fill Light: Natural ambient light with soft key lighting from the windows.
+- Back Light: Subtle separation from background when available in plate
+- Practical Lights: Reuse practicals visible in background image only
+- Natural Light: Sunny
+- Color Temperature: Warm daylight
+- Shadow Softness: Soft diffused light
+- Contrast Ratio: Medium contrast to maintain detail in both highlights and shadows, providing a natural, pleasing depth.
+- Reflection: Avoid specular clips on product packaging
+- Continuity Rule: Keep key direction, temperature, and softness identical across all scenes.
+
+------------------------------------------------------------------------------
+14. CAMERA PACKAGE
+------------------------------------------------------------------------------
+- Camera Body: ARRI ALEXA Mini LF
+- Lens: 50mm prime
+- Focal Length: 50mm
+- ISO: 400
+- Aperture: f/2.8
+- Shutter: 1/50
+- White Balance: Daylight (5600K) with a slight warm shift
+- FPS: 30
+- Composition: Rule of thirds, with leading lines from the architecture guiding the eye.
+- Framing: Balanced framing, ensuring the character is prominent but the environment is still present.
+- Safe Area: Keep faces, logos, and CTA text inside 10% margins
+- Camera Height: Eye-level
+- Camera Distance: Medium Shot to Medium Close-up for character focus, Wide Shot for environment.
+- Movement: Subtle, smooth, and deliberate movements (e.g., slow push-ins, gentle pans).
+- Shot Type: Medium Shot to Medium Close-up for character focus, Wide Shot for environment.
+- Rule of Thirds: True
+- Leading Lines: Arched windows, ceiling beams, and the edges of the display table create natural leading lines that direct attention towards the subject or key products.
+
+------------------------------------------------------------------------------
+15. CINEMATIC LANGUAGE
+------------------------------------------------------------------------------
+- Genre: Commercial brand film
+- Visual Style: modern ecommerce
+- Film Look: Clean, contemporary, and aspirational commercial with a warm, inviting aesthetic.
+- Color Grade: Warm and rich, enhancing the earthy tones of the environment and the vibrant patterns of the clothing, aligned with Khaadi's brand colors (burnt orange, black, white, muted naturals).
+- Contrast: Medium contrast to maintain detail in both highlights and shadows, providing a natural, pleasing depth.
+- Film Stock: Digital clean with a slight cinematic texture.
+- Mood: Empowering, inspiring, confident, and authentic.
+- Transitions: Smooth cuts for dynamic pacing, with occasional subtle cross-dissolves for emotional transitions.
+- Pacing: Medium, allowing viewers to appreciate the aesthetics and absorb the message, suitable for Instagram Reels.
+
+------------------------------------------------------------------------------
+16. SCENE CONTINUITY
+------------------------------------------------------------------------------
+- Character Position: Keep subject framed consistently relative to background vanishing lines
+- Background Continuity: Reuse the same uploaded background plate across all scenes
+- Wardrobe Continuity: Identical wardrobe across all scenes unless a scripted change is explicit.
+- Product Continuity: Same hero product SKU, orientation, and packaging finish throughout
+- Lighting Continuity: Keep key direction, temperature, and softness identical across all scenes.
+- Camera Continuity: Stay within declared lens kit and white balance; avoid unexplained jump cuts in exposure
+- Weather Continuity: Lock weather/atmosphere: Implied sunny weather outside the windows, casting soft, natural daylight into the interior.
+- Time Continuity: Lock time of day: Warm daylight
+
+------------------------------------------------------------------------------
+17. MOTION PACKAGE
+------------------------------------------------------------------------------
+- Body Motion: Relaxed and poised, with good posture, often leaning slightly or shifting weight naturally.
+- Head Motion: Smooth and deliberate, following gaze or engaging with surroundings.
+- Eye Motion: Direct eye contact with the camera when speaking to the audience, otherwise naturally scanning the environment or products.
+- Hair Motion: Subtle natural hair movement; no wind unless in plate
+- Fabric Motion: Soft fabric response to gesture only
+- Walking Speed: Graceful and confident, with a natural stride.
+- Breathing: Subtle and calm, reflecting a relaxed demeanor.
+- Blinking: Natural and unforced.
+- Idle Animation: Micro-movements to avoid robotic stillness
+- Talking: Clear, articulate, and engaging delivery with natural pauses, medium pace.
+- Hand Gestures: Subtle and expressive, used to emphasize points or interact with products, not overly dramatic.
+- Smile: Warm, genuine, and inviting, varying from subtle to full.
+
+------------------------------------------------------------------------------
+18. PRODUCT INTERACTION
+------------------------------------------------------------------------------
+- Holding: Gracefully holding fabrics or garments, showcasing patterns and textures.
+- Showing: Presenting a garment or fabric to the camera with a proud and inviting gesture.
+- Opening: Gently unfolding a piece of fabric to reveal its full pattern or drape.
+- Using: Demonstrating the feel of the fabric against the skin or the drape of a garment.
+- Rotating: Slowly rotating a product to display all its sides or details.
+- Picking: Delicately picking up a folded fabric or a ready-to-wear item from a shelf or table.
+- Pointing: Subtly pointing to specific design details, fabric quality, or patterns.
+- Demonstrating: Highlighting the versatility or unique design elements of Khaadi's fashion pieces.
+
+------------------------------------------------------------------------------
+19. FULL COMMERCIAL SCRIPT (MARKETING COPY)
+------------------------------------------------------------------------------
+HOOK: Feeling like your wardrobe doesn't quite capture your unique spirit?
+
+PROBLEM: Tired of searching for fashion that truly reflects you, without compromising on value or inspiration?
+
+SOLUTION: Step into the vibrant world of Khaadi, where every style, stitch, and weave is crafted to celebrate your individuality.
+
+BENEFITS: From our stunning Ready-to-Wear to our versatile Unstitched Fabrics, discover inspiring collections that offer exceptional value for money.
+
+TRUST: Join a community of fashion lovers across Pakistan who trust Khaadi to help them wear their individuality, every single day.
+
+CTA: Don't just wear clothes, wear your story. Sign up today and explore your next favorite look!
+
+FULL NARRATION: Feeling like your wardrobe doesn't quite capture your unique spirit? Tired of searching for fashion that truly reflects you, without compromising on value or inspiration? Step into the vibrant world of Khaadi, where every style, stitch, and weave is crafted to celebrate your individuality. From our stunning Ready-to-Wear to our versatile Unstitched Fabrics, discover inspiring collections that offer exceptional value for money. Join a community of fashion lovers across Pakistan who trust Khaadi to help them wear their individuality, every single day. Don't just wear clothes, wear your story. Sign up today and explore your next favorite look!
+
+TIMED VOICEOVER SECTIONS:
+  [Hook | 5s] Feeling like your wardrobe doesn't quite capture your unique spirit?
+  [Problem | 5s] Tired of searching for fashion that truly reflects you, without compromising on value or inspiration?
+  [Solution | 5s] Step into the vibrant world of Khaadi, where every style, stitch, and weave is crafted to celebrate your individuality.
+  [Benefits | 5s] From our stunning Ready-to-Wear to our versatile Unstitched Fabrics, discover inspiring collections that offer exceptional value for money.
+  [Trust | 5s] Join a community of fashion lovers across Pakistan who trust Khaadi to help them wear their individuality, every single day.
+  [CTA | 5s] Don't just wear clothes, wear your story. Sign up today and explore your next favorite look!
+
+------------------------------------------------------------------------------
+20. VOICE PACKAGE
+------------------------------------------------------------------------------
+- Voice Name: Sara (US Female - Warm)
+- Voice ID: en-US-JennyNeural
+- Gender: female
+- Language: English
+- Accent: American English
+- Emotion / Style: Description: Shop at Khaadi Pakistan and buy Ready to Wear, Unstitched Fabrics, and explore our new collections on our online store, medium pace
+- Pitch: 0
+- Speed: 1.0
+- Energy: Balanced and engaging
+- Pauses: Natural commas and CTA breaths
+- Pronunciation: Clear brand and product names
+
+------------------------------------------------------------------------------
+21. AUDIO PACKAGE
+------------------------------------------------------------------------------
+- Voice: voice_name: Sara (US Female - Warm), voice_id: en-US-JennyNeural, gender: female, language: English, accent: American English, emotion: Description: Shop at Khaadi Pakistan and buy Ready to Wear, Unstitched Fabrics, and explore our new collections on our online store, medium pace, pitch: 0, speed: 1.0, energy: Balanced and engaging, pauses: Natural commas and CTA breaths, pronunciation: Clear brand and product names, profile: {'voice_id': 'en-US-JennyNeural', 'voice_name': 'Sara (US Female - Warm)', 'language': 'English', 'accent': 'American English', 'gender': 'female', 'style': 'Description: Shop at Khaadi Pakistan and buy Ready to Wear, Unstitched Fabrics, and explore our new collections on our online store, medium pace'}
+- Music: Contemporary ethnic fusion, soft acoustic, or instrumental folk with a modern touch.
+- Background Music: Contemporary ethnic fusion, soft acoustic, or instrumental folk with a modern touch.
+- Ambient: Quiet indoor hum
+- Room Tone: Quiet indoor hum
+- SFX: {'scene_number': 1, 'sfx': 'Subtle ambient hum of a quiet boutique.', 'ambience': 'Quiet indoor hum'}, {'scene_number': 2, 'sfx': 'Soft rustle of fabric as her hand brushes it, subtle footsteps.', 'ambience': 'Quiet indoor hum'}, {'scene_number': 6.0, 'sfx': 'Gentle rustle of fabric, a soft, pleasant chime sound.', 'ambience': 'Quiet indoor hum'}, {'scene_number': 4, 'sfx': 'Subtle ambient store sounds, soft fabric rustle.', 'ambience': 'Quiet indoor hum'}, {'scene_number': 5, 'sfx': 'Soft, pleasant closing chime, subtle background ambience.', 'ambience': 'Quiet indoor hum'}
+- Transitions: Subtle whoosh / soft cut tails only when supporting visual transitions
+- Mix Notes: VO front and center; music ducked under speech; SFX sparse and branded
+- Tempo: Mid-tempo
+- BPM: 100
+- Voice EQ: Broadcast VO: gentle high-shelf, de-ess if needed
+
+------------------------------------------------------------------------------
+22. CAPTION / GRAPHICS PACKAGE
+------------------------------------------------------------------------------
+- Header: Khaadi
+- Lower Third: Primary ideal client | Khaadi
+- Product Name: Fashion / lifestyle collection
+- Benefits Text: From our stunning Ready-to-Wear to our versatile Unstitched Fabrics, discover inspiring collections that offer exceptional value for money.
+- CTA Text: Don't just wear clothes, wear your story. Sign up today and explore your next favorite look!
+- End Screen: Khaadi · Don't just wear clothes, wear your story. Sign up today and explore your next favorite look!
+- Captions Style: Clean commercial overlays, high contrast text on soft scrim
+- Animation Style: Subtle fade / slide-up captions; logo soft-ease end bumper
+
+------------------------------------------------------------------------------
+23. SCENE-BY-SCENE PRODUCTION PACKAGE (5 SCENES / 30s)
+------------------------------------------------------------------------------
+MARKETING TIMELINE (Hook → CTA):
+  0.0–5.0s | Hook: Feeling like your wardrobe doesn't quite capture your unique spirit?
+  5.0–10.0s | Problem: Tired of searching for fashion that truly reflects you, without compromising on value or inspiration?
+  10.0–15.0s | Solution: Step into the vibrant world of Khaadi, where every style, stitch, and weave is crafted to celebrate your individuality.
+  15.0–20.0s | Benefits: From our stunning Ready-to-Wear to our versatile Unstitched Fabrics, discover inspiring collections that offer exceptional value for money.
+  20.0–25.0s | Trust: Join a community of fashion lovers across Pakistan who trust Khaadi to help them wear their individuality, every single day.
+  25.0–30.0s | CTA: Don't just wear clothes, wear your story. Sign up today and explore your next favorite look!
+
+SCENE TIMELINE:
+  Scene 1: 0.0s–6.0s (6.0s) — Hook - capture user attention with pain point, establishing character and setting.
+  Scene 2: 6.0s–12.0s (6.0s) — Problem - articulate the pain point and create empathy.
+  Scene 6.0: 12.0s–18.0s (6.0s) — Solution - introduce Khaadi as the answer, highlighting individuality.
+  Scene 4: 18.0s–24.0s (6.0s) — Benefits - showcase product variety and value proposition.
+  Scene 5: 24.0s–30.0s (6.0s) — Trust & CTA - build community trust and drive conversion.
+
+**********************************************************************
+SCENE 1 — Hook - capture user attention with pain point, establishing character and setting.
+**********************************************************************
+Timing: 0.0s → 6.0s (6.0s)
+Location: Khaadi's artisanal boutique, near the central display table with natural light from arched windows.
+Transition: Cut
+
+CAMERA:
+  Type: Steadicam
+  Lens: 50mm prime
+  Distance: Medium Shot
+  Movement: Slow, subtle push-in on the character as she looks up from her phone.
+  Framing: Character positioned slightly off-center, allowing the background elements (windows, hanging fabrics) to frame her.
+  Angle: Eye-level
+  Focus: Shallow depth of field, character in sharp focus, background gently blurred.
+
+LIGHTING:
+  Direction: Soft, warm daylight coming from the left (windows), creating gentle highlights on her face and clothes.
+  Temperature: Warm daylight
+  Softness: Soft diffused light
+  Intensity: Natural ambient light with soft key lighting from the windows.
+  Weather: Sunny
+
+ENVIRONMENT:
+  Architecture: Warm, light beige walls with arched windows, showcasing draped patterned fabrics. Exposed brick wall visible in the deeper background.
+  Furniture: Part of the intricately carved wooden display table visible in the foreground, with hanging fabrics in the background.
+  Decor: Patterned fabrics hanging in the windows, terracotta pots with green plants.
+
+CHARACTER:
+  Action: The avatar stands thoughtfully, looking down at her phone, then slowly lifts her gaze, scanning the clothes and fabrics in the store with a hint of dissatisfaction or longing.
+  Gestures: Initially holding phone, then a slight head tilt as she looks up, a subtle sigh or thoughtful expression.
+  Expression: Contemplative, slightly pensive, suggesting a search for something more.
+  Smile: No
+  Eye Contact: Initially looking down at phone, then scanning the environment, not directly at the lens.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "Feeling like your wardrobe doesn't quite capture your unique spirit?"
+
+MUSIC / SFX:
+  Music: Neutral, low-key, introspective instrumental track (e.g., soft acoustic guitar and strings).
+  SFX: Subtle ambient hum of a quiet boutique.
+  Ambience: Quiet indoor hum
+
+ON-SCREEN TEXT:
+  Captions: "Feeling like your wardrobe doesn't quite capture your unique spirit?"
+
+GENERATIVE VIDEO PROMPT:
+  A Steadicam Medium Shot shot on a 50mm prime lens, Slow, subtle push-in on the character as she looks up from her phone. movement, Character positioned slightly off-center, allowing the background elements (windows, hanging fabrics) to frame her. framing. Environment: Warm, light beige walls with arched windows, showcasing draped patterned fabrics. Exposed brick wall visible in the deeper background.. Lighting: Soft, warm daylight coming from the left (windows), creating gentle highlights on her face and clothes., Warm daylight. Presenter: The avatar stands thoughtfully, looking down at her phone, then slowly lifts her gaze, scanning the clothes and fabrics in the store with a hint of dissatisfaction or longing.; expression: Contemplative, slightly pensive, suggesting a search for something more..
+
+**********************************************************************
+SCENE 2 — Problem - articulate the pain point and create empathy.
+**********************************************************************
+Timing: 6.0s → 12.0s (6.0s)
+Location: Khaadi's artisanal boutique, character walking slowly past a clothing rack.
+Transition: Cut
+
+CAMERA:
+  Type: Tracking Shot (slider)
+  Lens: 35mm prime
+  Distance: Medium Shot
+  Movement: Slow tracking shot, following the character as she moves left to right, panning slightly to keep her in frame.
+  Framing: Character in the left third of the frame, with the clothing rack and brick wall filling the right two-thirds.
+  Angle: Eye-level
+  Focus: Sharp focus on the character and the immediate products she's looking at, rest of the background slightly softer.
+
+LIGHTING:
+  Direction: Mixed lighting, some natural light from the distant windows, supplemented by the warm overhead recessed lights, creating soft, even illumination.
+  Temperature: Warm daylight and artificial warm.
+  Softness: Soft diffused light
+  Intensity: Natural ambient light with soft fill.
+  Weather: Sunny (implied)
+
+ENVIRONMENT:
+  Architecture: Exposed red brick wall with a simple black metal clothing rack displaying garments. Wooden shelves with folded textiles in the background.
+  Furniture: Clothing rack with hanging garments, wooden shelves.
+  Decor: Folded textiles, potted plants on shelves.
+
+CHARACTER:
+  Action: The avatar slowly walks past a clothing rack or shelf, her eyes scanning the items, a slight frown or thoughtful expression on her face, still searching.
+  Gestures: One hand subtly brushes against the fabrics on the rack, a gesture of consideration or slight hesitation.
+  Expression: Searching, slightly weary, but still hopeful.
+  Smile: No
+  Eye Contact: Looking at the products, not at the camera.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "Tired of searching for fashion that truly reflects you, without compromising on value or inspiration?"
+
+MUSIC / SFX:
+  Music: Same low-key instrumental, perhaps with a slightly more reflective tone.
+  SFX: Soft rustle of fabric as her hand brushes it, subtle footsteps.
+  Ambience: Quiet indoor hum
+
+ON-SCREEN TEXT:
+  Captions: "Tired of searching for fashion that truly reflects you, without compromising on value or inspiration?"
+
+GENERATIVE VIDEO PROMPT:
+  A Tracking Shot (slider) Medium Shot shot on a 35mm prime lens, Slow tracking shot, following the character as she moves left to right, panning slightly to keep her in frame. movement, Character in the left third of the frame, with the clothing rack and brick wall filling the right two-thirds. framing. Environment: Exposed red brick wall with a simple black metal clothing rack displaying garments. Wooden shelves with folded textiles in the background.. Lighting: Mixed lighting, some natural light from the distant windows, supplemented by the warm overhead recessed lights, creating soft, even illumination., Warm daylight and artificial warm.. Presenter: The avatar slowly walks past a clothing rack or shelf, her eyes scanning the items, a slight frown or thoughtful expression on her face, still searching.; expression: Searching, slightly weary, but still hopeful..
+
+**********************************************************************
+SCENE 6.0 — Solution - introduce Khaadi as the answer, highlighting individuality.
+**********************************************************************
+Timing: 12.0s → 18.0s (6.0s)
+Location: Khaadi's artisanal boutique, character engaging with a fabric on the central display table.
+Transition: Cut
+
+CAMERA:
+  Type: Tripod
+  Lens: 85mm portrait lens
+  Distance: Medium Close-up
+  Movement: Static shot, but the character's movement brings life to the frame.
+  Framing: Character's upper body and the fabric on the table fill the frame, emphasizing her interaction.
+  Angle: Eye-level, slightly looking down at the table.
+  Focus: Very shallow depth of field, sharp focus on her hands and face, with the fabric in the foreground and the background softly blurred.
+
+LIGHTING:
+  Direction: Soft, directional light from the windows illuminates her face and the fabric she's touching, creating a gentle glow.
+  Temperature: Warm daylight
+  Softness: Soft diffused light
+  Intensity: Natural ambient light with a focused soft key on the character and product.
+  Weather: Sunny
+
+ENVIRONMENT:
+  Architecture: Warm walls and arched windows in the background, subtly out of focus.
+  Furniture: Intricately carved wooden display table.
+  Decor: Patterned fabrics on the table, faint glimpses of plants.
+
+CHARACTER:
+  Action: The avatar stops at the central wooden table, her eyes lighting up as she sees a vibrant fabric. She reaches out to gently touch it, a genuine smile spreading across her face.
+  Gestures: Reaches out with one hand to feel the fabric, a gentle, admiring touch. Head tilts slightly, eyes wide with discovery.
+  Expression: Delighted, inspired, discovering.
+  Smile: Yes
+  Eye Contact: Looking at the fabric with admiration, then briefly glances up with a soft, knowing look.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "Step into the vibrant world of Khaadi, where every style, stitch, and weave is crafted to celebrate your individuality."
+
+MUSIC / SFX:
+  Music: Music swells slightly, becoming more uplifting and warm, reflecting discovery.
+  SFX: Gentle rustle of fabric, a soft, pleasant chime sound.
+  Ambience: Quiet indoor hum
+
+ON-SCREEN TEXT:
+  Captions: "Step into the vibrant world of Khaadi, where every style, stitch, and weave is crafted to celebrate your individuality."
+  Headlines: "Khaadi: Wear Your Individuality"
+
+GENERATIVE VIDEO PROMPT:
+  A Tripod Medium Close-up shot on a 85mm portrait lens lens, Static shot, but the character's movement brings life to the frame. movement, Character's upper body and the fabric on the table fill the frame, emphasizing her interaction. framing. Environment: Warm walls and arched windows in the background, subtly out of focus.. Lighting: Soft, directional light from the windows illuminates her face and the fabric she's touching, creating a gentle glow., Warm daylight. Presenter: The avatar stops at the central wooden table, her eyes lighting up as she sees a vibrant fabric. She reaches out to gently touch it, a genuine smile spreading across her face.; expression: Delighted, inspired, discovering..
+
+**********************************************************************
+SCENE 4 — Benefits - showcase product variety and value proposition.
+**********************************************************************
+Timing: 18.0s → 24.0s (6.0s)
+Location: Khaadi's artisanal boutique, character gesturing towards various products.
+Transition: Cut
+
+CAMERA:
+  Type: Orbit / Slider
+  Lens: 35mm prime
+  Distance: Wide Shot to Medium Shot
+  Movement: Starts wide, slowly orbiting or sliding to reveal the different product sections as the character gestures, ending on a medium shot of her.
+  Framing: Character initially in the center-left, then moving to center as the camera reveals the products around her.
+  Angle: Eye-level
+  Focus: Rack and shelves in focus as character gestures, then shifts focus to character.
+
+LIGHTING:
+  Direction: Evenly distributed natural light from windows and warm overhead lighting, illuminating the products clearly.
+  Temperature: Warm daylight and artificial warm.
+  Softness: Soft diffused light
+  Intensity: Natural ambient light with good visibility for products.
+  Weather: Sunny (implied)
+
+ENVIRONMENT:
+  Architecture: Fuller view of the store, showing the brick wall with clothing racks and wooden shelves with folded fabrics.
+  Furniture: Clothing racks, wooden shelves with folded fabrics.
+  Decor: Multiple patterned textiles, potted plants.
+
+CHARACTER:
+  Action: The avatar confidently gestures towards different sections of the store – first to the ready-to-wear garments on the rack, then to the unstitched fabrics on the shelves, indicating variety and quality.
+  Gestures: Open-hand gestures, sweeping movements to encompass the product range. A confident, inviting posture.
+  Expression: Confident, proud, knowledgeable.
+  Smile: Subtle
+  Eye Contact: Looking at the products she's gesturing towards, then briefly at the camera with a confident nod.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "From our stunning Ready-to-Wear to our versatile Unstitched Fabrics, discover inspiring collections that offer exceptional value for money."
+
+MUSIC / SFX:
+  Music: Uplifting and energetic, but still low-key, reflecting the variety and excitement.
+  SFX: Subtle ambient store sounds, soft fabric rustle.
+  Ambience: Quiet indoor hum
+
+ON-SCREEN TEXT:
+  Captions: "Ready-to-Wear & Unstitched Fabrics. Exceptional Value."
+  Product Highlights: Ready-to-Wear | Unstitched Fabrics | Value for Money
+
+GENERATIVE VIDEO PROMPT:
+  A Orbit / Slider Wide Shot to Medium Shot shot on a 35mm prime lens, Starts wide, slowly orbiting or sliding to reveal the different product sections as the character gestures, ending on a medium shot of her. movement, Character initially in the center-left, then moving to center as the camera reveals the products around her. framing. Environment: Fuller view of the store, showing the brick wall with clothing racks and wooden shelves with folded fabrics.. Lighting: Evenly distributed natural light from windows and warm overhead lighting, illuminating the products clearly., Warm daylight and artificial warm.. Presenter: The avatar confidently gestures towards different sections of the store – first to the ready-to-wear garments on the rack, then to the unstitched fabrics on the shelves, indicating variety and quality.; expression: Confident, proud, knowledgeable..
+
+**********************************************************************
+SCENE 5 — Trust & CTA - build community trust and drive conversion.
+**********************************************************************
+Timing: 24.0s → 30.0s (6.0s)
+Location: Khaadi's artisanal boutique, character standing confidently near the central table.
+Transition: Cut
+
+CAMERA:
+  Type: Tripod / Steadicam
+  Lens: 50mm prime
+  Distance: Medium Close-up
+  Movement: Static shot, or a very subtle, almost imperceptible push-in to enhance connection.
+  Framing: Character centered or slightly off-center, from waist up, with a good amount of the inviting background visible.
+  Angle: Eye-level
+  Focus: Shallow depth of field, character in sharp focus, background gently blurred to maintain context.
+
+LIGHTING:
+  Direction: Soft, natural light from the windows, flattering her face and highlighting the details of her outfit and the pouch.
+  Temperature: Warm daylight
+  Softness: Soft diffused light
+  Intensity: Natural ambient light with a soft, inviting key light.
+  Weather: Sunny
+
+ENVIRONMENT:
+  Architecture: Background shows the warm walls, arched windows, and parts of the wooden display table, keeping the boutique aesthetic.
+  Furniture: Part of the carved wooden table, faint glimpse of draped fabrics.
+  Decor: Green plants, patterned textiles.
+
+CHARACTER:
+  Action: The avatar stands tall and confident, holding the small patterned pouch (matching her outfit) as if it's a cherished item. She makes direct eye contact with the camera, offering a warm, inviting smile.
+  Gestures: Holds the pouch gently, perhaps a subtle nod. Open, inviting posture.
+  Expression: Confident, friendly, inviting, authentic.
+  Smile: Yes
+  Eye Contact: Direct eye contact with the lens, warm and engaging.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "Join a community of fashion lovers across Pakistan who trust Khaadi to help them wear their individuality, every single day. Don't just wear clothes, wear your story. Sign up today and explore your next favorite look!"
+
+MUSIC / SFX:
+  Music: Music swells to a positive, inspiring peak, then gently fades out as the CTA appears.
+  SFX: Soft, pleasant closing chime, subtle background ambience.
+  Ambience: Quiet indoor hum
+
+ON-SCREEN TEXT:
+  Captions: "Wear Your Story. Sign Up Today!"
+  Headlines: "Khaadi: Your Style, Your Story."
+  Product Highlights: Join the Khaadi Community
+
+GENERATIVE VIDEO PROMPT:
+  A Tripod / Steadicam Medium Close-up shot on a 50mm prime lens, Static shot, or a very subtle, almost imperceptible push-in to enhance connection. movement, Character centered or slightly off-center, from waist up, with a good amount of the inviting background visible. framing. Environment: Background shows the warm walls, arched windows, and parts of the wooden display table, keeping the boutique aesthetic.. Lighting: Soft, natural light from the windows, flattering her face and highlighting the details of her outfit and the pouch., Warm daylight. Presenter: The avatar stands tall and confident, holding the small patterned pouch (matching her outfit) as if it's a cherished item. She makes direct eye contact with the camera, offering a warm, inviting smile.; expression: Confident, friendly, inviting, authentic..
+
+------------------------------------------------------------------------------
+24. ENDING / CALL TO ACTION
+------------------------------------------------------------------------------
+- End Screen: Khaadi · Don't just wear clothes, wear your story. Sign up today and explore your next favorite look!
+- CTA Text: Don't just wear clothes, wear your story. Sign up today and explore your next favorite look!
+
+
+------------------------------------------------------------------------------
+25. RENDERING SETTINGS
+------------------------------------------------------------------------------
+- Platform: Instagram Reels
+- Resolution: 1080x1920
+- FPS: 30
+- Aspect Ratio: 9:16
+- Codec: H.264 High / H.265 optional for archive
+- HDR: False
+- Bitrate: 8–15 Mbps for 1080p delivery
+- Output Format: mp4
+- Compression: H.264 high profile
+- Duration: 30
+
+------------------------------------------------------------------------------
+26. PLATFORM OPTIMIZATION
+------------------------------------------------------------------------------
+- Instagram: aspect=9:16; length=15–30s preferred; notes=Captions on; first 3s hook critical
+- Youtube: aspect=16:9 or 9:16 Shorts; length=30s+ ok; notes=End screen + cards
+- Tiktok: aspect=9:16; length=15–30s; notes=Native feel, fast hook
+- Facebook: aspect=1:1 or 9:16; length=15–30s; notes=Captions mandatory; silent-autoplay
+- Linkedin: aspect=1:1 or 16:9; length=15–30s; notes=Professional tone; soft CTA
+- Pinterest: aspect=9:16 or 2:3; length=15–30s; notes=Lifestyle stills energy
+- Website: aspect=9:16; length=30s; notes=Hero banner / PDP embed
+- Heygen: aspect=9:16; length=30s; notes=talking_photo + image background payload
+- Primary Platform: Instagram Reels
+
+------------------------------------------------------------------------------
+27. PROVIDER SETTINGS
+------------------------------------------------------------------------------
+- heygen: FILLED
+- gemini_video: STUB (reserved)
+- veo: STUB (reserved)
+- runway: STUB (reserved)
+- kling: STUB (reserved)
+- pika: STUB (reserved)
+- luma: STUB (reserved)
+  HeyGen avatar: history:ad2c0e0a6d35:avatar
+  HeyGen voice: en-US-JennyNeural
+  HeyGen resolution: 1080x1920
+  HeyGen scenes: 5
+
+------------------------------------------------------------------------------
+28. AI PROMPT PACKAGE
+------------------------------------------------------------------------------
+MASTER PROMPT:
+  Create a 30s 9:16 commercial for Khaadi. Objective: Sales & Conversions. USP: providing value for money while celebrating their uniqueness with every style, stitch and weave.. Presenter matching Primary ideal client. Visual style: modern ecommerce. End with CTA: Don't just wear clothes, wear your story. Sign up today and explore your next favorite look!.
+
+NEGATIVE PROMPT:
+  Do not change wardrobe mid-video; do not invent new background architecture; no distorted hands/faces; no watermark; no competing logos; no oversaturated grade; no text overlapping face; no inconsistent lighting direction.
+
+CAMERA PROMPT: ARRI ALEXA Mini LF, 50mm prime, ISO 400, f/2.8, shutter 1/50, WB Daylight (5600K) with a slight warm shift, 30fps, Rule of thirds, with leading lines from the architecture guiding the eye.
+LIGHTING PROMPT: Key: Soft, warm daylight coming from the left (windows), creating gentle highlights on her face and clothes.; Fill: Natural ambient light with soft key lighting from the windows.; Temp: Warm daylight; Softness: Soft diffused light
+MOTION PROMPT: Body: Relaxed and poised, with good posture, often leaning slightly or shifting weight naturally.; Head: Smooth and deliberate, following gaze or engaging with surroundings.; Eyes: Direct eye contact with the camera when speaking to the audience, otherwise naturally scanning the environment or products.; Idle: Micro-movements to avoid robotic stillness
+VOICE PROMPT: Sara (US Female - Warm) (female, American English), style: Description: Shop at Khaadi Pakistan and buy Ready to Wear, Unstitched Fabrics, and explore our new collections on our online store, medium pace, speed 1.0, energy Balanced and engaging
+BACKGROUND PROMPT: The space features arched windows with a warm, earthy tone, possibly stucco or plaster, complemented by exposed red brick walls on the opposite side. Wooden beams are visible on the ceiling, creating a rustic yet modern aesthetic., Retail boutique or artisan studio with a focus on textiles and fashion., A large, intricately carved wooden display table as the centerpiece, wooden shelves with folded textiles, simple metal clothing racks, and a woven basket on the floor., Inviting, warm, artisanal, serene, and sophisticated, with a focus on natural materials and handcrafted aesthetics., Implied sunny weather outside the windows, casting soft, natural daylight into the interior., Warm daylight
+
+SCENE PROMPTS:
+  Scene 1: Medium Shot Steadicam on 50mm prime, Slow, subtle push-in on the character as she looks up from her phone., Warm daylight light from Soft, warm daylight coming from the left (windows), creating gentle highlights on her face and clothes.. Presenter The avatar stands thoughtfully, looking down at her phone, then slowly lifts her gaze, scanning the clothes and fabrics in the store with a hint of dissatisfaction or longing., Contemplative, slightly pensive, suggesting a search for something more., in Warm, light beige walls with arched windows, showcasing draped patterned fabrics. Exposed brick wall visible in the deeper background..
+  Scene 2: Medium Shot Tracking Shot (slider) on 35mm prime, Slow tracking shot, following the character as she moves left to right, panning slightly to keep her in frame., Warm daylight and artificial warm. light from Mixed lighting, some natural light from the distant windows, supplemented by the warm overhead recessed lights, creating soft, even illumination.. Presenter The avatar slowly walks past a clothing rack or shelf, her eyes scanning the items, a slight frown or thoughtful expression on her face, still searching., Searching, slightly weary, but still hopeful., in Exposed red brick wall with a simple black metal clothing rack displaying garments. Wooden shelves with folded textiles in the background..
+  Scene 6.0: Medium Close-up Tripod on 85mm portrait lens, Static shot, but the character's movement brings life to the frame., Warm daylight light from Soft, directional light from the windows illuminates her face and the fabric she's touching, creating a gentle glow.. Presenter The avatar stops at the central wooden table, her eyes lighting up as she sees a vibrant fabric. She reaches out to gently touch it, a genuine smile spreading across her face., Delighted, inspired, discovering., in Warm walls and arched windows in the background, subtly out of focus..
+  Scene 4: Wide Shot to Medium Shot Orbit / Slider on 35mm prime, Starts wide, slowly orbiting or sliding to reveal the different product sections as the character gestures, ending on a medium shot of her., Warm daylight and artificial warm. light from Evenly distributed natural light from windows and warm overhead lighting, illuminating the products clearly.. Presenter The avatar confidently gestures towards different sections of the store – first to the ready-to-wear garments on the rack, then to the unstitched fabrics on the shelves, indicating variety and quality., Confident, proud, knowledgeable., in Fuller view of the store, showing the brick wall with clothing racks and wooden shelves with folded fabrics..
+  Scene 5: Medium Close-up Tripod / Steadicam on 50mm prime, Static shot, or a very subtle, almost imperceptible push-in to enhance connection., Warm daylight light from Soft, natural light from the windows, flattering her face and highlighting the details of her outfit and the pouch.. Presenter The avatar stands tall and confident, holding the small patterned pouch (matching her outfit) as if it's a cherished item. She makes direct eye contact with the camera, offering a warm, inviting smile., Confident, friendly, inviting, authentic., in Background shows the warm walls, arched windows, and parts of the wooden display table, keeping the boutique aesthetic..
+
+------------------------------------------------------------------------------
+29. VALIDATION REPORT
+------------------------------------------------------------------------------
+- Passed: True
+- Summary: All critical quality checks passed (score 96/100)
+- Overall Score: 96/100
+  [PASS] cta_present: CTA text is present
+  [PASS] scenes_count: Expected 5 scenes, found 5
+  [PASS] duration_correct: Scene durations sum to 30.0s (target 30s)
+  [PASS] length: Length check 30s vs 30s
+  [PASS] platform_compatible: Platform=Instagram Reels, aspect=9:16
+  [PASS] brand_match: Brand 'Khaadi' consistent across sections
+  [PASS] brand_consistency: Brand consistency alias
+  [PASS] persona_match: Persona 'Primary ideal client' consistent
+  [PASS] persona_consistency: Persona consistency alias
+  [PASS] dialogue_match: Every scene has dialogue or voiceover
+  [PASS] dialogue_consistency: Dialogue continuity alias
+  [PASS] grammar: Core marketing copy blocks present and non-trivial
+  [PASS] camera_match: All scenes include camera specs
+  [PASS] camera_continuity: Camera continuity alias
+  [PASS] scene_match: Scenes have purposes defined
+  [WARN] lighting_continuity: Lighting gaps=[] unique_directions=["soft, directional light from the windows illuminates her face and the fabric she's touching, creating a gentle glow.", 'soft, natural light from the windows, flattering her face and highlighting the details of her outfit and the pouch.', 'mixed lighting, some natural light from the distant windows, supplemented by the warm overhead recessed lights, creating soft, even illumination.', 'evenly distributed natural light from windows and warm overhead lighting, illuminating the products clearly.', 'soft, warm daylight coming from the left (windows), creating gentle highlights on her face and clothes.']
+  [PASS] clothing_continuity: Wardrobe continuity rule and appearance defined
+  [PASS] background_continuity: Background analysis and per-scene environment present
+  [PASS] product_consistency: Products section present
+  [PASS] creative_strategy: Creative strategy defined
+  [PASS] prompt_quality: Prompt package master + negative prompts present
+  [PASS] character_dna: Character DNA present
+  [PASS] scene_continuity: Scene continuity rules present
+
+------------------------------------------------------------------------------
+30. ASSET MANIFEST
+------------------------------------------------------------------------------
+- Avatar: history:ad2c0e0a6d35:avatar
+- Background: history:ad2c0e0a6d35:background
+- Logo: brand:Khaadi:logo
+- Product Images: Fashion / lifestyle collection, Ready To Wear, Unstitched Fabrics, Fabrics
+- Icons: brand icon set (minimal line)
+- Music: Contemporary ethnic fusion, soft acoustic, or instrumental folk with a modern touch.
+- Voice: en-US-JennyNeural
+- Fonts: primary: Brand sans-serif display, secondary: Clean editorial sans, captions: Bold geometric sans for mobility readability
+- Animations: caption fade / logo bumper
+
+------------------------------------------------------------------------------
+31. ANALYTICS METADATA
+------------------------------------------------------------------------------
+- Campaign ID: ad2c0e0a6d35
+- Version: 2.0.0
+- Generation Time: 2026-07-16T09:24:35.009940+00:00
+- LLM Used: gemini-2.5-flash
+- Prompt Version: creative_package.v3
+- Model Version: gemini-2.5-flash
+- Language: English
+- Country: Pakistan
+- Created By: ADNOVA Creative Director Pipeline
+- KPI: Sales & Conversions
+
+------------------------------------------------------------------------------
+32. FUTURE EXPANSION (RESERVED)
+------------------------------------------------------------------------------
+- Lip Sync: Planned — provider-specific lip sync pass
+- Subtitles: Planned — auto SRT/VTT export
+- Translations: Planned — multi-language package fork
+- A/B Variants: Planned — hook/CTA variants
+- Multiple Presenters: Planned — multi-avatar cutdowns
+- Interactive Video: Planned — clickable CTA layers
+- Localization: Planned — region currency/legal overlays
+- Dynamic CTA: Planned — feed-driven CTA swap
+
+------------------------------------------------------------------------------
+33. DIRECTOR NOTES
+------------------------------------------------------------------------------
+Produce a complete 30-second commercial for Khaadi on Instagram Reels, aspect 9:16. Lock wardrobe, lighting direction, and background architecture. Deliver presenter DNA for Primary ideal client with voice Sara (US Female - Warm). Hero product: Fashion / lifestyle collection. End on logo + CTA: "Don't just wear clothes, wear your story. Sign up today and explore your next favorite look!".
+
+==============================================================================
+END OF MASTER COMMERCIAL VIDEO GENERATION SCRIPT
+==============================================================================

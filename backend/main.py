@@ -19,10 +19,21 @@ from pydantic import BaseModel
 from typing import Optional
 from dotenv import load_dotenv
 
-# Load env from project root
-load_dotenv(os.path.join(os.path.dirname(__file__), '..', '.env'))
+# Load env from project root, then video_generation/.env (HEYGEN_API_KEY lives there)
+_PROJECT_ROOT = Path(__file__).resolve().parent.parent
+_VIDEO_GEN_ENV = _PROJECT_ROOT / "video_prompt_generation" / "video_generation" / ".env"
+load_dotenv(_PROJECT_ROOT / ".env")
+load_dotenv(_VIDEO_GEN_ENV, override=False)
+
+import sys
+# Ensure parent directory is in search path for modular packages
+sys.path.append(str(_PROJECT_ROOT))
+
+from video_prompt_generation.video_generation.heygen.api import router as video_router
 
 app = FastAPI(title="ADNOVA Persona Board Generator")
+
+app.include_router(video_router, prefix="/api/video")
 
 app.add_middleware(
     CORSMiddleware,
@@ -35,6 +46,12 @@ app.add_middleware(
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
 if not GEMINI_API_KEY:
     print("WARNING: GEMINI_API_KEY not found in .env file")
+
+_heygen_key = os.getenv("HEYGEN_API_KEY") or ""
+if _heygen_key and not _heygen_key.upper().startswith("MOCK") and len(_heygen_key) > 12:
+    print(f"HeyGen: live mode enabled (key loaded from {_VIDEO_GEN_ENV.name if _VIDEO_GEN_ENV.exists() else 'env'})")
+else:
+    print(f"HeyGen: mock mode (set HEYGEN_API_KEY in {_VIDEO_GEN_ENV})")
 
 # Directory to persist generated persona boards
 GENERATED_DIR = Path(__file__).parent / "generated"

@@ -1,0 +1,847 @@
+==============================================================================
+MASTER COMMERCIAL VIDEO GENERATION SCRIPT
+A–Z Complete Production Bible (Single Source Document)
+==============================================================================
+
+TITLE: Allbirds — Promote Allbirds Footwear / lifestyle collection and drive conversions
+PACKAGE ID: pkg_c53681576327
+SCHEMA: creative_package.v3
+CREATED: 2026-07-16T09:10:22.549283+00:00
+VERSION: 2.0.0
+AGENCY: ADNOVA
+LANGUAGE: English | COUNTRY: United Kingdom | REGION: 
+
+------------------------------------------------------------------------------
+0. CREATIVE BRIEF
+------------------------------------------------------------------------------
+- Campaign Objective: Sales & Conversions
+- Primary Message: Step into Allbirds. Our lifestyle collection redefines comfort, crafted with the natural elegance of merino wool, eucalyptus, and sugar cane.
+- Secondary Message: Experience effortless lightness, breathable softness, and support for your every journey. Allbirds offers timeless style that feels as good as it looks, day after day.
+- Key Takeaway: Step into Allbirds. Our lifestyle collection redefines comfort, crafted with the natural elegance of merino wool, eucalyptus, and sugar cane.
+- Target Emotion: Desire + confidence after the brand solution
+- Brand Promise: Allbirds provides a footwear / lifestyle collection, positioning itself as the creator of
+- Success KPI: Sales & Conversions lift within campaign window
+- Video Goal: Promote Allbirds Footwear / lifestyle collection and drive conversions
+
+------------------------------------------------------------------------------
+1. PROJECT METADATA
+------------------------------------------------------------------------------
+- Project Name: Allbirds — Promote Allbirds Footwear / lifestyle collection and drive conversions
+- Project ID: pkg_c53681576327
+- Brand: Allbirds
+- Campaign ID: 73bdf498787a
+- Client: Allbirds
+- Campaign Owner: ADNOVA Creative Director
+- Timezone: UTC
+- Schema: creative_package.v3
+
+------------------------------------------------------------------------------
+2. CAMPAIGN & PLATFORM SPECIFICATIONS
+------------------------------------------------------------------------------
+- Campaign Goal: Promote Allbirds Footwear / lifestyle collection and drive conversions
+- Campaign Type: Product Showcase
+- Marketing Objective: Sales & Conversions
+- Visual Style: modern ecommerce
+- Target Platform: Instagram Reels
+- Duration: 30 seconds
+- Aspect Ratio: 9:16
+- Resolution: 1080x1920
+- FPS: 30
+- Codec: H.264 High / H.265 optional for archive
+- HDR: False
+- Color Space: Rec.709
+- Bitrate: 8–15 Mbps for 1080p delivery
+- Output Format: mp4
+- Compression: H.264 high profile
+- Safe Area: Keep critical text within 10% margins
+- CTA: Learn More
+
+------------------------------------------------------------------------------
+3. BRAND INTELLIGENCE
+------------------------------------------------------------------------------
+- Brand Name: Allbirds
+- Industry: footwear
+- USP: Allbirds provides a footwear / lifestyle collection, positioning itself as the creator of
+- Personality: From materials to transport, Effortless, Friendly, Confident
+- Tone: Effortless
+- Brand Voice: From materials to transport, Effortless, Friendly, Confident, Modern, Approachable
+- Colors: #ffffff, rgba(255,255,255,0.95), rgb(224,226,220), #212121, rgb(36,39,41), #0563c1, rgba(0,0,0,0.15), rgb(139,138,143)
+- Logo Rules: Use official brand logo on end screen; maintain clear space; never cover presenter face.
+
+------------------------------------------------------------------------------
+4. PRODUCT INTELLIGENCE
+------------------------------------------------------------------------------
+
+PRODUCT 1 (HERO)
+- Product Name: Footwear / lifestyle collection
+- SKU: Allbirds-HERO-001
+- Category: footwear
+- Hero Product: True
+- Benefits: Experience effortless lightness, breathable softness, and support for your every journey. Allbirds offers timeless style that feels as good as it looks, day after day.
+- Pain Points Solved: From materials to transport, we’re working to reduce our carbon footprint to near zero
+- Price Position: Accessible premium
+- Visual Priority: Primary — keep product readable in MCU/CU shots
+- Product Placement Rules: Hold or frame product clear of face; do not obscure logo; maintain brand orientation.
+
+------------------------------------------------------------------------------
+5. AUDIENCE INTELLIGENCE
+------------------------------------------------------------------------------
+- Primary Audience: Eco-Conscious Comfort Seeker
+- Age: 88-96
+- Gender: All genders
+- Location: United Kingdom
+- Income: Budget
+- Lifestyle: Digitally native, Value conscious, Quality seeking, Research before buy, Mobile first, Brand-aware
+- Buying Behaviour: Comfort from natural materials, Sustainable and eco-friendly production, Effortless and fashion-forward style
+- Pain Points: From materials to transport, we’re working to reduce our carbon footprint to near zero
+- Motivations: Comfort from natural materials, Sustainable and eco-friendly production, Effortless and fashion-forward style
+- Platforms Used: Instagram Reels
+
+------------------------------------------------------------------------------
+6. PERSONA INTELLIGENCE
+------------------------------------------------------------------------------
+- Name: Eco-Conscious Comfort Seeker
+- Age: 88-96
+- Gender: All genders
+- Occupation: Relatable professional
+- Lifestyle: Digitally native, Value conscious, Quality seeking, Research before buy, Mobile first, Brand-aware
+- Fashion: A long, dark grey trench coat worn over a light cream/off-white crew neck sweater and dark green slim-fit trousers.
+- Personality: From materials to transport, Effortless, Friendly, Confident, Modern
+- Speech Style: Effortless, calm, and informative, reflecting the brand's commitment to natural materials and carbon footprint reduction.
+- Walking Style: Natural, confident, and relaxed stride, conveying ease and comfort.
+- Smile Style: Warm, genuine, and inviting smile.
+- Confidence: High, approachable
+- Energy: Balanced and engaging
+- Expressions: Thoughtful, transitioning to warm and inviting., Pensive, thoughtful, slightly contemplative., Appreciative, satisfied, gentle., Relaxed, confident, satisfied., Confident, reassuring, genuine, and inviting.
+- Eye Contact: Primarily direct to camera lens
+- Body Language: Open and inviting
+- Accessories: None visible
+
+------------------------------------------------------------------------------
+6B. CREATIVE STRATEGY
+------------------------------------------------------------------------------
+- Unique Selling Proposition (USP): Allbirds provides a footwear / lifestyle collection, positioning itself as the creator of
+- Emotional Hook: Ever wish your shoes offered lasting comfort, without compromising your values?
+- Emotional Journey: Curiosity → Tension → Relief → Desire → Trust → Action
+- Desired Viewer Action: Ready to embrace comfort that aligns with your thoughtful lifestyle? Tap 'Learn More' to discover your perfect pair at Allbirds.
+- Success Metric: Sales & Conversions lift within campaign window
+- Brand Promise: Allbirds provides a footwear / lifestyle collection, positioning itself as the creator of
+
+------------------------------------------------------------------------------
+7. MARKETING PSYCHOLOGY
+------------------------------------------------------------------------------
+- Pain Points: From materials to transport, we’re working to reduce our carbon footprint to near zero
+- Motivations: Comfort from natural materials, Sustainable and eco-friendly production, Effortless and fashion-forward style
+
+AIDA:
+  - Attention: Ever wish your shoes offered lasting comfort, without compromising your values?
+  - Interest: Too often, footwear means choosing between true comfort, elegant style, or a commitment to our planet. It’s a choice you shouldn't have to make.
+  - Desire: Experience effortless lightness, breathable softness, and support for your every journey. Allbirds offers timeless style that feels as good as it looks, day after day.
+  - Action: Ready to embrace comfort that aligns with your thoughtful lifestyle? Tap 'Learn More' to discover your perfect pair at Allbirds.
+PAS:
+  - Problem: Too often, footwear means choosing between true comfort, elegant style, or a commitment to our planet. It’s a choice you shouldn't have to make.
+  - Agitate: Ever wish your shoes offered lasting comfort, without compromising your values?
+  - Solve: Step into Allbirds. Our lifestyle collection redefines comfort, crafted with the natural elegance of merino wool, eucalyptus, and sugar cane.
+BAB:
+  - Before: Too often, footwear means choosing between true comfort, elegant style, or a commitment to our planet. It’s a choice you shouldn't have to make.
+  - After: Experience effortless lightness, breathable softness, and support for your every journey. Allbirds offers timeless style that feels as good as it looks, day after day.
+  - Bridge: Step into Allbirds. Our lifestyle collection redefines comfort, crafted with the natural elegance of merino wool, eucalyptus, and sugar cane.
+FAB:
+  - Features: Step into Allbirds. Our lifestyle collection redefines comfort, crafted with the natural elegance of merino wool, eucalyptus, and sugar cane.
+  - Advantages: Experience effortless lightness, breathable softness, and support for your every journey. Allbirds offers timeless style that feels as good as it looks, day after day.
+  - Benefits: Experience effortless lightness, breathable softness, and support for your every journey. Allbirds offers timeless style that feels as good as it looks, day after day.
+StoryBrand:
+  - Hero: Eco-Conscious Comfort Seeker
+  - Problem: Too often, footwear means choosing between true comfort, elegant style, or a commitment to our planet. It’s a choice you shouldn't have to make.
+  - Guide: Allbirds
+  - Plan: Step into Allbirds. Our lifestyle collection redefines comfort, crafted with the natural elegance of merino wool, eucalyptus, and sugar cane.
+  - Call To Action: Ready to embrace comfort that aligns with your thoughtful lifestyle? Tap 'Learn More' to discover your perfect pair at Allbirds.
+  - Success: Experience effortless lightness, breathable softness, and support for your every journey. Allbirds offers timeless style that feels as good as it looks, day after day.
+  - Failure Avoided: Too often, footwear means choosing between true comfort, elegant style, or a commitment to our planet. It’s a choice you shouldn't have to make.
+Hero Journey:
+  - Ordinary World: Digitally native, Value conscious, Quality seeking, Research before buy
+  - Call To Adventure: Ever wish your shoes offered lasting comfort, without compromising your values?
+  - Mentor Brand: Allbirds
+  - Trials: Too often, footwear means choosing between true comfort, elegant style, or a commitment to our planet. It’s a choice you shouldn't have to make.
+  - Reward: Experience effortless lightness, breathable softness, and support for your every journey. Allbirds offers timeless style that feels as good as it looks, day after day.
+  - Return With Elixir: Ready to embrace comfort that aligns with your thoughtful lifestyle? Tap 'Learn More' to discover your perfect pair at Allbirds.
+- Social Proof: We're dedicated to a near-zero carbon footprint, proving comfort and conscious care for the earth can walk hand-in-hand. Feel good, inside and out.
+- Scarcity: Limited campaign offer window
+- Authority: footwear credibility via brand story and trust line
+- Trust Signals: We're dedicated to a near-zero carbon footprint, proving comfort and conscious care for the earth can walk hand-in-hand. Feel good, inside and out., The world’s most comfortable shoes, made with natural materials like merino wool, eucalyptus tree fiber, and sugar cane, Allbirds has created the comfiest shoes on the planet.
+- Loss Aversion: Without action, viewer stays stuck with: Too often, footwear means choosing between true comfort, elegant style, or a commitment to our planet. It’s a choice you shouldn't have to make.
+
+------------------------------------------------------------------------------
+8. BRAND VISUAL IDENTITY
+------------------------------------------------------------------------------
+- Primary Colors: #ffffff, rgba(255,255,255,0.95), rgb(224,226,220)
+- Secondary Colors: #212121, rgb(36,39,41), #0563c1
+- Accent Colors: rgba(0,0,0,0.15), rgb(139,138,143)
+- Typography: primary: Brand sans-serif display, secondary: Clean editorial sans, captions: Bold geometric sans for mobility readability
+- Logo Rules: Use official brand logo on end screen; maintain clear space; never cover presenter face.
+- Logo Placement: End screen centered; optional lower-third watermark reserved; never cover presenter face
+- Icon Style: Minimal line icons matching brand weight
+- Illustration Style: Clean commercial photography-first; minimal illustration
+- Overlay Style: High-contrast captions on soft dark scrim; brand-palette accents only
+- Visual Mood: modern ecommerce
+- Graphic Style: Clean commercial overlays, high contrast text on soft scrim
+- Animation Style: Subtle fade / slide-up captions; logo soft-ease end bumper
+- Brand Guidelines: Use only brand palette hex values on overlays, Maintain wardrobe and lighting continuity across scenes, Logo only on end screen unless scripted, Captions respect 10% safe margins, Brand voice traits: From materials to transport, Effortless, Friendly, Confident, Modern, Approachable
+- Brand Consistency Rules: Use only brand palette hex values on overlays, Maintain wardrobe and lighting continuity across scenes, Logo only on end screen unless scripted, Captions respect 10% safe margins
+
+------------------------------------------------------------------------------
+9. CHARACTER DNA
+------------------------------------------------------------------------------
+- Role: Brand spokesperson / ideal-customer presenter
+- Occupation: Relatable professional
+- Energy: Balanced and engaging
+- Confidence: High, approachable
+- Personality: From materials to transport, Effortless, Friendly, Confident, Modern
+- Speech Style: Effortless, calm, and informative, reflecting the brand's commitment to natural materials and carbon footprint reduction.
+- Speaking Style: Effortless, calm, and informative, reflecting the brand's commitment to natural materials and carbon footprint reduction.
+- Lifestyle: Digitally native, Value conscious, Quality seeking, Research before buy, Mobile first, Brand-aware
+- Body Language: Open and inviting
+- Movement Style: Poised, comfortable posture with weight evenly distributed, emanating quiet confidence.
+- Walking Style: Natural, confident, and relaxed stride, conveying ease and comfort.
+- Gesture Style: Subtle, expressive gestures used to emphasize points or interact gracefully with the product.
+- Eye Contact: Primarily direct to camera lens
+- Smile Type: Warm, genuine, and inviting smile.
+- Personality Traits: From materials to transport, Effortless, Friendly, Confident, Modern
+
+------------------------------------------------------------------------------
+10. CHARACTER APPEARANCE
+------------------------------------------------------------------------------
+- Height: Approximately 5'6" - 5'8"
+- Weight: Medium build
+- Body Type: Lean and active
+- Hair: Short, layered, and naturally voluminous
+- Hair Color: Grey
+- Hair Style: Parted to the side, styled neatly with a natural, soft wave.
+- Eye Color: Not clearly visible, likely a natural light brown or blue hue.
+- Skin Tone: Fair to medium with a warm undertone.
+- Face Shape: Oval
+- Beard: None
+- Makeup: Natural and minimal, enhancing features subtly.
+- Nails: Not visible
+- Jewelry: None visible
+- Watch: None visible
+- Bag: Beige canvas tote bag with the 'Allbirds' logo prominently displayed.
+- Shoes: Dark grey/black low-top sneakers with distinct white soles, consistent with Allbirds' design.
+- Dress / Outfit: A long, dark grey trench coat worn over a light cream/off-white crew neck sweater and dark green slim-fit trousers.
+- Fabric: The trench coat appears to be a smooth, possibly wool blend or cotton twill. The sweater is a soft knit, and the trousers are a smooth, possibly stretch-blend fabric.
+- Brand Color Alignment: #ffffff, rgba(255,255,255,0.95), rgb(224,226,220), #212121, rgb(36,39,41), #0563c1, rgba(0,0,0,0.15), rgb(139,138,143)
+
+------------------------------------------------------------------------------
+11. WARDROBE
+------------------------------------------------------------------------------
+- Primary Outfit: A long, dark grey trench coat worn over a light cream/off-white crew neck sweater and dark green slim-fit trousers.
+- Fabric: The trench coat appears to be a smooth, possibly wool blend or cotton twill. The sweater is a soft knit, and the trousers are a smooth, possibly stretch-blend fabric.
+- Accessories: jewelry: None visible, watch: None visible, bag: Beige canvas tote bag with the 'Allbirds' logo prominently displayed., shoes: Dark grey/black low-top sneakers with distinct white soles, consistent with Allbirds' design.
+- Color Alignment: #ffffff, rgba(255,255,255,0.95), rgb(224,226,220), #212121, rgb(36,39,41), #0563c1, rgba(0,0,0,0.15), rgb(139,138,143)
+- Continuity Rule: Identical wardrobe across all scenes unless a scripted change is explicit.
+
+------------------------------------------------------------------------------
+12. ENVIRONMENT PACKAGE
+------------------------------------------------------------------------------
+- Architecture: Modern, minimalist interior with large, tall windows and clean architectural lines, juxtaposed with a natural outdoor park setting featuring mature deciduous trees lining a paved path.
+- Room: Multifunctional living/workspace and a public park.
+- Furniture: Indoor: Wooden shelving units, two light grey upholstered armchairs with textured throws, wooden side tables, a simple wooden dining/work table, and a light-colored desk chair. Outdoor: A traditional wooden park bench.
+- Plants: Indoor: Several potted green plants of varying sizes on shelves and tables, contributing to a natural, calming aesthetic. Outdoor: Abundant trees and ground cover foliage.
+- Props: Indoor: Minimalist decor including books, simple ceramic vases, and small, understated decorative objects. Outdoor: Natural elements like fallen leaves.
+- Weather: Overcast and diffused, indicating soft, even natural light without harsh shadows, consistent in both indoor and outdoor settings.
+- Season: Current / timeless
+- Time of Day: Neutral, natural daylight.
+- Mood: Calm, serene, comfortable, natural, and peaceful, conveying a sense of thoughtful living and connection with nature.
+- Textures: Indoor: Smooth wood grain, soft woven fabrics (chairs, throws), ceramic, glass, and the subtle texture of plant leaves. Outdoor: Rough tree bark, wet-look asphalt, crisp dry leaves, and soft grass.
+- Materials: As visible in background image
+
+------------------------------------------------------------------------------
+12B. BACKGROUND ANALYSIS
+------------------------------------------------------------------------------
+- Architecture: Modern, minimalist interior with large, tall windows and clean architectural lines, juxtaposed with a natural outdoor park setting featuring mature deciduous trees lining a paved path.
+- Room Type: Multifunctional living/workspace and a public park.
+- Perspective: Indoor: Eye-level, featuring strong vertical lines from window frames and horizontal lines from shelves and tabletops, creating depth. Outdoor: Eye-level, with the path acting as a leading line receding into the distance.
+- Floor: Indoor: Light-colored, wide-plank wooden flooring. Outdoor: Dark grey/black asphalt or paved path, covered with scattered autumn leaves and bordered by grass.
+- Walls: Indoor: Smooth, unadorned light neutral-toned walls (off-white/pale beige). Outdoor: Rough bark of tree trunks and dense green-grey foliage.
+- Furniture: Indoor: Wooden shelving units, two light grey upholstered armchairs with textured throws, wooden side tables, a simple wooden dining/work table, and a light-colored desk chair. Outdoor: A traditional wooden park bench.
+- Plants: Indoor: Several potted green plants of varying sizes on shelves and tables, contributing to a natural, calming aesthetic. Outdoor: Abundant trees and ground cover foliage.
+- Decor: Indoor: Minimalist decor including books, simple ceramic vases, and small, understated decorative objects. Outdoor: Natural elements like fallen leaves.
+- Weather: Overcast and diffused, indicating soft, even natural light without harsh shadows, consistent in both indoor and outdoor settings.
+- Lighting: Soft, natural, diffused daylight. Indoors, it emanates primarily from the large windows on the right, creating gentle illumination. Outdoors, the overcast sky provides uniform, soft light.
+- Mood: Calm, serene, comfortable, natural, and peaceful, conveying a sense of thoughtful living and connection with nature.
+- Textures: Indoor: Smooth wood grain, soft woven fabrics (chairs, throws), ceramic, glass, and the subtle texture of plant leaves. Outdoor: Rough tree bark, wet-look asphalt, crisp dry leaves, and soft grass.
+- Materials: As visible in background image
+- Camera Position: Implied eye-level to slightly low for the indoor shots to emphasize the spaciousness and window height, and standard eye-level for the outdoor path scenes.
+- Negative Space: Ample negative space in the indoor setting, particularly around the windows and on the light-colored walls, providing clean areas for text overlays. The path in the park also offers significant open space.
+
+------------------------------------------------------------------------------
+13. LIGHTING PACKAGE
+------------------------------------------------------------------------------
+- Key Light: Soft, diffused light coming from above and slightly in front, typical of an overcast day.
+- Fill Light: Natural ambient light, bright but not harsh.
+- Back Light: Subtle separation from background when available in plate
+- Practical Lights: Reuse practicals visible in background image only
+- Natural Light: Overcast.
+- Color Temperature: Neutral, natural daylight.
+- Shadow Softness: Soft, diffused light with very subtle, gentle shadows.
+- Contrast Ratio: Medium contrast, ensuring details are visible without harsh shadows or blown-out highlights.
+- Reflection: Avoid specular clips on product packaging
+- Continuity Rule: Keep key direction, temperature, and softness identical across all scenes.
+
+------------------------------------------------------------------------------
+14. CAMERA PACKAGE
+------------------------------------------------------------------------------
+- Camera Body: Arri Alexa Mini LF
+- Lens: 50mm prime
+- Focal Length: 50mm
+- ISO: 400
+- Aperture: f/2.8
+- Shutter: 1/60
+- White Balance: Daylight
+- FPS: 30
+- Composition: Adherence to the rule of thirds, utilizing environmental leading lines to guide the viewer's eye.
+- Framing: Balanced, allowing for comfortable placement of text overlays and maintaining visual harmony.
+- Safe Area: Keep faces, logos, and CTA text inside 10% margins
+- Camera Height: Eye-level
+- Camera Distance: Mix of medium shots, medium close-ups, and close-ups.
+- Movement: Smooth, deliberate movements; subtle push-ins, gentle tracking, and static shots to convey stability and focus.
+- Shot Type: Mix of medium shots, medium close-ups, and close-ups.
+- Rule of Thirds: True
+- Leading Lines: Utilize the park path, window frames, and shelving lines to enhance depth and composition.
+
+------------------------------------------------------------------------------
+15. CINEMATIC LANGUAGE
+------------------------------------------------------------------------------
+- Genre: Commercial brand film
+- Visual Style: Modern ecommerce, clean, natural, and inviting.
+- Film Look: Clean, contemporary commercial aesthetic with a slightly desaturated color palette to emphasize natural tones.
+- Color Grade: Neutral to warm, with earthy tones that align with Allbirds' focus on natural materials and sustainability.
+- Contrast: Medium contrast, ensuring details are visible without harsh shadows or blown-out highlights.
+- Film Stock: Digital clean, high-resolution capture.
+- Mood: Effortless, calm, trustworthy, comfortable, and eco-conscious.
+- Transitions: Primarily 'Cut' for dynamic pacing, with occasional subtle 'Cross-dissolve' for smoother scene changes.
+- Pacing: Moderate, allowing sufficient time for product appreciation and message absorption, optimized for engaging Instagram Reels content.
+
+------------------------------------------------------------------------------
+16. SCENE CONTINUITY
+------------------------------------------------------------------------------
+- Character Position: Keep subject framed consistently relative to background vanishing lines
+- Background Continuity: Reuse the same uploaded background plate across all scenes
+- Wardrobe Continuity: Identical wardrobe across all scenes unless a scripted change is explicit.
+- Product Continuity: Same hero product SKU, orientation, and packaging finish throughout
+- Lighting Continuity: Keep key direction, temperature, and softness identical across all scenes.
+- Camera Continuity: Stay within declared lens kit and white balance; avoid unexplained jump cuts in exposure
+- Weather Continuity: Lock weather/atmosphere: Overcast and diffused, indicating soft, even natural light without harsh shadows, consistent in both indoor and outdoor settings.
+- Time Continuity: Lock time of day: Neutral, natural daylight.
+
+------------------------------------------------------------------------------
+17. MOTION PACKAGE
+------------------------------------------------------------------------------
+- Body Motion: Poised, comfortable posture with weight evenly distributed, emanating quiet confidence.
+- Head Motion: Gentle, purposeful head turns to engage with the environment or directly with the camera.
+- Eye Motion: Direct eye contact when addressing the camera, otherwise a natural, inquisitive gaze within the scene.
+- Hair Motion: Subtle natural hair movement; no wind unless in plate
+- Fabric Motion: Soft fabric response to gesture only
+- Walking Speed: Natural, confident, and relaxed stride, conveying ease and comfort.
+- Breathing: Subtle, relaxed breathing, indicating a calm demeanor.
+- Blinking: Natural, unforced blinking.
+- Idle Animation: Micro-movements to avoid robotic stillness
+- Talking: Clear, calm, and articulate delivery with genuine warmth and sincerity.
+- Hand Gestures: Subtle, expressive gestures used to emphasize points or interact gracefully with the product.
+- Smile: Warm, genuine, and inviting smile.
+
+------------------------------------------------------------------------------
+18. PRODUCT INTERACTION
+------------------------------------------------------------------------------
+- Holding: Product (shoes or tote bag) is held naturally and comfortably, showcasing its form and material without stiffness.
+- Showing: Presenting the shoe to the camera with a relaxed, confident gesture, allowing for clear visibility of features.
+- Opening: Not applicable for footwear.
+- Using: Demonstrating the shoes in action through natural movements like walking and standing comfortably.
+- Rotating: Gentle rotation of the shoe to demonstrate various angles, textures, and design elements.
+- Picking: Smooth, unforced motion when picking up the product, highlighting its lightness and ease of handling.
+- Pointing: Subtle pointing to specific features or natural materials of the shoe.
+- Demonstrating: Emphasizing the benefits of comfort and effortless style through relaxed posture, ease of movement, and confident presentation.
+
+------------------------------------------------------------------------------
+19. FULL COMMERCIAL SCRIPT (MARKETING COPY)
+------------------------------------------------------------------------------
+HOOK: Ever wish your shoes offered lasting comfort, without compromising your values?
+
+PROBLEM: Too often, footwear means choosing between true comfort, elegant style, or a commitment to our planet. It’s a choice you shouldn't have to make.
+
+SOLUTION: Step into Allbirds. Our lifestyle collection redefines comfort, crafted with the natural elegance of merino wool, eucalyptus, and sugar cane.
+
+BENEFITS: Experience effortless lightness, breathable softness, and support for your every journey. Allbirds offers timeless style that feels as good as it looks, day after day.
+
+TRUST: We're dedicated to a near-zero carbon footprint, proving comfort and conscious care for the earth can walk hand-in-hand. Feel good, inside and out.
+
+CTA: Ready to embrace comfort that aligns with your thoughtful lifestyle? Tap 'Learn More' to discover your perfect pair at Allbirds.
+
+FULL NARRATION: Ever wish your shoes offered lasting comfort, without compromising your values? Too often, footwear means choosing between true comfort, elegant style, or a commitment to our planet. It’s a choice you shouldn't have to make. Step into Allbirds. Our lifestyle collection redefines comfort, crafted with the natural elegance of merino wool, eucalyptus, and sugar cane. Experience effortless lightness, breathable softness, and support for your every journey. Allbirds offers timeless style that feels as good as it looks, day after day. We're dedicated to a near-zero carbon footprint, proving comfort and conscious care for the earth can walk hand-in-hand. Feel good, inside and out. Ready to embrace comfort that aligns with your thoughtful lifestyle? Tap 'Learn More' to discover your perfect pair at Allbirds.
+
+TIMED VOICEOVER SECTIONS:
+  [Hook | 5s] Ever wish your shoes offered lasting comfort, without compromising your values?
+  [Problem | 5s] Too often, footwear means choosing between true comfort, elegant style, or a commitment to our planet. It’s a choice you shouldn't have to make.
+  [Solution | 5s] Step into Allbirds. Our lifestyle collection redefines comfort, crafted with the natural elegance of merino wool, eucalyptus, and sugar cane.
+  [Benefits | 5s] Experience effortless lightness, breathable softness, and support for your every journey. Allbirds offers timeless style that feels as good as it looks, day after day.
+  [Trust | 5s] We're dedicated to a near-zero carbon footprint, proving comfort and conscious care for the earth can walk hand-in-hand. Feel good, inside and out.
+  [CTA | 5s] Ready to embrace comfort that aligns with your thoughtful lifestyle? Tap 'Learn More' to discover your perfect pair at Allbirds.
+
+------------------------------------------------------------------------------
+20. VOICE PACKAGE
+------------------------------------------------------------------------------
+- Voice Name: Sonia (UK Female - Editorial)
+- Voice ID: en-GB-SoniaNeural
+- Gender: female
+- Language: English
+- Accent: British English
+- Emotion / Style: Effortless, calm, and informative, reflecting the brand's commitment to natural materials and carbon footprint reduction.
+- Pitch: 0
+- Speed: 1.0
+- Energy: Balanced and engaging
+- Pauses: Natural commas and CTA breaths
+- Pronunciation: Clear brand and product names
+
+------------------------------------------------------------------------------
+21. AUDIO PACKAGE
+------------------------------------------------------------------------------
+- Voice: voice_name: Sonia (UK Female - Editorial), voice_id: en-GB-SoniaNeural, gender: female, language: English, accent: British English, emotion: Effortless, calm, and informative, reflecting the brand's commitment to natural materials and carbon footprint reduction., pitch: 0, speed: 1.0, energy: Balanced and engaging, pauses: Natural commas and CTA breaths, pronunciation: Clear brand and product names, profile: {'voice_id': 'en-GB-SoniaNeural', 'voice_name': 'Sonia (UK Female - Editorial)', 'language': 'English', 'accent': 'British English', 'gender': 'female', 'style': "Effortless, calm, and informative, reflecting the brand's commitment to natural materials and carbon footprint reduction."}
+- Music: Light acoustic, ambient, or lo-fi instrumental music.
+- Background Music: Light acoustic, ambient, or lo-fi instrumental music.
+- Ambient: Gentle park ambience: distant birdsong, very subtle breeze.
+- Room Tone: Gentle park ambience: distant birdsong, very subtle breeze.
+- SFX: {'scene_number': 1, 'sfx': 'Soft, subtle footsteps on the paved path, distant rustling of leaves.', 'ambience': 'Gentle park ambience: distant birdsong, very subtle breeze.'}, {'scene_number': 2, 'sfx': 'Subtle rustle of clothing, a soft sigh.', 'ambience': 'Quiet indoor hum, very distant city sounds (subtle).'}, {'scene_number': 3, 'sfx': 'Soft rustle as she handles the shoe, gentle ambient room tone.', 'ambience': 'Quiet indoor hum.'}, {'scene_number': 6, 'sfx': 'Soft, barely audible footsteps on the wooden floor, a gentle swish of fabric.', 'ambience': 'Quiet indoor hum.'}, {'scene_number': 5, 'sfx': 'Subtle, reassuring ambient room tone.', 'ambience': 'Quiet indoor hum.'}
+- Transitions: Subtle whoosh / soft cut tails only when supporting visual transitions
+- Mix Notes: VO front and center; music ducked under speech; SFX sparse and branded
+- Tempo: Mid-tempo
+- BPM: 100
+- Voice EQ: Broadcast VO: gentle high-shelf, de-ess if needed
+
+------------------------------------------------------------------------------
+22. CAPTION / GRAPHICS PACKAGE
+------------------------------------------------------------------------------
+- Header: Allbirds
+- Lower Third: Eco-Conscious Comfort Seeker | Allbirds
+- Product Name: Footwear / lifestyle collection
+- Benefits Text: Experience effortless lightness, breathable softness, and support for your every journey. Allbirds offers timeless style that feels as good as it looks, day after day.
+- CTA Text: Ready to embrace comfort that aligns with your thoughtful lifestyle? Tap 'Learn More' to discover your perfect pair at Allbirds.
+- End Screen: Allbirds · Ready to embrace comfort that aligns with your thoughtful lifestyle? Tap 'Learn More' to discover your perfect pair at Allbirds.
+- Captions Style: Clean commercial overlays, high contrast text on soft scrim
+- Animation Style: Subtle fade / slide-up captions; logo soft-ease end bumper
+
+------------------------------------------------------------------------------
+23. SCENE-BY-SCENE PRODUCTION PACKAGE (5 SCENES / 30s)
+------------------------------------------------------------------------------
+MARKETING TIMELINE (Hook → CTA):
+  0.0–5.0s | Hook: Ever wish your shoes offered lasting comfort, without compromising your values?
+  5.0–10.0s | Problem: Too often, footwear means choosing between true comfort, elegant style, or a commitment to our planet. It’s a choice you shouldn't have to make.
+  10.0–15.0s | Solution: Step into Allbirds. Our lifestyle collection redefines comfort, crafted with the natural elegance of merino wool, eucalyptus, and sugar cane.
+  15.0–20.0s | Benefits: Experience effortless lightness, breathable softness, and support for your every journey. Allbirds offers timeless style that feels as good as it looks, day after day.
+  20.0–25.0s | Trust: We're dedicated to a near-zero carbon footprint, proving comfort and conscious care for the earth can walk hand-in-hand. Feel good, inside and out.
+  25.0–30.0s | CTA: Ready to embrace comfort that aligns with your thoughtful lifestyle? Tap 'Learn More' to discover your perfect pair at Allbirds.
+
+SCENE TIMELINE:
+  Scene 1: 0.0s–6.0s (6.0s) — Hook - capture user attention with a relatable pain point and introduce the character in a natural setting.
+  Scene 2: 6.0s–12.0s (6.0s) — Introduce the problem statement, showing a subtle moment of contemplation or everyday wear.
+  Scene 3: 12.0s–18.0s (6.0s) — Introduce the Allbirds product as the solution, highlighting its natural materials.
+  Scene 6: 18.0s–24.0s (6.0s) — Showcase the benefits of the shoes through natural movement and effortless style.
+  Scene 5: 24.0s–30.0s (6.0s) — Build trust through the brand's commitment to sustainability and deliver a clear call to action.
+
+**********************************************************************
+SCENE 1 — Hook - capture user attention with a relatable pain point and introduce the character in a natural setting.
+**********************************************************************
+Timing: 0.0s → 6.0s (6.0s)
+Location: Outdoor park path with trees and fallen leaves (left side of the background image).
+Transition: Cut
+
+CAMERA:
+  Type: Steadicam
+  Lens: 50mm prime
+  Distance: Medium Shot
+  Movement: Tracking slightly backward, maintaining a consistent distance as the avatar approaches, creating a sense of natural progression.
+  Framing: Rule of thirds, placing the avatar slightly off-center to allow for dynamic composition.
+  Angle: Eye-level, capturing her natural gait and engaging expression.
+  Focus: Shallow depth of field, sharp on the avatar, with a soft background bokeh of the park environment.
+
+LIGHTING:
+  Direction: Soft, diffused light coming from above and slightly in front, typical of an overcast day.
+  Temperature: Neutral, natural daylight.
+  Softness: Soft, diffused light with very subtle, gentle shadows.
+  Intensity: Natural ambient light, bright but not harsh.
+  Weather: Overcast.
+
+ENVIRONMENT:
+  Architecture: Natural park setting with mature trees forming a canopy over a paved path.
+  Furniture: None prominently in frame, but a wooden bench is visible further down the path.
+  Decor: Fallen autumn leaves scattered on the path and grass.
+
+CHARACTER:
+  Action: The avatar walks slowly and gracefully along the path towards the camera, holding her water bottle and Allbirds tote bag. She initially looks thoughtful, then makes soft eye contact with the camera and offers a warm, inviting smile.
+  Gestures: Subtle swing of the arms as she walks, a gentle nod as she makes eye contact.
+  Expression: Thoughtful, transitioning to warm and inviting.
+  Smile: Yes
+  Eye Contact: Direct eye contact with the lens, warm and engaging.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "Ever wish your shoes offered lasting comfort, without compromising your values?"
+
+MUSIC / SFX:
+  Music: Light, uplifting acoustic instrumental with a mid-tempo feel.
+  SFX: Soft, subtle footsteps on the paved path, distant rustling of leaves.
+  Ambience: Gentle park ambience: distant birdsong, very subtle breeze.
+
+ON-SCREEN TEXT:
+  Captions: "Ever wish your shoes offered lasting comfort, without compromising your values?"
+
+GENERATIVE VIDEO PROMPT:
+  A Steadicam Medium Shot shot on a 50mm prime lens, Tracking slightly backward, maintaining a consistent distance as the avatar approaches, creating a sense of natural progression. movement, Rule of thirds, placing the avatar slightly off-center to allow for dynamic composition. framing. Environment: Natural park setting with mature trees forming a canopy over a paved path.. Lighting: Soft, diffused light coming from above and slightly in front, typical of an overcast day., Neutral, natural daylight.. Presenter: The avatar walks slowly and gracefully along the path towards the camera, holding her water bottle and Allbirds tote bag. She initially looks thoughtful, then makes soft eye contact with the camera and offers a warm, inviting smile.; expression: Thoughtful, transitioning to warm and inviting..
+
+**********************************************************************
+SCENE 2 — Introduce the problem statement, showing a subtle moment of contemplation or everyday wear.
+**********************************************************************
+Timing: 6.0s → 12.0s (6.0s)
+Location: Indoor living/workspace, seated in an armchair (right side of the background image).
+Transition: Cross-dissolve
+
+CAMERA:
+  Type: Static
+  Lens: 85mm portrait lens
+  Distance: Medium Close-up
+  Movement: Static shot, allowing the viewer to focus on her expression and the subtle interaction with her shoes.
+  Framing: Rule of thirds, framing her face and upper body, with her feet/shoes visible in the lower third.
+  Angle: Eye-level, capturing her natural seated posture.
+  Focus: Shallow depth of field, sharp on the avatar's face and foreground elements (shoes), with a soft blur on the background furniture.
+
+LIGHTING:
+  Direction: Soft, diffused light coming from the large windows on the right, casting gentle, elongated shadows.
+  Temperature: Neutral daylight with a slight warmth.
+  Softness: Soft, diffused light, creating smooth transitions between light and shadow.
+  Intensity: Natural ambient light, comfortable and inviting.
+  Weather: Overcast.
+
+ENVIRONMENT:
+  Architecture: Modern interior with clean lines, large windows, and light-colored walls.
+  Furniture: Light grey upholstered armchair, wooden side table, a section of the wooden floor.
+  Decor: A soft throw draped over the armchair, a potted plant visible in the background.
+
+CHARACTER:
+  Action: The avatar is seated comfortably in one of the light grey armchairs. She might be gently wiggling her toes or subtly adjusting her foot, looking down at her shoe with a thoughtful or slightly pensive expression, conveying the everyday considerations of footwear.
+  Gestures: A slight tilt of the head, a subtle shift in posture, perhaps a gentle touch to her shoe.
+  Expression: Pensive, thoughtful, slightly contemplative.
+  Smile: No
+  Eye Contact: Looking down at her shoes or gazing out the window, avoiding direct eye contact.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "Too often, footwear means choosing between true comfort, elegant style, or a commitment to our planet. It’s a choice you shouldn't have to make."
+
+MUSIC / SFX:
+  Music: Continues with the light acoustic instrumental, slightly subdued.
+  SFX: Subtle rustle of clothing, a soft sigh.
+  Ambience: Quiet indoor hum, very distant city sounds (subtle).
+
+ON-SCREEN TEXT:
+  Captions: "Footwear: Comfort, Style, or Planet? You shouldn't have to choose."
+
+GENERATIVE VIDEO PROMPT:
+  A Static Medium Close-up shot on a 85mm portrait lens lens, Static shot, allowing the viewer to focus on her expression and the subtle interaction with her shoes. movement, Rule of thirds, framing her face and upper body, with her feet/shoes visible in the lower third. framing. Environment: Modern interior with clean lines, large windows, and light-colored walls.. Lighting: Soft, diffused light coming from the large windows on the right, casting gentle, elongated shadows., Neutral daylight with a slight warmth.. Presenter: The avatar is seated comfortably in one of the light grey armchairs. She might be gently wiggling her toes or subtly adjusting her foot, looking down at her shoe with a thoughtful or slightly pensive expression, conveying the everyday considerations of footwear.; expression: Pensive, thoughtful, slightly contemplative..
+
+**********************************************************************
+SCENE 3 — Introduce the Allbirds product as the solution, highlighting its natural materials.
+**********************************************************************
+Timing: 12.0s → 18.0s (6.0s)
+Location: Indoor living/workspace, near the wooden table or shelves (right side of the background image).
+Transition: Cut
+
+CAMERA:
+  Type: Tripod
+  Lens: 35mm
+  Distance: Close-up, then slight pull back to Medium Shot
+  Movement: Begins as a close-up on the shoe and her hands, then a very slow, controlled pull-back to reveal her face and upper body, emphasizing the connection between her and the product.
+  Framing: Centered on the product initially, then rule of thirds for the wider shot, with the shoe still a primary focus.
+  Angle: Eye-level, allowing a clear view of the product and her interaction.
+  Focus: Shallow depth of field, sharp on the shoe and her hands, then transitions to sharp on her face as the camera pulls back, with the background softly blurred.
+
+LIGHTING:
+  Direction: Soft light from the windows on the right, creating gentle highlights on the shoe's material.
+  Temperature: Neutral to slightly warm daylight.
+  Softness: Soft, diffused light, highlighting the textures of the shoe.
+  Intensity: Natural ambient light.
+  Weather: Overcast.
+
+ENVIRONMENT:
+  Architecture: Modern interior, featuring a glimpse of the wooden table and shelves.
+  Furniture: Edge of a wooden table or shelf, background elements of the living space.
+  Decor: A small potted plant or book might be subtly visible on the table/shelf.
+
+CHARACTER:
+  Action: The avatar gracefully picks up one of the Allbirds shoes, holding it gently in her hands. She turns it slightly, allowing the camera to capture its design and texture. Her expression is one of appreciation and satisfaction.
+  Gestures: Delicate handling of the shoe, a subtle rotation to showcase its features.
+  Expression: Appreciative, satisfied, gentle.
+  Smile: Subtle
+  Eye Contact: Focused on the shoe, then briefly looks up with a soft, knowing glance towards the camera.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "Step into Allbirds. Our lifestyle collection redefines comfort, crafted with the natural elegance of merino wool, eucalyptus, and sugar cane."
+
+MUSIC / SFX:
+  Music: Acoustic instrumental continues, slightly more prominent.
+  SFX: Soft rustle as she handles the shoe, gentle ambient room tone.
+  Ambience: Quiet indoor hum.
+
+ON-SCREEN TEXT:
+  Captions: "Allbirds: Natural Comfort. Merino Wool. Eucalyptus. Sugar Cane."
+  Headlines: "Step into Allbirds."
+  Product Highlights: Crafted with natural elegance.
+
+GENERATIVE VIDEO PROMPT:
+  A Tripod Close-up, then slight pull back to Medium Shot shot on a 35mm lens, Begins as a close-up on the shoe and her hands, then a very slow, controlled pull-back to reveal her face and upper body, emphasizing the connection between her and the product. movement, Centered on the product initially, then rule of thirds for the wider shot, with the shoe still a primary focus. framing. Environment: Modern interior, featuring a glimpse of the wooden table and shelves.. Lighting: Soft light from the windows on the right, creating gentle highlights on the shoe's material., Neutral to slightly warm daylight.. Presenter: The avatar gracefully picks up one of the Allbirds shoes, holding it gently in her hands. She turns it slightly, allowing the camera to capture its design and texture. Her expression is one of appreciation and satisfaction.; expression: Appreciative, satisfied, gentle..
+
+**********************************************************************
+SCENE 6 — Showcase the benefits of the shoes through natural movement and effortless style.
+**********************************************************************
+Timing: 18.0s → 24.0s (6.0s)
+Location: Indoor living/workspace, walking across the wooden floor (right side of the background image).
+Transition: Cut
+
+CAMERA:
+  Type: Slider
+  Lens: 50mm prime
+  Distance: Medium Shot
+  Movement: Low-angle tracking shot, following her feet and lower legs as she walks, then smoothly panning up to capture her face and full stride.
+  Framing: Initially focused on her feet within the lower third, then transitioning to a balanced, rule-of-thirds composition as it pans up.
+  Angle: Low-angle initially, rising to eye-level as it pans up, emphasizing the shoes' connection to comfortable movement.
+  Focus: Sharp on her feet and the shoes as they move, maintaining sharpness on her face during the pan up, with the background softly blurred.
+
+LIGHTING:
+  Direction: Soft, even light from the windows, creating subtle highlights on the wooden floor and her movement.
+  Temperature: Neutral daylight.
+  Softness: Soft, diffused light, ideal for capturing movement without harsh shadows.
+  Intensity: Natural ambient light.
+  Weather: Overcast.
+
+ENVIRONMENT:
+  Architecture: Modern interior with spacious wooden flooring and subtle background elements of the room.
+  Furniture: Glimpses of furniture (chairs, tables) in the background, out of focus.
+  Decor: Minimalist, creating a clean backdrop for the movement.
+
+CHARACTER:
+  Action: The avatar walks gracefully and effortlessly across the wooden floor, demonstrating the lightness and comfort of the shoes. Her posture is upright and relaxed, and she might cast a quick, satisfied glance down at her feet.
+  Gestures: Natural arm swing, confident and fluid movement.
+  Expression: Relaxed, confident, satisfied.
+  Smile: Subtle
+  Eye Contact: Gazing forward, then a brief, satisfied glance down at her feet.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "Experience effortless lightness, breathable softness, and support for your every journey. Allbirds offers timeless style that feels as good as it looks, day after day."
+
+MUSIC / SFX:
+  Music: Acoustic instrumental becomes slightly more upbeat, reflecting the ease of movement.
+  SFX: Soft, barely audible footsteps on the wooden floor, a gentle swish of fabric.
+  Ambience: Quiet indoor hum.
+
+ON-SCREEN TEXT:
+  Captions: "Effortless Lightness. Breathable Softness. Timeless Style."
+  Product Highlights: Support for your every journey.
+
+GENERATIVE VIDEO PROMPT:
+  A Slider Medium Shot shot on a 50mm prime lens, Low-angle tracking shot, following her feet and lower legs as she walks, then smoothly panning up to capture her face and full stride. movement, Initially focused on her feet within the lower third, then transitioning to a balanced, rule-of-thirds composition as it pans up. framing. Environment: Modern interior with spacious wooden flooring and subtle background elements of the room.. Lighting: Soft, even light from the windows, creating subtle highlights on the wooden floor and her movement., Neutral daylight.. Presenter: The avatar walks gracefully and effortlessly across the wooden floor, demonstrating the lightness and comfort of the shoes. Her posture is upright and relaxed, and she might cast a quick, satisfied glance down at her feet.; expression: Relaxed, confident, satisfied..
+
+**********************************************************************
+SCENE 5 — Build trust through the brand's commitment to sustainability and deliver a clear call to action.
+**********************************************************************
+Timing: 24.0s → 30.0s (6.0s)
+Location: Indoor living/workspace, standing by a large window (right side of the background image).
+Transition: Cut
+
+CAMERA:
+  Type: Tripod
+  Lens: 50mm prime
+  Distance: Medium Shot
+  Movement: Static shot, holding steady to emphasize stability and the direct connection with the viewer.
+  Framing: Rule of thirds, framing her to allow for clear placement of the CTA text and brand logo.
+  Angle: Eye-level, creating a sense of direct engagement and trustworthiness.
+  Focus: Sharp on the avatar's face and the Allbirds tote bag, with the natural light from the window softly blurring the background.
+
+LIGHTING:
+  Direction: Soft, diffused light coming directly from the large window behind/to the side of her, creating a gentle halo effect and flattering illumination.
+  Temperature: Neutral daylight, slightly brightened by the window.
+  Softness: Soft, diffused light, emphasizing a natural and approachable look.
+  Intensity: Natural ambient light, slightly enhanced by the window's proximity.
+  Weather: Overcast.
+
+ENVIRONMENT:
+  Architecture: Modern interior with a prominent large window, showcasing clean lines and open space.
+  Furniture: Subtle background elements of the room, such as a distant armchair or shelves, softly blurred.
+  Decor: Minimalist, allowing the focus to remain on the avatar and the brand message.
+
+CHARACTER:
+  Action: The avatar stands confidently by a large window, holding the Allbirds tote bag (logo clearly visible) in one hand. She makes direct, warm eye contact with the camera, offering a genuine and reassuring smile, perhaps a subtle nod of affirmation.
+  Gestures: Confident posture, slight shift of weight, a subtle nod.
+  Expression: Confident, reassuring, genuine, and inviting.
+  Smile: Yes
+  Eye Contact: Direct, confident, and warm eye contact with the lens.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "We're dedicated to a near-zero carbon footprint, proving comfort and conscious care for the earth can walk hand-in-hand. Feel good, inside and out. Ready to embrace comfort that aligns with your thoughtful lifestyle? Tap 'Learn More' to discover your perfect pair at Allbirds."
+
+MUSIC / SFX:
+  Music: Acoustic instrumental gently swells, then fades slightly to allow the CTA voiceover to be clear.
+  SFX: Subtle, reassuring ambient room tone.
+  Ambience: Quiet indoor hum.
+
+ON-SCREEN TEXT:
+  Captions: "Near-Zero Carbon Footprint. Comfort & Conscious Care."
+  Headlines: "Feel good, inside and out."
+  Product Highlights: Tap 'Learn More' to discover your perfect pair.
+
+GENERATIVE VIDEO PROMPT:
+  A Tripod Medium Shot shot on a 50mm prime lens, Static shot, holding steady to emphasize stability and the direct connection with the viewer. movement, Rule of thirds, framing her to allow for clear placement of the CTA text and brand logo. framing. Environment: Modern interior with a prominent large window, showcasing clean lines and open space.. Lighting: Soft, diffused light coming directly from the large window behind/to the side of her, creating a gentle halo effect and flattering illumination., Neutral daylight, slightly brightened by the window.. Presenter: The avatar stands confidently by a large window, holding the Allbirds tote bag (logo clearly visible) in one hand. She makes direct, warm eye contact with the camera, offering a genuine and reassuring smile, perhaps a subtle nod of affirmation.; expression: Confident, reassuring, genuine, and inviting..
+
+------------------------------------------------------------------------------
+24. ENDING / CALL TO ACTION
+------------------------------------------------------------------------------
+- End Screen: Allbirds · Ready to embrace comfort that aligns with your thoughtful lifestyle? Tap 'Learn More' to discover your perfect pair at Allbirds.
+- CTA Text: Ready to embrace comfort that aligns with your thoughtful lifestyle? Tap 'Learn More' to discover your perfect pair at Allbirds.
+
+
+------------------------------------------------------------------------------
+25. RENDERING SETTINGS
+------------------------------------------------------------------------------
+- Platform: Instagram Reels
+- Resolution: 1080x1920
+- FPS: 30
+- Aspect Ratio: 9:16
+- Codec: H.264 High / H.265 optional for archive
+- HDR: False
+- Bitrate: 8–15 Mbps for 1080p delivery
+- Output Format: mp4
+- Compression: H.264 high profile
+- Duration: 30
+
+------------------------------------------------------------------------------
+26. PLATFORM OPTIMIZATION
+------------------------------------------------------------------------------
+- Instagram: aspect=9:16; length=15–30s preferred; notes=Captions on; first 3s hook critical
+- Youtube: aspect=16:9 or 9:16 Shorts; length=30s+ ok; notes=End screen + cards
+- Tiktok: aspect=9:16; length=15–30s; notes=Native feel, fast hook
+- Facebook: aspect=1:1 or 9:16; length=15–30s; notes=Captions mandatory; silent-autoplay
+- Linkedin: aspect=1:1 or 16:9; length=15–30s; notes=Professional tone; soft CTA
+- Pinterest: aspect=9:16 or 2:3; length=15–30s; notes=Lifestyle stills energy
+- Website: aspect=9:16; length=30s; notes=Hero banner / PDP embed
+- Heygen: aspect=9:16; length=30s; notes=talking_photo + image background payload
+- Primary Platform: Instagram Reels
+
+------------------------------------------------------------------------------
+27. PROVIDER SETTINGS
+------------------------------------------------------------------------------
+- heygen: FILLED
+- gemini_video: STUB (reserved)
+- veo: STUB (reserved)
+- runway: STUB (reserved)
+- kling: STUB (reserved)
+- pika: STUB (reserved)
+- luma: STUB (reserved)
+  HeyGen avatar: history:73bdf498787a:avatar
+  HeyGen voice: en-GB-SoniaNeural
+  HeyGen resolution: 1080x1920
+  HeyGen scenes: 5
+
+------------------------------------------------------------------------------
+28. AI PROMPT PACKAGE
+------------------------------------------------------------------------------
+MASTER PROMPT:
+  Create a 30s 9:16 commercial for Allbirds. Objective: Sales & Conversions. USP: Allbirds provides a footwear / lifestyle collection, positioning itself as the creator of. Presenter matching Eco-Conscious Comfort Seeker. Visual style: Modern ecommerce, clean, natural, and inviting.. End with CTA: Ready to embrace comfort that aligns with your thoughtful lifestyle? Tap 'Learn More' to discover your perfect pair at Allbirds..
+
+NEGATIVE PROMPT:
+  Do not change wardrobe mid-video; do not invent new background architecture; no distorted hands/faces; no watermark; no competing logos; no oversaturated grade; no text overlapping face; no inconsistent lighting direction.
+
+CAMERA PROMPT: Arri Alexa Mini LF, 50mm prime, ISO 400, f/2.8, shutter 1/60, WB Daylight, 30fps, Adherence to the rule of thirds, utilizing environmental leading lines to guide the viewer's eye.
+LIGHTING PROMPT: Key: Soft, diffused light coming from above and slightly in front, typical of an overcast day.; Fill: Natural ambient light, bright but not harsh.; Temp: Neutral, natural daylight.; Softness: Soft, diffused light with very subtle, gentle shadows.
+MOTION PROMPT: Body: Poised, comfortable posture with weight evenly distributed, emanating quiet confidence.; Head: Gentle, purposeful head turns to engage with the environment or directly with the camera.; Eyes: Direct eye contact when addressing the camera, otherwise a natural, inquisitive gaze within the scene.; Idle: Micro-movements to avoid robotic stillness
+VOICE PROMPT: Sonia (UK Female - Editorial) (female, British English), style: Effortless, calm, and informative, reflecting the brand's commitment to natural materials and carbon footprint reduction., speed 1.0, energy Balanced and engaging
+BACKGROUND PROMPT: Modern, minimalist interior with large, tall windows and clean architectural lines, juxtaposed with a natural outdoor park setting featuring mature deciduous trees lining a paved path., Multifunctional living/workspace and a public park., Indoor: Wooden shelving units, two light grey upholstered armchairs with textured throws, wooden side tables, a simple wooden dining/work table, and a light-colored desk chair. Outdoor: A traditional wooden park bench., Calm, serene, comfortable, natural, and peaceful, conveying a sense of thoughtful living and connection with nature., Overcast and diffused, indicating soft, even natural light without harsh shadows, consistent in both indoor and outdoor settings., Neutral, natural daylight.
+
+SCENE PROMPTS:
+  Scene 1: Medium Shot Steadicam on 50mm prime, Tracking slightly backward, maintaining a consistent distance as the avatar approaches, creating a sense of natural progression., Neutral, natural daylight. light from Soft, diffused light coming from above and slightly in front, typical of an overcast day.. Presenter The avatar walks slowly and gracefully along the path towards the camera, holding her water bottle and Allbirds tote bag. She initially looks thoughtful, then makes soft eye contact with the camera and offers a warm, inviting smile., Thoughtful, transitioning to warm and inviting., in Natural park setting with mature trees forming a canopy over a paved path..
+  Scene 2: Medium Close-up Static on 85mm portrait lens, Static shot, allowing the viewer to focus on her expression and the subtle interaction with her shoes., Neutral daylight with a slight warmth. light from Soft, diffused light coming from the large windows on the right, casting gentle, elongated shadows.. Presenter The avatar is seated comfortably in one of the light grey armchairs. She might be gently wiggling her toes or subtly adjusting her foot, looking down at her shoe with a thoughtful or slightly pensive expression, conveying the everyday considerations of footwear., Pensive, thoughtful, slightly contemplative., in Modern interior with clean lines, large windows, and light-colored walls..
+  Scene 3: Close-up, then slight pull back to Medium Shot Tripod on 35mm, Begins as a close-up on the shoe and her hands, then a very slow, controlled pull-back to reveal her face and upper body, emphasizing the connection between her and the product., Neutral to slightly warm daylight. light from Soft light from the windows on the right, creating gentle highlights on the shoe's material.. Presenter The avatar gracefully picks up one of the Allbirds shoes, holding it gently in her hands. She turns it slightly, allowing the camera to capture its design and texture. Her expression is one of appreciation and satisfaction., Appreciative, satisfied, gentle., in Modern interior, featuring a glimpse of the wooden table and shelves..
+  Scene 6: Medium Shot Slider on 50mm prime, Low-angle tracking shot, following her feet and lower legs as she walks, then smoothly panning up to capture her face and full stride., Neutral daylight. light from Soft, even light from the windows, creating subtle highlights on the wooden floor and her movement.. Presenter The avatar walks gracefully and effortlessly across the wooden floor, demonstrating the lightness and comfort of the shoes. Her posture is upright and relaxed, and she might cast a quick, satisfied glance down at her feet., Relaxed, confident, satisfied., in Modern interior with spacious wooden flooring and subtle background elements of the room..
+  Scene 5: Medium Shot Tripod on 50mm prime, Static shot, holding steady to emphasize stability and the direct connection with the viewer., Neutral daylight, slightly brightened by the window. light from Soft, diffused light coming directly from the large window behind/to the side of her, creating a gentle halo effect and flattering illumination.. Presenter The avatar stands confidently by a large window, holding the Allbirds tote bag (logo clearly visible) in one hand. She makes direct, warm eye contact with the camera, offering a genuine and reassuring smile, perhaps a subtle nod of affirmation., Confident, reassuring, genuine, and inviting., in Modern interior with a prominent large window, showcasing clean lines and open space..
+
+------------------------------------------------------------------------------
+29. VALIDATION REPORT
+------------------------------------------------------------------------------
+- Passed: True
+- Summary: All critical quality checks passed (score 96/100)
+- Overall Score: 96/100
+  [PASS] cta_present: CTA text is present
+  [PASS] scenes_count: Expected 5 scenes, found 5
+  [PASS] duration_correct: Scene durations sum to 30.0s (target 30s)
+  [PASS] length: Length check 30s vs 30s
+  [PASS] platform_compatible: Platform=Instagram Reels, aspect=9:16
+  [PASS] brand_match: Brand 'Allbirds' consistent across sections
+  [PASS] brand_consistency: Brand consistency alias
+  [PASS] persona_match: Persona 'Eco-Conscious Comfort Seeker' consistent
+  [PASS] persona_consistency: Persona consistency alias
+  [PASS] dialogue_match: Every scene has dialogue or voiceover
+  [PASS] dialogue_consistency: Dialogue continuity alias
+  [PASS] grammar: Core marketing copy blocks present and non-trivial
+  [PASS] camera_match: All scenes include camera specs
+  [PASS] camera_continuity: Camera continuity alias
+  [PASS] scene_match: Scenes have purposes defined
+  [WARN] lighting_continuity: Lighting gaps=[] unique_directions=['soft, diffused light coming from above and slightly in front, typical of an overcast day.', "soft light from the windows on the right, creating gentle highlights on the shoe's material.", 'soft, diffused light coming directly from the large window behind/to the side of her, creating a gentle halo effect and flattering illumination.', 'soft, diffused light coming from the large windows on the right, casting gentle, elongated shadows.', 'soft, even light from the windows, creating subtle highlights on the wooden floor and her movement.']
+  [PASS] clothing_continuity: Wardrobe continuity rule and appearance defined
+  [PASS] background_continuity: Background analysis and per-scene environment present
+  [PASS] product_consistency: Products section present
+  [PASS] creative_strategy: Creative strategy defined
+  [PASS] prompt_quality: Prompt package master + negative prompts present
+  [PASS] character_dna: Character DNA present
+  [PASS] scene_continuity: Scene continuity rules present
+
+------------------------------------------------------------------------------
+30. ASSET MANIFEST
+------------------------------------------------------------------------------
+- Avatar: history:73bdf498787a:avatar
+- Background: history:73bdf498787a:background
+- Logo: brand:Allbirds:logo
+- Product Images: Footwear / lifestyle collection
+- Icons: brand icon set (minimal line)
+- Music: Light acoustic, ambient, or lo-fi instrumental music.
+- Voice: en-GB-SoniaNeural
+- Fonts: primary: Brand sans-serif display, secondary: Clean editorial sans, captions: Bold geometric sans for mobility readability
+- Animations: caption fade / logo bumper
+
+------------------------------------------------------------------------------
+31. ANALYTICS METADATA
+------------------------------------------------------------------------------
+- Campaign ID: 73bdf498787a
+- Version: 2.0.0
+- Generation Time: 2026-07-16T09:10:22.549283+00:00
+- LLM Used: gemini-2.5-flash
+- Prompt Version: creative_package.v3
+- Model Version: gemini-2.5-flash
+- Language: English
+- Country: United Kingdom
+- Created By: ADNOVA Creative Director Pipeline
+- KPI: Sales & Conversions
+
+------------------------------------------------------------------------------
+32. FUTURE EXPANSION (RESERVED)
+------------------------------------------------------------------------------
+- Lip Sync: Planned — provider-specific lip sync pass
+- Subtitles: Planned — auto SRT/VTT export
+- Translations: Planned — multi-language package fork
+- A/B Variants: Planned — hook/CTA variants
+- Multiple Presenters: Planned — multi-avatar cutdowns
+- Interactive Video: Planned — clickable CTA layers
+- Localization: Planned — region currency/legal overlays
+- Dynamic CTA: Planned — feed-driven CTA swap
+
+------------------------------------------------------------------------------
+33. DIRECTOR NOTES
+------------------------------------------------------------------------------
+Produce a complete 30-second commercial for Allbirds on Instagram Reels, aspect 9:16. Lock wardrobe, lighting direction, and background architecture. Deliver presenter DNA for Eco-Conscious Comfort Seeker with voice Sonia (UK Female - Editorial). Hero product: Footwear / lifestyle collection. End on logo + CTA: "Ready to embrace comfort that aligns with your thoughtful lifestyle? Tap 'Learn More' to discover your perfect pair at Allbirds.".
+
+==============================================================================
+END OF MASTER COMMERCIAL VIDEO GENERATION SCRIPT
+==============================================================================

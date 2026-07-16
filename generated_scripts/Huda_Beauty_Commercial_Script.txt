@@ -1,0 +1,877 @@
+==============================================================================
+MASTER COMMERCIAL VIDEO GENERATION SCRIPT
+A–Z Complete Production Bible (Single Source Document)
+==============================================================================
+
+TITLE: Huda Beauty — Promote Huda Beauty Beauty / cosmetics collection and drive conversions
+PACKAGE ID: pkg_ff93826c372f
+SCHEMA: creative_package.v3
+CREATED: 2026-07-16T09:13:59.647745+00:00
+VERSION: 2.0.0
+AGENCY: ADNOVA
+LANGUAGE: English | COUNTRY: United Arab Emirates | REGION: 
+
+------------------------------------------------------------------------------
+0. CREATIVE BRIEF
+------------------------------------------------------------------------------
+- Campaign Objective: Sales & Conversions
+- Primary Message: Unlock your ultimate glow with Huda Beauty! Explore our full, trending collection, from iconic makeup to essential skincare.
+- Secondary Message: Enjoy FREE International shipping on all orders over $75, exclusive early access to new launches, and exciting bonus gifts!
+- Key Takeaway: Unlock your ultimate glow with Huda Beauty! Explore our full, trending collection, from iconic makeup to essential skincare.
+- Target Emotion: Desire + confidence after the brand solution
+- Brand Promise: Shop the full Huda Beauty makeup collection and get free International shipping on all orders over $75.
+- Success KPI: Sales & Conversions lift within campaign window
+- Video Goal: Promote Huda Beauty Beauty / cosmetics collection and drive conversions
+
+------------------------------------------------------------------------------
+1. PROJECT METADATA
+------------------------------------------------------------------------------
+- Project Name: Huda Beauty — Promote Huda Beauty Beauty / cosmetics collection and drive conversions
+- Project ID: pkg_ff93826c372f
+- Brand: Huda Beauty
+- Campaign ID: 9ae59adbbd5b
+- Client: Huda Beauty
+- Campaign Owner: ADNOVA Creative Director
+- Timezone: UTC
+- Schema: creative_package.v3
+
+------------------------------------------------------------------------------
+2. CAMPAIGN & PLATFORM SPECIFICATIONS
+------------------------------------------------------------------------------
+- Campaign Goal: Promote Huda Beauty Beauty / cosmetics collection and drive conversions
+- Campaign Type: Product Showcase
+- Marketing Objective: Sales & Conversions
+- Visual Style: modern ecommerce
+- Target Platform: Instagram Reels
+- Duration: 30 seconds
+- Aspect Ratio: 9:16
+- Resolution: 1080x1920
+- FPS: 30
+- Codec: H.264 High / H.265 optional for archive
+- HDR: False
+- Color Space: Rec.709
+- Bitrate: 8–15 Mbps for 1080p delivery
+- Output Format: mp4
+- Compression: H.264 high profile
+- Safe Area: Keep critical text within 10% margins
+- CTA: Learn More
+
+------------------------------------------------------------------------------
+3. BRAND INTELLIGENCE
+------------------------------------------------------------------------------
+- Brand Name: Huda Beauty
+- Industry: cosmetics
+- USP: Shop the full Huda Beauty makeup collection and get free International shipping on all orders over $75.
+- Personality: Trending in Contour & Highlight, Friendly, Confident, Modern
+- Tone: Trending in Contour & Highlight
+- Brand Voice: Trending in Contour & Highlight, Friendly, Confident, Modern, Beauty Expert, Playful
+- Colors: #ffffff, #000000, #eb3986, #666666, #dddddd, #b8b8b8, #0038ff, #f8f6f3
+- Logo Rules: Use official brand logo on end screen; maintain clear space; never cover presenter face.
+
+------------------------------------------------------------------------------
+4. PRODUCT INTELLIGENCE
+------------------------------------------------------------------------------
+
+PRODUCT 1 (HERO)
+- Product Name: Beauty / cosmetics collection
+- SKU: Huda Beauty-HERO-001
+- Category: cosmetics
+- Variants: Skincare, Fragrance, Gifts & Sets, MINIS, Brushes & Accessories
+- Hero Product: True
+- Benefits: Enjoy FREE International shipping on all orders over $75, exclusive early access to new launches, and exciting bonus gifts!
+- Pain Points Solved: We also may provide you with additional information when we collect personal data, where we feel it would be helpful, more relevant and timely
+- Price Position: Accessible premium
+- Visual Priority: Primary — keep product readable in MCU/CU shots
+- Product Placement Rules: Hold or frame product clear of face; do not obscure logo; maintain brand orientation.
+
+PRODUCT 2
+- Product Name: Skincare
+- SKU: Huda Beauty-SEC-001
+- Category: cosmetics
+- Hero Product: False
+- Price Position: Supporting assortment
+- Visual Priority: Secondary — appear only if scripted
+- Product Placement Rules: Do not compete with hero product framing.
+
+PRODUCT 3
+- Product Name: Fragrance
+- SKU: Huda Beauty-SEC-002
+- Category: cosmetics
+- Hero Product: False
+- Price Position: Supporting assortment
+- Visual Priority: Secondary — appear only if scripted
+- Product Placement Rules: Do not compete with hero product framing.
+
+PRODUCT 4
+- Product Name: Gifts & Sets
+- SKU: Huda Beauty-SEC-003
+- Category: cosmetics
+- Hero Product: False
+- Price Position: Supporting assortment
+- Visual Priority: Secondary — appear only if scripted
+- Product Placement Rules: Do not compete with hero product framing.
+
+------------------------------------------------------------------------------
+5. AUDIENCE INTELLIGENCE
+------------------------------------------------------------------------------
+- Primary Audience: Savvy Beauty Shopper
+- Age: 42-11
+- Gender: Female
+- Location: United Arab Emirates
+- Income: Budget
+- Lifestyle: Beauty enthusiast, Social media active, Trend conscious, Affordable luxury shopper, Online first, Self-expression focused
+- Buying Behaviour: Free shipping, Exclusive early access to products, Bonus gifts with purchase, VIP membership benefits
+- Pain Points: We also may provide you with additional information when we collect personal data, where we feel it would be helpful, more relevant and timely
+- Motivations: Free shipping, Exclusive early access to products, Bonus gifts with purchase, VIP membership benefits
+- Platforms Used: Instagram Reels
+
+------------------------------------------------------------------------------
+6. PERSONA INTELLIGENCE
+------------------------------------------------------------------------------
+- Name: Savvy Beauty Shopper
+- Age: 42-11
+- Gender: Female
+- Occupation: Relatable professional
+- Lifestyle: Beauty enthusiast, Social media active, Trend conscious, Affordable luxury shopper, Online first, Self-expression focused
+- Fashion: A collared, long-sleeved button-up shirt in a light beige/gold hue with intricate black embroidery on the cuffs, paired with high-waisted, wide-leg trousers in a plum/mauve color.
+- Personality: Trending in Contour & Highlight, Friendly, Confident, Modern, Beauty Expert
+- Speech Style: Energetic, informative, and aligned with current beauty trends, reflecting the 'Trending in Contour & Highlight' voice.
+- Walking Style: Graceful and purposeful (if applicable).
+- Smile Style: Warm, genuine, and confident smile that reflects approachability and sophistication.
+- Confidence: High, approachable
+- Energy: Balanced and engaging
+- Expressions: Empathetic and inviting., Understanding, then confident and inviting., Enthusiastic and generous., Empowering and trustworthy., Enthusiastic and welcoming.
+- Eye Contact: Primarily direct to camera lens
+- Body Language: Open and inviting
+- Accessories: Gold hoop earrings, multiple gold-toned rings on both hands (including a prominent one on the left index finger).
+
+------------------------------------------------------------------------------
+6B. CREATIVE STRATEGY
+------------------------------------------------------------------------------
+- Unique Selling Proposition (USP): Shop the full Huda Beauty makeup collection and get free International shipping on all orders over $75.
+- Emotional Hook: Ever feel like you're missing out on the best beauty finds, or paying too much to get them?
+- Emotional Journey: Curiosity → Tension → Relief → Desire → Trust → Action
+- Desired Viewer Action: Ready to elevate your beauty game? Tap 'Learn More' to discover your next obsession!
+- Success Metric: Sales & Conversions lift within campaign window
+- Brand Promise: Shop the full Huda Beauty makeup collection and get free International shipping on all orders over $75.
+
+------------------------------------------------------------------------------
+7. MARKETING PSYCHOLOGY
+------------------------------------------------------------------------------
+- Pain Points: We also may provide you with additional information when we collect personal data, where we feel it would be helpful, more relevant and timely
+- Motivations: Free shipping, Exclusive early access to products, Bonus gifts with purchase, VIP membership benefits
+
+AIDA:
+  - Attention: Ever feel like you're missing out on the best beauty finds, or paying too much to get them?
+  - Interest: It's frustrating when your beauty routine feels incomplete, and finding everything you need, with great value, is a constant hunt.
+  - Desire: Enjoy FREE International shipping on all orders over $75, exclusive early access to new launches, and exciting bonus gifts!
+  - Action: Ready to elevate your beauty game? Tap 'Learn More' to discover your next obsession!
+PAS:
+  - Problem: It's frustrating when your beauty routine feels incomplete, and finding everything you need, with great value, is a constant hunt.
+  - Agitate: Ever feel like you're missing out on the best beauty finds, or paying too much to get them?
+  - Solve: Unlock your ultimate glow with Huda Beauty! Explore our full, trending collection, from iconic makeup to essential skincare.
+BAB:
+  - Before: It's frustrating when your beauty routine feels incomplete, and finding everything you need, with great value, is a constant hunt.
+  - After: Enjoy FREE International shipping on all orders over $75, exclusive early access to new launches, and exciting bonus gifts!
+  - Bridge: Unlock your ultimate glow with Huda Beauty! Explore our full, trending collection, from iconic makeup to essential skincare.
+FAB:
+  - Features: Unlock your ultimate glow with Huda Beauty! Explore our full, trending collection, from iconic makeup to essential skincare.
+  - Advantages: Enjoy FREE International shipping on all orders over $75, exclusive early access to new launches, and exciting bonus gifts!
+  - Benefits: Enjoy FREE International shipping on all orders over $75, exclusive early access to new launches, and exciting bonus gifts!
+StoryBrand:
+  - Hero: Savvy Beauty Shopper
+  - Problem: It's frustrating when your beauty routine feels incomplete, and finding everything you need, with great value, is a constant hunt.
+  - Guide: Huda Beauty
+  - Plan: Unlock your ultimate glow with Huda Beauty! Explore our full, trending collection, from iconic makeup to essential skincare.
+  - Call To Action: Ready to elevate your beauty game? Tap 'Learn More' to discover your next obsession!
+  - Success: Enjoy FREE International shipping on all orders over $75, exclusive early access to new launches, and exciting bonus gifts!
+  - Failure Avoided: It's frustrating when your beauty routine feels incomplete, and finding everything you need, with great value, is a constant hunt.
+Hero Journey:
+  - Ordinary World: Beauty enthusiast, Social media active, Trend conscious, Affordable luxury shopper
+  - Call To Adventure: Ever feel like you're missing out on the best beauty finds, or paying too much to get them?
+  - Mentor Brand: Huda Beauty
+  - Trials: It's frustrating when your beauty routine feels incomplete, and finding everything you need, with great value, is a constant hunt.
+  - Reward: Enjoy FREE International shipping on all orders over $75, exclusive early access to new launches, and exciting bonus gifts!
+  - Return With Elixir: Ready to elevate your beauty game? Tap 'Learn More' to discover your next obsession!
+- Social Proof: Join millions of beauty enthusiasts worldwide who trust Huda Beauty for their radiant, trending looks.
+- Scarcity: Limited campaign offer window
+- Authority: cosmetics credibility via brand story and trust line
+- Trust Signals: Join millions of beauty enthusiasts worldwide who trust Huda Beauty for their radiant, trending looks., Shop the full Huda Beauty makeup collection and get free International shipping on all orders over $75.
+- Loss Aversion: Without action, viewer stays stuck with: It's frustrating when your beauty routine feels incomplete, and finding everything you need, with great value, is a constant hunt.
+
+------------------------------------------------------------------------------
+8. BRAND VISUAL IDENTITY
+------------------------------------------------------------------------------
+- Primary Colors: #ffffff, #000000, #eb3986
+- Secondary Colors: #666666, #dddddd, #b8b8b8
+- Accent Colors: #0038ff, #f8f6f3
+- Typography: primary: Brand sans-serif display, secondary: Clean editorial sans, captions: Bold geometric sans for mobility readability
+- Logo Rules: Use official brand logo on end screen; maintain clear space; never cover presenter face.
+- Logo Placement: End screen centered; optional lower-third watermark reserved; never cover presenter face
+- Icon Style: Minimal line icons matching brand weight
+- Illustration Style: Clean commercial photography-first; minimal illustration
+- Overlay Style: High-contrast captions on soft dark scrim; brand-palette accents only
+- Visual Mood: modern ecommerce
+- Graphic Style: Clean commercial overlays, high contrast text on soft scrim
+- Animation Style: Subtle fade / slide-up captions; logo soft-ease end bumper
+- Brand Guidelines: Use only brand palette hex values on overlays, Maintain wardrobe and lighting continuity across scenes, Logo only on end screen unless scripted, Captions respect 10% safe margins, Brand voice traits: Trending in Contour & Highlight, Friendly, Confident, Modern, Beauty Expert, Playful
+- Brand Consistency Rules: Use only brand palette hex values on overlays, Maintain wardrobe and lighting continuity across scenes, Logo only on end screen unless scripted, Captions respect 10% safe margins
+
+------------------------------------------------------------------------------
+9. CHARACTER DNA
+------------------------------------------------------------------------------
+- Role: Brand spokesperson / ideal-customer presenter
+- Occupation: Relatable professional
+- Energy: Balanced and engaging
+- Confidence: High, approachable
+- Personality: Trending in Contour & Highlight, Friendly, Confident, Modern, Beauty Expert
+- Speech Style: Energetic, informative, and aligned with current beauty trends, reflecting the 'Trending in Contour & Highlight' voice.
+- Speaking Style: Energetic, informative, and aligned with current beauty trends, reflecting the 'Trending in Contour & Highlight' voice.
+- Lifestyle: Beauty enthusiast, Social media active, Trend conscious, Affordable luxury shopper, Online first, Self-expression focused
+- Body Language: Open and inviting
+- Movement Style: Poised, confident, and elegant posture.
+- Walking Style: Graceful and purposeful (if applicable).
+- Gesture Style: Expressive, graceful, used to highlight the product or convey key messages, but never overly dramatic.
+- Eye Contact: Primarily direct to camera lens
+- Smile Type: Warm, genuine, and confident smile that reflects approachability and sophistication.
+- Personality Traits: Trending in Contour & Highlight, Friendly, Confident, Modern, Beauty Expert
+
+------------------------------------------------------------------------------
+10. CHARACTER APPEARANCE
+------------------------------------------------------------------------------
+- Height: Appears to be average to tall.
+- Weight: Slender build.
+- Body Type: Ectomorph/Mesomorph, with a graceful posture.
+- Hair: Long, voluminous, dark brown to black wavy hair.
+- Hair Color: Dark brown/black.
+- Hair Style: Glamorous, loose waves, parted on the side.
+- Eye Color: Dark brown.
+- Skin Tone: Medium olive.
+- Face Shape: Oval.
+- Beard: None.
+- Makeup: Full glam makeup, including smoky eyes, winged eyeliner, well-defined brows, contoured cheeks, highlighter, and nude-toned lips.
+- Nails: Manicured, possibly with a light or natural polish.
+- Jewelry: Gold hoop earrings, multiple gold-toned rings on both hands (including a prominent one on the left index finger).
+- Watch: Gold-toned watch with a metallic link strap on the left wrist.
+- Bag: Dark maroon/plum 'Huda Beauty' branded shopping bag with 'FREE SHIPPING' and '#6f3998' text, placed at her feet.
+- Shoes: Dark open-toed sandals with a low heel.
+- Dress / Outfit: A collared, long-sleeved button-up shirt in a light beige/gold hue with intricate black embroidery on the cuffs, paired with high-waisted, wide-leg trousers in a plum/mauve color.
+- Fabric: Shirt appears to be a soft, possibly silk or satin-blend, and the trousers are a smooth, structured suiting fabric.
+- Brand Color Alignment: #ffffff, #000000, #eb3986, #666666, #dddddd, #b8b8b8, #0038ff, #f8f6f3
+
+------------------------------------------------------------------------------
+11. WARDROBE
+------------------------------------------------------------------------------
+- Primary Outfit: A collared, long-sleeved button-up shirt in a light beige/gold hue with intricate black embroidery on the cuffs, paired with high-waisted, wide-leg trousers in a plum/mauve color.
+- Fabric: Shirt appears to be a soft, possibly silk or satin-blend, and the trousers are a smooth, structured suiting fabric.
+- Accessories: jewelry: Gold hoop earrings, multiple gold-toned rings on both hands (including a prominent one on the left index finger)., watch: Gold-toned watch with a metallic link strap on the left wrist., bag: Dark maroon/plum 'Huda Beauty' branded shopping bag with 'FREE SHIPPING' and '#6f3998' text, placed at her feet., shoes: Dark open-toed sandals with a low heel.
+- Color Alignment: #ffffff, #000000, #eb3986, #666666, #dddddd, #b8b8b8, #0038ff, #f8f6f3
+- Continuity Rule: Identical wardrobe across all scenes unless a scripted change is explicit.
+
+------------------------------------------------------------------------------
+12. ENVIRONMENT PACKAGE
+------------------------------------------------------------------------------
+- Architecture: Modern, luxurious, symmetrical design with classical elements like drapes and tufted furniture.
+- Room: High-end dressing room or a private beauty lounge with vanity stations.
+- Furniture: A central tufted pink velvet sofa with black throw pillows, two white marble vanity tables with rose gold drawers on either side, and tall open shelves with rose gold metallic frames.
+- Plants: None visible.
+- Props: Various makeup products, brushes, and perfume bottles arranged neatly on the vanity tables, decorative glass vases with stoppers, and a chandelier visible in the reflection beyond the central drapes.
+- Weather: Implied interior setting, no direct external view. The lighting suggests a bright, possibly daylight-influenced, but controlled indoor environment.
+- Season: Current / timeless
+- Time of Day: Warm.
+- Mood: Elegant, luxurious, sophisticated, serene, and aspirational.
+- Textures: Polished marble, soft velvet, sheer and textured drapes, reflective metallic (rose gold), glass, and smooth cosmetic packaging.
+- Materials: As visible in background image
+
+------------------------------------------------------------------------------
+12B. BACKGROUND ANALYSIS
+------------------------------------------------------------------------------
+- Architecture: Modern, luxurious, symmetrical design with classical elements like drapes and tufted furniture.
+- Room Type: High-end dressing room or a private beauty lounge with vanity stations.
+- Perspective: Symmetrical, with a central vanishing point leading towards a mirrored wall or opening framed by drapes. Strong leading lines from the floor inlays and shelf structures.
+- Floor: Polished white marble with elegant rose gold/copper metallic inlay strips forming a central pathway.
+- Walls: Predominantly light beige/cream drapes that frame a central mirror or opening, interspersed with sections of white marble and rose gold shelving.
+- Furniture: A central tufted pink velvet sofa with black throw pillows, two white marble vanity tables with rose gold drawers on either side, and tall open shelves with rose gold metallic frames.
+- Plants: None visible.
+- Decor: Various makeup products, brushes, and perfume bottles arranged neatly on the vanity tables, decorative glass vases with stoppers, and a chandelier visible in the reflection beyond the central drapes.
+- Weather: Implied interior setting, no direct external view. The lighting suggests a bright, possibly daylight-influenced, but controlled indoor environment.
+- Lighting: Soft, warm, diffused lighting originating from recessed ceiling lights and prominent vertical LED strips integrated into the rose gold shelving units. The overall temperature is warm, creating an inviting and luxurious glow.
+- Mood: Elegant, luxurious, sophisticated, serene, and aspirational.
+- Textures: Polished marble, soft velvet, sheer and textured drapes, reflective metallic (rose gold), glass, and smooth cosmetic packaging.
+- Materials: As visible in background image
+- Camera Position: Slightly below eye-level, looking straight into the symmetrical room, giving a grand, inviting perspective.
+- Negative Space: Ample open space in the foreground and center, ideal for placing a subject without cluttering the background elements.
+
+------------------------------------------------------------------------------
+13. LIGHTING PACKAGE
+------------------------------------------------------------------------------
+- Key Light: Soft, warm light from overhead and vertical LED strips on either side.
+- Fill Light: Natural ambient light with gentle highlights.
+- Back Light: Subtle separation from background when available in plate
+- Practical Lights: Reuse practicals visible in background image only
+- Natural Light: Controlled indoor.
+- Color Temperature: Warm.
+- Shadow Softness: Soft diffused light.
+- Contrast Ratio: Medium contrast with soft highlights and deep, but not crushed, shadows.
+- Reflection: Avoid specular clips on product packaging
+- Continuity Rule: Keep key direction, temperature, and softness identical across all scenes.
+
+------------------------------------------------------------------------------
+14. CAMERA PACKAGE
+------------------------------------------------------------------------------
+- Camera Body: ARRI ALEXA Mini LF
+- Lens: 50mm prime
+- Focal Length: 50mm
+- ISO: 800
+- Aperture: f/2.0
+- Shutter: 1/50
+- White Balance: Warm
+- FPS: 30
+- Composition: Rule of thirds, utilizing leading lines from the environment for depth.
+- Framing: Ample headroom, looking space, balanced composition.
+- Safe Area: Keep faces, logos, and CTA text inside 10% margins
+- Camera Height: Eye-level or slightly below.
+- Camera Distance: Medium shot to close-up emphasis.
+- Movement: Smooth, controlled, subtle push-ins/pull-outs, or static shots.
+- Shot Type: Medium shot to close-up emphasis.
+- Rule of Thirds: True
+- Leading Lines: Floor inlays, shelf structures, and curtain lines guide the viewer's eye towards the subject and center of the frame.
+
+------------------------------------------------------------------------------
+15. CINEMATIC LANGUAGE
+------------------------------------------------------------------------------
+- Genre: Commercial brand film
+- Visual Style: modern ecommerce, luxurious, clean, aspirational.
+- Film Look: Polished, contemporary commercial with high production value.
+- Color Grade: Warm and rich, emphasizing rose gold and plum tones, with slightly desaturated secondary colors to highlight the brand palette.
+- Contrast: Medium contrast with soft highlights and deep, but not crushed, shadows.
+- Film Stock: Digital clean, high-resolution.
+- Mood: Confident, empowering, sophisticated, inviting.
+- Transitions: Primarily 'Cut' for dynamic pacing, with occasional 'Soft Dissolve' for smoother transitions between specific moments.
+- Pacing: Fast-paced and energetic, suitable for Instagram Reels.
+
+------------------------------------------------------------------------------
+16. SCENE CONTINUITY
+------------------------------------------------------------------------------
+- Character Position: Keep subject framed consistently relative to background vanishing lines
+- Background Continuity: Reuse the same uploaded background plate across all scenes
+- Wardrobe Continuity: Identical wardrobe across all scenes unless a scripted change is explicit.
+- Product Continuity: Same hero product SKU, orientation, and packaging finish throughout
+- Lighting Continuity: Keep key direction, temperature, and softness identical across all scenes.
+- Camera Continuity: Stay within declared lens kit and white balance; avoid unexplained jump cuts in exposure
+- Weather Continuity: Lock weather/atmosphere: Implied interior setting, no direct external view. The lighting suggests a bright, possibly daylight-influenced, but controlled indoor environment.
+- Time Continuity: Lock time of day: Warm.
+
+------------------------------------------------------------------------------
+17. MOTION PACKAGE
+------------------------------------------------------------------------------
+- Body Motion: Poised, confident, and elegant posture.
+- Head Motion: Gentle nods and slight head turns to emphasize points or engage with the camera.
+- Eye Motion: Direct and engaging eye contact with the lens, occasionally shifting glance to the product.
+- Hair Motion: Subtle natural hair movement; no wind unless in plate
+- Fabric Motion: Soft fabric response to gesture only
+- Walking Speed: Graceful and purposeful (if applicable).
+- Breathing: Subtle, calm, and controlled.
+- Blinking: Natural and subtle.
+- Idle Animation: Micro-movements to avoid robotic stillness
+- Talking: Clear, articulate, and engaging delivery with natural inflections and a warm tone.
+- Hand Gestures: Expressive, graceful, used to highlight the product or convey key messages, but never overly dramatic.
+- Smile: Warm, genuine, and confident smile that reflects approachability and sophistication.
+
+------------------------------------------------------------------------------
+18. PRODUCT INTERACTION
+------------------------------------------------------------------------------
+- Holding: Secure and elegant grip, ensuring the product's branding and design are clearly visible.
+- Showing: Presenting the product directly towards the camera, ensuring optimal visibility of the brand and product details.
+- Opening: Graceful and deliberate, revealing the product's contents or features clearly.
+- Using: Demonstrating application with precision and elegance (if applicable).
+- Rotating: Gentle rotation to showcase different angles or features of the product.
+- Picking: Smooth, deliberate, and gentle.
+- Pointing: Pointing to specific features on the product, or to the Huda Beauty bag for benefits like free shipping.
+- Demonstrating: Visually highlighting product benefits through clear presentation and interaction.
+
+------------------------------------------------------------------------------
+19. FULL COMMERCIAL SCRIPT (MARKETING COPY)
+------------------------------------------------------------------------------
+HOOK: Ever feel like you're missing out on the best beauty finds, or paying too much to get them?
+
+PROBLEM: It's frustrating when your beauty routine feels incomplete, and finding everything you need, with great value, is a constant hunt.
+
+SOLUTION: Unlock your ultimate glow with Huda Beauty! Explore our full, trending collection, from iconic makeup to essential skincare.
+
+BENEFITS: Enjoy FREE International shipping on all orders over $75, exclusive early access to new launches, and exciting bonus gifts!
+
+TRUST: Join millions of beauty enthusiasts worldwide who trust Huda Beauty for their radiant, trending looks.
+
+CTA: Ready to elevate your beauty game? Tap 'Learn More' to discover your next obsession!
+
+FULL NARRATION: Ever feel like you're missing out on the best beauty finds, or paying too much to get them? It's frustrating when your beauty routine feels incomplete, and finding everything you need, with great value, is a constant hunt. Unlock your ultimate glow with Huda Beauty! Explore our full, trending collection, from iconic makeup to essential skincare. Enjoy FREE International shipping on all orders over $75, exclusive early access to new launches, and exciting bonus gifts! Join millions of beauty enthusiasts worldwide who trust Huda Beauty for their radiant, trending looks. Ready to elevate your beauty game? Tap 'Learn More' to discover your next obsession!
+
+TIMED VOICEOVER SECTIONS:
+  [Hook | 5s] Ever feel like you're missing out on the best beauty finds, or paying too much to get them?
+  [Problem | 5s] It's frustrating when your beauty routine feels incomplete, and finding everything you need, with great value, is a constant hunt.
+  [Solution | 5s] Unlock your ultimate glow with Huda Beauty! Explore our full, trending collection, from iconic makeup to essential skincare.
+  [Benefits | 5s] Enjoy FREE International shipping on all orders over $75, exclusive early access to new launches, and exciting bonus gifts!
+  [Trust | 5s] Join millions of beauty enthusiasts worldwide who trust Huda Beauty for their radiant, trending looks.
+  [CTA | 5s] Ready to elevate your beauty game? Tap 'Learn More' to discover your next obsession!
+
+------------------------------------------------------------------------------
+20. VOICE PACKAGE
+------------------------------------------------------------------------------
+- Voice Name: Fatima (AE Female - Professional)
+- Voice ID: en-AE-FatimaNeural
+- Gender: female
+- Language: English
+- Accent: Middle Eastern Accented English
+- Emotion / Style: Energetic, informative, and aligned with current beauty trends, reflecting the 'Trending in Contour & Highlight' voice.
+- Pitch: 0
+- Speed: 1.0
+- Energy: Balanced and engaging
+- Pauses: Natural commas and CTA breaths
+- Pronunciation: Clear brand and product names
+
+------------------------------------------------------------------------------
+21. AUDIO PACKAGE
+------------------------------------------------------------------------------
+- Voice: voice_name: Fatima (AE Female - Professional), voice_id: en-AE-FatimaNeural, gender: female, language: English, accent: Middle Eastern Accented English, emotion: Energetic, informative, and aligned with current beauty trends, reflecting the 'Trending in Contour & Highlight' voice., pitch: 0, speed: 1.0, energy: Balanced and engaging, pauses: Natural commas and CTA breaths, pronunciation: Clear brand and product names, profile: {'voice_id': 'en-AE-FatimaNeural', 'voice_name': 'Fatima (AE Female - Professional)', 'language': 'English', 'accent': 'Middle Eastern Accented English', 'gender': 'female', 'style': "Energetic, informative, and aligned with current beauty trends, reflecting the 'Trending in Contour & Highlight' voice."}
+- Music: Upbeat, modern pop or electronic, with subtle, elegant undertones.
+- Background Music: Upbeat, modern pop or electronic, with subtle, elegant undertones.
+- Ambient: Quiet, luxurious room tone.
+- Room Tone: Quiet, luxurious room tone.
+- SFX: {'scene_number': 1, 'sfx': "Subtle, soft chime or 'sparkle' sound as the camera pushes in.", 'ambience': 'Quiet, luxurious room tone.'}, {'scene_number': 2, 'sfx': "Soft 'whoosh' as the camera orbits.", 'ambience': 'Quiet, luxurious room tone.'}, {'scene_number': 3, 'sfx': "Soft rustle of the bag, subtle 'ding' as the shipping offer is highlighted.", 'ambience': 'Quiet, luxurious room tone.'}, {'scene_number': 4, 'sfx': 'Soft click as the palette is placed in the bag.', 'ambience': 'Quiet, luxurious room tone.'}, {'scene_number': 5, 'sfx': "Subtle 'pop' or 'swoosh' as the CTA appears on screen.", 'ambience': 'Quiet, luxurious room tone.'}
+- Transitions: Subtle whoosh / soft cut tails only when supporting visual transitions
+- Mix Notes: VO front and center; music ducked under speech; SFX sparse and branded
+- Tempo: Mid-tempo to energetic.
+- BPM: 115
+- Voice EQ: Broadcast VO: gentle high-shelf, de-ess if needed
+
+------------------------------------------------------------------------------
+22. CAPTION / GRAPHICS PACKAGE
+------------------------------------------------------------------------------
+- Header: Huda Beauty
+- Lower Third: Savvy Beauty Shopper | Huda Beauty
+- Product Name: Beauty / cosmetics collection
+- Benefits Text: Enjoy FREE International shipping on all orders over $75, exclusive early access to new launches, and exciting bonus gifts!
+- CTA Text: Ready to elevate your beauty game? Tap 'Learn More' to discover your next obsession!
+- End Screen: Huda Beauty · Ready to elevate your beauty game? Tap 'Learn More' to discover your next obsession!
+- Captions Style: Clean commercial overlays, high contrast text on soft scrim
+- Animation Style: Subtle fade / slide-up captions; logo soft-ease end bumper
+
+------------------------------------------------------------------------------
+23. SCENE-BY-SCENE PRODUCTION PACKAGE (5 SCENES / 30s)
+------------------------------------------------------------------------------
+MARKETING TIMELINE (Hook → CTA):
+  0.0–5.0s | Hook: Ever feel like you're missing out on the best beauty finds, or paying too much to get them?
+  5.0–10.0s | Problem: It's frustrating when your beauty routine feels incomplete, and finding everything you need, with great value, is a constant hunt.
+  10.0–15.0s | Solution: Unlock your ultimate glow with Huda Beauty! Explore our full, trending collection, from iconic makeup to essential skincare.
+  15.0–20.0s | Benefits: Enjoy FREE International shipping on all orders over $75, exclusive early access to new launches, and exciting bonus gifts!
+  20.0–25.0s | Trust: Join millions of beauty enthusiasts worldwide who trust Huda Beauty for their radiant, trending looks.
+  25.0–30.0s | CTA: Ready to elevate your beauty game? Tap 'Learn More' to discover your next obsession!
+
+SCENE TIMELINE:
+  Scene 1: 0.0s–6.0s (6.0s) — Hook - capture user attention by addressing a common beauty pain point.
+  Scene 2: 6.0s–12.0s (6.0s) — Problem + Solution - acknowledge frustration and introduce Huda Beauty as the answer.
+  Scene 3: 12.0s–18.0s (6.0s) — Benefits 1 - showcase product range and key offers.
+  Scene 4: 18.0s–24.0s (6.0s) — Trust - build credibility and community.
+  Scene 5: 24.0s–30.0s (6.0s) — Call to Action - drive conversions.
+
+**********************************************************************
+SCENE 1 — Hook - capture user attention by addressing a common beauty pain point.
+**********************************************************************
+Timing: 0.0s → 6.0s (6.0s)
+Location: Luxurious Huda Beauty dressing room/lounge.
+Transition: Cut
+
+CAMERA:
+  Type: Steadicam
+  Lens: 50mm prime
+  Distance: Medium Shot
+  Movement: Subtle, slow push-in towards the presenter.
+  Framing: Rule of thirds, presenter slightly off-center for dynamic composition.
+  Angle: Eye-level.
+  Focus: Shallow depth of field, sharp focus on the presenter and the palette.
+
+LIGHTING:
+  Direction: Soft, warm light from overhead and vertical LED strips on either side.
+  Temperature: Warm.
+  Softness: Soft diffused light.
+  Intensity: Natural ambient light with gentle highlights.
+  Weather: Controlled indoor.
+
+ENVIRONMENT:
+  Architecture: Modern luxurious dressing room with symmetrical design.
+  Furniture: Pink velvet sofa and vanity tables visible in the background, out of focus.
+  Decor: Subtle cosmetic displays on shelves, adding to the brand ambiance.
+
+CHARACTER:
+  Action: Standing center-frame, holding the Huda Beauty makeup palette, looking slightly thoughtful, then making direct eye contact with the camera.
+  Gestures: Initially a slight head tilt, then a gentle nod of empathy, with the palette held elegantly.
+  Expression: Empathetic and inviting.
+  Smile: Subtle, empathetic.
+  Eye Contact: Direct eye contact with lens.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "Ever feel like you're missing out on the best beauty finds, or paying too much to get them?"
+
+MUSIC / SFX:
+  Music: Intriguing, modern pop intro with a questioning, light melody.
+  SFX: Subtle, soft chime or 'sparkle' sound as the camera pushes in.
+  Ambience: Quiet, luxurious room tone.
+
+ON-SCREEN TEXT:
+  Captions: "Missing out on beauty finds?"
+  Headlines: "The Beauty Dilemma."
+
+GENERATIVE VIDEO PROMPT:
+  A Steadicam Medium Shot shot on a 50mm prime lens, Subtle, slow push-in towards the presenter. movement, Rule of thirds, presenter slightly off-center for dynamic composition. framing. Environment: Modern luxurious dressing room with symmetrical design.. Lighting: Soft, warm light from overhead and vertical LED strips on either side., Warm.. Presenter: Standing center-frame, holding the Huda Beauty makeup palette, looking slightly thoughtful, then making direct eye contact with the camera.; expression: Empathetic and inviting..
+
+**********************************************************************
+SCENE 2 — Problem + Solution - acknowledge frustration and introduce Huda Beauty as the answer.
+**********************************************************************
+Timing: 6.0s → 12.0s (6.0s)
+Location: Luxurious Huda Beauty dressing room/lounge.
+Transition: Cut
+
+CAMERA:
+  Type: Slider
+  Lens: 85mm portrait lens
+  Distance: Medium Close-up
+  Movement: Slow, smooth orbit around the presenter, focusing on her and the product.
+  Framing: Centered, with the product prominently displayed.
+  Angle: Eye-level.
+  Focus: Shallow depth of field, sharp on her face and the palette.
+
+LIGHTING:
+  Direction: Soft, warm light from overhead and vertical LED strips, creating a gentle glow.
+  Temperature: Warm.
+  Softness: Soft diffused light.
+  Intensity: Balanced key and fill light.
+  Weather: Controlled indoor.
+
+ENVIRONMENT:
+  Architecture: Modern luxurious dressing room.
+  Furniture: Parts of the vanity table and shelves are visible, adding context.
+  Decor: Cosmetic items on the vanity, subtly reinforcing the beauty theme.
+
+CHARACTER:
+  Action: Slightly shifts weight, a subtle shake of the head conveying understanding of the 'problem', then a confident, open gesture with the palette as she smiles.
+  Gestures: Left hand moves slightly to emphasize a point, then both hands present the palette clearly to the camera.
+  Expression: Understanding, then confident and inviting.
+  Smile: Warm, confident.
+  Eye Contact: Direct eye contact.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "It's frustrating when your beauty routine feels incomplete, and finding everything you need, with great value, is a constant hunt. Unlock your ultimate glow with Huda Beauty!"
+
+MUSIC / SFX:
+  Music: Builds slightly, becoming more uplifting and optimistic, still modern pop.
+  SFX: Soft 'whoosh' as the camera orbits.
+  Ambience: Quiet, luxurious room tone.
+
+ON-SCREEN TEXT:
+  Captions: "Routine incomplete? Value a constant hunt?"
+  Headlines: "Unlock Your Ultimate Glow!"
+  Product Highlights: Huda Beauty: Your Complete Collection
+
+GENERATIVE VIDEO PROMPT:
+  A Slider Medium Close-up shot on a 85mm portrait lens lens, Slow, smooth orbit around the presenter, focusing on her and the product. movement, Centered, with the product prominently displayed. framing. Environment: Modern luxurious dressing room.. Lighting: Soft, warm light from overhead and vertical LED strips, creating a gentle glow., Warm.. Presenter: Slightly shifts weight, a subtle shake of the head conveying understanding of the 'problem', then a confident, open gesture with the palette as she smiles.; expression: Understanding, then confident and inviting..
+
+**********************************************************************
+SCENE 3 — Benefits 1 - showcase product range and key offers.
+**********************************************************************
+Timing: 12.0s → 18.0s (6.0s)
+Location: Luxurious Huda Beauty dressing room/lounge.
+Transition: Cut
+
+CAMERA:
+  Type: Tripod / Handheld (smooth)
+  Lens: 35mm
+  Distance: Medium Shot, then a slight pull-out to accommodate the bag.
+  Movement: Static, then a smooth, subtle pull-out.
+  Framing: Initially focused on the palette, then reframed to include the bag.
+  Angle: Eye-level.
+  Focus: Sharp focus on the palette, then on the bag and presenter.
+
+LIGHTING:
+  Direction: Soft, even lighting from the room's sources, highlighting the product and bag.
+  Temperature: Warm.
+  Softness: Soft diffused light.
+  Intensity: Bright and inviting.
+  Weather: Controlled indoor.
+
+ENVIRONMENT:
+  Architecture: Modern luxurious dressing room.
+  Furniture: Vanity tables with various Huda Beauty products are clearly visible in the background.
+  Decor: Other Huda Beauty products subtly arranged on shelves, enhancing the collection feel.
+
+CHARACTER:
+  Action: Elegantly opens the makeup palette to reveal its colors, then picks up the Huda Beauty shopping bag and points to the 'FREE SHIPPING' text on it.
+  Gestures: Graceful hand movements to open the palette and point to the bag. A proud smile as she highlights the offer.
+  Expression: Enthusiastic and generous.
+  Smile: Bright, engaging.
+  Eye Contact: Looks at the palette, then at the bag, then back to the camera.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "Explore our full, trending collection, from iconic makeup to essential skincare. Enjoy FREE International shipping on all orders over $75, exclusive early access to new launches, and exciting bonus gifts!"
+
+MUSIC / SFX:
+  Music: Upbeat, energetic pop, reinforcing excitement.
+  SFX: Soft rustle of the bag, subtle 'ding' as the shipping offer is highlighted.
+  Ambience: Quiet, luxurious room tone.
+
+ON-SCREEN TEXT:
+  Captions: "Full Collection | Skincare & Makeup!"
+  Headlines: "FREE International Shipping on $75+! Early Access & Bonus Gifts!"
+
+GENERATIVE VIDEO PROMPT:
+  A Tripod / Handheld (smooth) Medium Shot, then a slight pull-out to accommodate the bag. shot on a 35mm lens, Static, then a smooth, subtle pull-out. movement, Initially focused on the palette, then reframed to include the bag. framing. Environment: Modern luxurious dressing room.. Lighting: Soft, even lighting from the room's sources, highlighting the product and bag., Warm.. Presenter: Elegantly opens the makeup palette to reveal its colors, then picks up the Huda Beauty shopping bag and points to the 'FREE SHIPPING' text on it.; expression: Enthusiastic and generous..
+
+**********************************************************************
+SCENE 4 — Trust - build credibility and community.
+**********************************************************************
+Timing: 18.0s → 24.0s (6.0s)
+Location: Luxurious Huda Beauty dressing room/lounge.
+Transition: Cut
+
+CAMERA:
+  Type: Tripod
+  Lens: 50mm prime
+  Distance: Medium Shot
+  Movement: Static, holding steady on the presenter.
+  Framing: Centered, allowing her confident posture to dominate.
+  Angle: Eye-level.
+  Focus: Sharp focus on the presenter.
+
+LIGHTING:
+  Direction: Even and flattering, emphasizing her radiant look.
+  Temperature: Warm.
+  Softness: Soft diffused light.
+  Intensity: Natural ambient light.
+  Weather: Controlled indoor.
+
+ENVIRONMENT:
+  Architecture: Modern luxurious dressing room.
+  Furniture: The pink sofa and vanity tables are clearly visible in the background.
+  Decor: The overall luxurious decor is prominent, enhancing brand perception.
+
+CHARACTER:
+  Action: Places the palette back into the Huda Beauty bag, then looks directly at the camera with a confident and reassuring expression, a subtle nod.
+  Gestures: Smooth, deliberate placement of the product. Hands then rest naturally, exuding confidence.
+  Expression: Empowering and trustworthy.
+  Smile: Confident, reassuring.
+  Eye Contact: Direct eye contact.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "Join millions of beauty enthusiasts worldwide who trust Huda Beauty for their radiant, trending looks."
+
+MUSIC / SFX:
+  Music: Continues upbeat and confident, with a slightly more anthemic feel.
+  SFX: Soft click as the palette is placed in the bag.
+  Ambience: Quiet, luxurious room tone.
+
+ON-SCREEN TEXT:
+  Captions: "Join Millions of Beauty Enthusiasts!"
+  Headlines: "Trusted Worldwide for Trending Looks."
+
+GENERATIVE VIDEO PROMPT:
+  A Tripod Medium Shot shot on a 50mm prime lens, Static, holding steady on the presenter. movement, Centered, allowing her confident posture to dominate. framing. Environment: Modern luxurious dressing room.. Lighting: Even and flattering, emphasizing her radiant look., Warm.. Presenter: Places the palette back into the Huda Beauty bag, then looks directly at the camera with a confident and reassuring expression, a subtle nod.; expression: Empowering and trustworthy..
+
+**********************************************************************
+SCENE 5 — Call to Action - drive conversions.
+**********************************************************************
+Timing: 24.0s → 30.0s (6.0s)
+Location: Luxurious Huda Beauty dressing room/lounge.
+Transition: Cut
+
+CAMERA:
+  Type: Steadicam
+  Lens: 35mm
+  Distance: Medium Shot, then a slow, elegant pull-out.
+  Movement: Slow pull-out, revealing more of the opulent background, ends with a static shot.
+  Framing: Centered, then slightly wider to show the environment.
+  Angle: Eye-level.
+  Focus: Sharp focus on the presenter and the bag, with the background in soft focus.
+
+LIGHTING:
+  Direction: Overall bright and inviting, ensuring the presenter and bag are well-lit.
+  Temperature: Warm.
+  Softness: Soft diffused light.
+  Intensity: Natural ambient light.
+  Weather: Controlled indoor.
+
+ENVIRONMENT:
+  Architecture: Modern luxurious dressing room.
+  Furniture: The pink sofa, vanity tables, and shelves are all clearly visible, showcasing the aspirational setting.
+  Decor: Full view of the luxurious decor, reinforcing the Huda Beauty lifestyle.
+
+CHARACTER:
+  Action: Holds the Huda Beauty shopping bag prominently, gestures towards the bottom of the screen (where the CTA would be) with an open hand, and gives a bright, inviting smile.
+  Gestures: Clear, inviting gesture towards the screen. Confident and open body language.
+  Expression: Enthusiastic and welcoming.
+  Smile: Bright, inviting, radiant.
+  Eye Contact: Direct eye contact.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "Ready to elevate your beauty game? Tap 'Learn More' to discover your next obsession!"
+
+MUSIC / SFX:
+  Music: Climactic, positive, and energetic pop, fading out triumphantly.
+  SFX: Subtle 'pop' or 'swoosh' as the CTA appears on screen.
+  Ambience: Quiet, luxurious room tone.
+
+ON-SCREEN TEXT:
+  Captions: "Elevate Your Beauty Game!"
+  Headlines: "Discover Your Next Obsession!"
+  Product Highlights: Tap 'Learn More' Below!
+
+GENERATIVE VIDEO PROMPT:
+  A Steadicam Medium Shot, then a slow, elegant pull-out. shot on a 35mm lens, Slow pull-out, revealing more of the opulent background, ends with a static shot. movement, Centered, then slightly wider to show the environment. framing. Environment: Modern luxurious dressing room.. Lighting: Overall bright and inviting, ensuring the presenter and bag are well-lit., Warm.. Presenter: Holds the Huda Beauty shopping bag prominently, gestures towards the bottom of the screen (where the CTA would be) with an open hand, and gives a bright, inviting smile.; expression: Enthusiastic and welcoming..
+
+------------------------------------------------------------------------------
+24. ENDING / CALL TO ACTION
+------------------------------------------------------------------------------
+- End Screen: Huda Beauty · Ready to elevate your beauty game? Tap 'Learn More' to discover your next obsession!
+- CTA Text: Ready to elevate your beauty game? Tap 'Learn More' to discover your next obsession!
+
+
+------------------------------------------------------------------------------
+25. RENDERING SETTINGS
+------------------------------------------------------------------------------
+- Platform: Instagram Reels
+- Resolution: 1080x1920
+- FPS: 30
+- Aspect Ratio: 9:16
+- Codec: H.264 High / H.265 optional for archive
+- HDR: False
+- Bitrate: 8–15 Mbps for 1080p delivery
+- Output Format: mp4
+- Compression: H.264 high profile
+- Duration: 30
+
+------------------------------------------------------------------------------
+26. PLATFORM OPTIMIZATION
+------------------------------------------------------------------------------
+- Instagram: aspect=9:16; length=15–30s preferred; notes=Captions on; first 3s hook critical
+- Youtube: aspect=16:9 or 9:16 Shorts; length=30s+ ok; notes=End screen + cards
+- Tiktok: aspect=9:16; length=15–30s; notes=Native feel, fast hook
+- Facebook: aspect=1:1 or 9:16; length=15–30s; notes=Captions mandatory; silent-autoplay
+- Linkedin: aspect=1:1 or 16:9; length=15–30s; notes=Professional tone; soft CTA
+- Pinterest: aspect=9:16 or 2:3; length=15–30s; notes=Lifestyle stills energy
+- Website: aspect=9:16; length=30s; notes=Hero banner / PDP embed
+- Heygen: aspect=9:16; length=30s; notes=talking_photo + image background payload
+- Primary Platform: Instagram Reels
+
+------------------------------------------------------------------------------
+27. PROVIDER SETTINGS
+------------------------------------------------------------------------------
+- heygen: FILLED
+- gemini_video: STUB (reserved)
+- veo: STUB (reserved)
+- runway: STUB (reserved)
+- kling: STUB (reserved)
+- pika: STUB (reserved)
+- luma: STUB (reserved)
+  HeyGen avatar: history:9ae59adbbd5b:avatar
+  HeyGen voice: en-AE-FatimaNeural
+  HeyGen resolution: 1080x1920
+  HeyGen scenes: 5
+
+------------------------------------------------------------------------------
+28. AI PROMPT PACKAGE
+------------------------------------------------------------------------------
+MASTER PROMPT:
+  Create a 30s 9:16 commercial for Huda Beauty. Objective: Sales & Conversions. USP: Shop the full Huda Beauty makeup collection and get free International shipping on all orders over $75.. Presenter matching Savvy Beauty Shopper. Visual style: modern ecommerce, luxurious, clean, aspirational.. End with CTA: Ready to elevate your beauty game? Tap 'Learn More' to discover your next obsession!.
+
+NEGATIVE PROMPT:
+  Do not change wardrobe mid-video; do not invent new background architecture; no distorted hands/faces; no watermark; no competing logos; no oversaturated grade; no text overlapping face; no inconsistent lighting direction.
+
+CAMERA PROMPT: ARRI ALEXA Mini LF, 50mm prime, ISO 800, f/2.0, shutter 1/50, WB Warm, 30fps, Rule of thirds, utilizing leading lines from the environment for depth.
+LIGHTING PROMPT: Key: Soft, warm light from overhead and vertical LED strips on either side.; Fill: Natural ambient light with gentle highlights.; Temp: Warm.; Softness: Soft diffused light.
+MOTION PROMPT: Body: Poised, confident, and elegant posture.; Head: Gentle nods and slight head turns to emphasize points or engage with the camera.; Eyes: Direct and engaging eye contact with the lens, occasionally shifting glance to the product.; Idle: Micro-movements to avoid robotic stillness
+VOICE PROMPT: Fatima (AE Female - Professional) (female, Middle Eastern Accented English), style: Energetic, informative, and aligned with current beauty trends, reflecting the 'Trending in Contour & Highlight' voice., speed 1.0, energy Balanced and engaging
+BACKGROUND PROMPT: Modern, luxurious, symmetrical design with classical elements like drapes and tufted furniture., High-end dressing room or a private beauty lounge with vanity stations., A central tufted pink velvet sofa with black throw pillows, two white marble vanity tables with rose gold drawers on either side, and tall open shelves with rose gold metallic frames., Elegant, luxurious, sophisticated, serene, and aspirational., Implied interior setting, no direct external view. The lighting suggests a bright, possibly daylight-influenced, but controlled indoor environment., Warm.
+
+SCENE PROMPTS:
+  Scene 1: Medium Shot Steadicam on 50mm prime, Subtle, slow push-in towards the presenter., Warm. light from Soft, warm light from overhead and vertical LED strips on either side.. Presenter Standing center-frame, holding the Huda Beauty makeup palette, looking slightly thoughtful, then making direct eye contact with the camera., Empathetic and inviting., in Modern luxurious dressing room with symmetrical design..
+  Scene 2: Medium Close-up Slider on 85mm portrait lens, Slow, smooth orbit around the presenter, focusing on her and the product., Warm. light from Soft, warm light from overhead and vertical LED strips, creating a gentle glow.. Presenter Slightly shifts weight, a subtle shake of the head conveying understanding of the 'problem', then a confident, open gesture with the palette as she smiles., Understanding, then confident and inviting., in Modern luxurious dressing room..
+  Scene 3: Medium Shot, then a slight pull-out to accommodate the bag. Tripod / Handheld (smooth) on 35mm, Static, then a smooth, subtle pull-out., Warm. light from Soft, even lighting from the room's sources, highlighting the product and bag.. Presenter Elegantly opens the makeup palette to reveal its colors, then picks up the Huda Beauty shopping bag and points to the 'FREE SHIPPING' text on it., Enthusiastic and generous., in Modern luxurious dressing room..
+  Scene 4: Medium Shot Tripod on 50mm prime, Static, holding steady on the presenter., Warm. light from Even and flattering, emphasizing her radiant look.. Presenter Places the palette back into the Huda Beauty bag, then looks directly at the camera with a confident and reassuring expression, a subtle nod., Empowering and trustworthy., in Modern luxurious dressing room..
+  Scene 5: Medium Shot, then a slow, elegant pull-out. Steadicam on 35mm, Slow pull-out, revealing more of the opulent background, ends with a static shot., Warm. light from Overall bright and inviting, ensuring the presenter and bag are well-lit.. Presenter Holds the Huda Beauty shopping bag prominently, gestures towards the bottom of the screen (where the CTA would be) with an open hand, and gives a bright, inviting smile., Enthusiastic and welcoming., in Modern luxurious dressing room..
+
+------------------------------------------------------------------------------
+29. VALIDATION REPORT
+------------------------------------------------------------------------------
+- Passed: True
+- Summary: All critical quality checks passed (score 96/100)
+- Overall Score: 96/100
+  [PASS] cta_present: CTA text is present
+  [PASS] scenes_count: Expected 5 scenes, found 5
+  [PASS] duration_correct: Scene durations sum to 30.0s (target 30s)
+  [PASS] length: Length check 30s vs 30s
+  [PASS] platform_compatible: Platform=Instagram Reels, aspect=9:16
+  [PASS] brand_match: Brand 'Huda Beauty' consistent across sections
+  [PASS] brand_consistency: Brand consistency alias
+  [PASS] persona_match: Persona 'Savvy Beauty Shopper' consistent
+  [PASS] persona_consistency: Persona consistency alias
+  [PASS] dialogue_match: Every scene has dialogue or voiceover
+  [PASS] dialogue_consistency: Dialogue continuity alias
+  [PASS] grammar: Core marketing copy blocks present and non-trivial
+  [PASS] camera_match: All scenes include camera specs
+  [PASS] camera_continuity: Camera continuity alias
+  [PASS] scene_match: Scenes have purposes defined
+  [WARN] lighting_continuity: Lighting gaps=[] unique_directions=['soft, warm light from overhead and vertical led strips on either side.', "soft, even lighting from the room's sources, highlighting the product and bag.", 'overall bright and inviting, ensuring the presenter and bag are well-lit.', 'even and flattering, emphasizing her radiant look.', 'soft, warm light from overhead and vertical led strips, creating a gentle glow.']
+  [PASS] clothing_continuity: Wardrobe continuity rule and appearance defined
+  [PASS] background_continuity: Background analysis and per-scene environment present
+  [PASS] product_consistency: Products section present
+  [PASS] creative_strategy: Creative strategy defined
+  [PASS] prompt_quality: Prompt package master + negative prompts present
+  [PASS] character_dna: Character DNA present
+  [PASS] scene_continuity: Scene continuity rules present
+
+------------------------------------------------------------------------------
+30. ASSET MANIFEST
+------------------------------------------------------------------------------
+- Avatar: history:9ae59adbbd5b:avatar
+- Background: history:9ae59adbbd5b:background
+- Logo: brand:Huda Beauty:logo
+- Product Images: Beauty / cosmetics collection, Skincare, Fragrance, Gifts & Sets
+- Icons: brand icon set (minimal line)
+- Music: Upbeat, modern pop or electronic, with subtle, elegant undertones.
+- Voice: en-AE-FatimaNeural
+- Fonts: primary: Brand sans-serif display, secondary: Clean editorial sans, captions: Bold geometric sans for mobility readability
+- Animations: caption fade / logo bumper
+
+------------------------------------------------------------------------------
+31. ANALYTICS METADATA
+------------------------------------------------------------------------------
+- Campaign ID: 9ae59adbbd5b
+- Version: 2.0.0
+- Generation Time: 2026-07-16T09:13:59.647745+00:00
+- LLM Used: gemini-2.5-flash
+- Prompt Version: creative_package.v3
+- Model Version: gemini-2.5-flash
+- Language: English
+- Country: United Arab Emirates
+- Created By: ADNOVA Creative Director Pipeline
+- KPI: Sales & Conversions
+
+------------------------------------------------------------------------------
+32. FUTURE EXPANSION (RESERVED)
+------------------------------------------------------------------------------
+- Lip Sync: Planned — provider-specific lip sync pass
+- Subtitles: Planned — auto SRT/VTT export
+- Translations: Planned — multi-language package fork
+- A/B Variants: Planned — hook/CTA variants
+- Multiple Presenters: Planned — multi-avatar cutdowns
+- Interactive Video: Planned — clickable CTA layers
+- Localization: Planned — region currency/legal overlays
+- Dynamic CTA: Planned — feed-driven CTA swap
+
+------------------------------------------------------------------------------
+33. DIRECTOR NOTES
+------------------------------------------------------------------------------
+Produce a complete 30-second commercial for Huda Beauty on Instagram Reels, aspect 9:16. Lock wardrobe, lighting direction, and background architecture. Deliver presenter DNA for Savvy Beauty Shopper with voice Fatima (AE Female - Professional). Hero product: Beauty / cosmetics collection. End on logo + CTA: "Ready to elevate your beauty game? Tap 'Learn More' to discover your next obsession!".
+
+==============================================================================
+END OF MASTER COMMERCIAL VIDEO GENERATION SCRIPT
+==============================================================================

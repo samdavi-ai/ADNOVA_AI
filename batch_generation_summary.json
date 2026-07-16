@@ -1,0 +1,72 @@
+{
+  "Allbirds": {
+    "status": "SUCCESS",
+    "package_id": "pkg_c53681576327",
+    "duration_seconds": 66.85073590278625,
+    "output_dir": "video_prompt_generation/video_generation/outputs/pkg_c53681576327/",
+    "zip_file": "video_prompt_generation/video_generation/outputs/pkg_c53681576327.zip"
+  },
+  "ASOS": {
+    "status": "SUCCESS",
+    "package_id": "pkg_a8b131ac58c6",
+    "duration_seconds": 93.94923067092896,
+    "output_dir": "video_prompt_generation/video_generation/outputs/pkg_a8b131ac58c6/",
+    "zip_file": "video_prompt_generation/video_generation/outputs/pkg_a8b131ac58c6.zip"
+  },
+  "ColourPop": {
+    "status": "SUCCESS",
+    "package_id": "pkg_f90f0ce78c1f",
+    "duration_seconds": 51.675822019577026,
+    "output_dir": "video_prompt_generation/video_generation/outputs/pkg_f90f0ce78c1f/",
+    "zip_file": "video_prompt_generation/video_generation/outputs/pkg_f90f0ce78c1f.zip"
+  },
+  "Glossier": {
+    "status": "SUCCESS",
+    "package_id": "pkg_b1b46e255c60",
+    "duration_seconds": 48.248104095458984,
+    "output_dir": "video_prompt_generation/video_generation/outputs/pkg_b1b46e255c60/",
+    "zip_file": "video_prompt_generation/video_generation/outputs/pkg_b1b46e255c60.zip"
+  },
+  "Huda Beauty": {
+    "status": "SUCCESS",
+    "package_id": "pkg_ff93826c372f",
+    "duration_seconds": 60.17191505432129,
+    "output_dir": "video_prompt_generation/video_generation/outputs/pkg_ff93826c372f/",
+    "zip_file": "video_prompt_generation/video_generation/outputs/pkg_ff93826c372f.zip"
+  },
+  "Khaadi": {
+    "status": "SUCCESS",
+    "package_id": "pkg_0ec7118e05b1",
+    "duration_seconds": 47.517431020736694,
+    "output_dir": "video_prompt_generation/video_generation/outputs/pkg_0ec7118e05b1/",
+    "zip_file": "video_prompt_generation/video_generation/outputs/pkg_0ec7118e05b1.zip"
+  },
+  "Mumzworld": {
+    "status": "SUCCESS",
+    "package_id": "pkg_1a5481b2b667",
+    "duration_seconds": 102.25209212303162,
+    "output_dir": "video_prompt_generation/video_generation/outputs/pkg_1a5481b2b667/",
+    "zip_file": "video_prompt_generation/video_generation/outputs/pkg_1a5481b2b667.zip"
+  },
+  "Namshi": {
+    "status": "SUCCESS",
+    "package_id": "pkg_c680b909358e",
+    "duration_seconds": 47.4528329372406,
+    "output_dir": "video_prompt_generation/video_generation/outputs/pkg_c680b909358e/",
+    "zip_file": "video_prompt_generation/video_generation/outputs/pkg_c680b909358e.zip"
+  },
+  "Not on The High Street": {
+    "status": "SUCCESS",
+    "package_id": "pkg_a0ea8e915420",
+    "duration_seconds": 100.15104222297668,
+    "output_dir": "video_prompt_generation/video_generation/outputs/pkg_a0ea8e915420/",
+    "zip_file": "video_prompt_generation/video_generation/outputs/pkg_a0ea8e915420.zip"
+  },
+  "Thegivingmovement": {
+    "status": "SUCCESS",
+    "package_id": "pkg_aa741a749bf7",
+    "duration_seconds": 53.89017915725708,
+    "output_dir": "video_prompt_generation/video_generation/outputs/pkg_aa741a749bf7/",
+    "zip_file": "video_prompt_generation/video_generation/outputs/pkg_aa741a749bf7.zip"
+  }
+}

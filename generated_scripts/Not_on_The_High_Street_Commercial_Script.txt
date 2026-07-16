@@ -1,0 +1,875 @@
+==============================================================================
+MASTER COMMERCIAL VIDEO GENERATION SCRIPT
+A–Z Complete Production Bible (Single Source Document)
+==============================================================================
+
+TITLE: Not on The High Street — Promote Not on The High Street Marketplace / gifts and drive conversions
+PACKAGE ID: pkg_a0ea8e915420
+SCHEMA: creative_package.v3
+CREATED: 2026-07-16T09:26:15.161829+00:00
+VERSION: 2.0.0
+AGENCY: ADNOVA
+LANGUAGE: English | COUNTRY: UK | REGION: 
+
+------------------------------------------------------------------------------
+0. CREATIVE BRIEF
+------------------------------------------------------------------------------
+- Campaign Objective: Sales & Conversions
+- Primary Message: Uncover a world of distinctive treasures at Not on The High Street. Your ultimate destination for thousands of unique finds.
+- Secondary Message: Each item, from elegant jewellery to bespoke homeware, is passionately made or sourced by the UK’s finest small businesses. Give a gift as individual as your loved one.
+- Key Takeaway: Uncover a world of distinctive treasures at Not on The High Street. Your ultimate destination for thousands of unique finds.
+- Target Emotion: Desire + confidence after the brand solution
+- Brand Promise: Not on The High Street is a UK-based marketplace specializing in gifts and
+- Success KPI: Sales & Conversions lift within campaign window
+- Video Goal: Promote Not on The High Street Marketplace / gifts and drive conversions
+
+------------------------------------------------------------------------------
+1. PROJECT METADATA
+------------------------------------------------------------------------------
+- Project Name: Not on The High Street — Promote Not on The High Street Marketplace / gifts and drive conversions
+- Project ID: pkg_a0ea8e915420
+- Brand: Not on The High Street
+- Campaign ID: d748e10b1a3d
+- Client: Not on The High Street
+- Campaign Owner: ADNOVA Creative Director
+- Timezone: UTC
+- Schema: creative_package.v3
+
+------------------------------------------------------------------------------
+2. CAMPAIGN & PLATFORM SPECIFICATIONS
+------------------------------------------------------------------------------
+- Campaign Goal: Promote Not on The High Street Marketplace / gifts and drive conversions
+- Campaign Type: Product Showcase
+- Marketing Objective: Sales & Conversions
+- Visual Style: modern ecommerce
+- Target Platform: Instagram Reels
+- Duration: 30 seconds
+- Aspect Ratio: 9:16
+- Resolution: 1080x1920
+- FPS: 30
+- Codec: H.264 High / H.265 optional for archive
+- HDR: False
+- Color Space: Rec.709
+- Bitrate: 8–15 Mbps for 1080p delivery
+- Output Format: mp4
+- Compression: H.264 high profile
+- Safe Area: Keep critical text within 10% margins
+- CTA: Learn More
+
+------------------------------------------------------------------------------
+3. BRAND INTELLIGENCE
+------------------------------------------------------------------------------
+- Brand Name: Not on The High Street
+- Industry: Marketplace
+- USP: Not on The High Street is a UK-based marketplace specializing in gifts and
+- Personality: Seeds, Bulbs & grow your own, Luxury
+- Tone: Luxury
+- Brand Voice: Seeds, Bulbs & grow your own, Luxury
+- Colors: #51285f, #3b3b41, #31153c, #ffffff, #fefbf7, rgba(0,0,0,0.2), #17830f, #b01518
+- Logo Rules: Use official brand logo on end screen; maintain clear space; never cover presenter face.
+
+------------------------------------------------------------------------------
+4. PRODUCT INTELLIGENCE
+------------------------------------------------------------------------------
+
+PRODUCT 1 (HERO)
+- Product Name: Marketplace / gifts
+- SKU: Not on The High Street-HERO-001
+- Category: Marketplace
+- Variants: Jewellery, Home, Accessories, Baby & kids, Beauty & wellness, Cards & wrap, Clothing, Experiences, Food & drink, Garden
+- Hero Product: True
+- Benefits: Each item, from elegant jewellery to bespoke homeware, is passionately made or sourced by the UK’s finest small businesses. Give a gift as individual as your loved one.
+- Pain Points Solved: uk/your-data-matters/raising-concerns/, We would, however, appreciate the chance to deal with your concerns before you approach the ICO or any other supervisory authority so please do contact us in the first instance
+- Price Position: Accessible premium
+- Visual Priority: Primary — keep product readable in MCU/CU shots
+- Product Placement Rules: Hold or frame product clear of face; do not obscure logo; maintain brand orientation.
+
+PRODUCT 2
+- Product Name: Jewellery
+- SKU: Not on The High Street-SEC-001
+- Category: Marketplace
+- Hero Product: False
+- Price Position: Supporting assortment
+- Visual Priority: Secondary — appear only if scripted
+- Product Placement Rules: Do not compete with hero product framing.
+
+PRODUCT 3
+- Product Name: Home
+- SKU: Not on The High Street-SEC-002
+- Category: Marketplace
+- Hero Product: False
+- Price Position: Supporting assortment
+- Visual Priority: Secondary — appear only if scripted
+- Product Placement Rules: Do not compete with hero product framing.
+
+PRODUCT 4
+- Product Name: Accessories
+- SKU: Not on The High Street-SEC-003
+- Category: Marketplace
+- Hero Product: False
+- Price Position: Supporting assortment
+- Visual Priority: Secondary — appear only if scripted
+- Product Placement Rules: Do not compete with hero product framing.
+
+------------------------------------------------------------------------------
+5. AUDIENCE INTELLIGENCE
+------------------------------------------------------------------------------
+- Primary Audience: Unique Gift Seeker
+- Age: 25-44
+- Gender: All genders
+- Location: UK
+- Income: Budget
+- Lifestyle: Digitally native, Value conscious, Quality seeking, Research before buy, Mobile first, Brand-aware
+- Buying Behaviour: Seeking unique and personalized gifts, Discovering thousands of unique finds
+- Pain Points: uk/your-data-matters/raising-concerns/, We would, however, appreciate the chance to deal with your concerns before you approach the ICO or any other supervisory authority so please do contact us in the first instance
+- Motivations: Seeking unique and personalized gifts, Discovering thousands of unique finds
+- Platforms Used: Instagram Reels
+
+------------------------------------------------------------------------------
+6. PERSONA INTELLIGENCE
+------------------------------------------------------------------------------
+- Name: Unique Gift Seeker
+- Age: 25-44
+- Gender: All genders
+- Occupation: Relatable professional
+- Lifestyle: Digitally native, Value conscious, Quality seeking, Research before buy, Mobile first, Brand-aware
+- Fashion: Chunky knit off-white sweater, a long taupe/brown tunic-style shirt underneath, and dark grey/charcoal straight-leg trousers.
+- Personality: Seeds, Bulbs & grow your own, Luxury
+- Speech Style: A luxurious, calm, and sophisticated tone, delivered with the specific 'Seeds, bulbs & grow your own' voice, emphasizing unique and curated finds.
+- Walking Style: Graceful and natural, with a gentle sway.
+- Smile Style: Warm, genuine, and inviting, often starting as a subtle curve and widening.
+- Confidence: High, approachable
+- Energy: Balanced and engaging
+- Expressions: Thoughtful, slightly contemplative, relatable concern., Empathetic, understanding, slightly frustrated., Confident, hopeful, friendly, inviting., Proud, appreciative, warm, confident in the product's quality., Trustworthy, genuinely happy, encouraging, warm.
+- Eye Contact: Primarily direct to camera lens
+- Body Language: Open and inviting
+- Accessories: Minimal, possibly a simple ring (not clearly visible).
+
+------------------------------------------------------------------------------
+6B. CREATIVE STRATEGY
+------------------------------------------------------------------------------
+- Unique Selling Proposition (USP): Not on The High Street is a UK-based marketplace specializing in gifts and
+- Emotional Hook: Struggling to find that truly special gift? Tired of the ordinary, when you crave something extraordinary?
+- Emotional Journey: Curiosity → Tension → Relief → Desire → Trust → Action
+- Desired Viewer Action: Ready to make your next gift truly memorable? Explore Not on The High Street now. Learn More.
+- Success Metric: Sales & Conversions lift within campaign window
+- Brand Promise: Not on The High Street is a UK-based marketplace specializing in gifts and
+
+------------------------------------------------------------------------------
+7. MARKETING PSYCHOLOGY
+------------------------------------------------------------------------------
+- Pain Points: uk/your-data-matters/raising-concerns/, We would, however, appreciate the chance to deal with your concerns before you approach the ICO or any other supervisory authority so please do contact us in the first instance
+- Motivations: Seeking unique and personalized gifts, Discovering thousands of unique finds
+
+AIDA:
+  - Attention: Struggling to find that truly special gift? Tired of the ordinary, when you crave something extraordinary?
+  - Interest: The endless search for unique, thoughtful presents can be frustrating. Generic options just don't capture the essence of what you want to say.
+  - Desire: Each item, from elegant jewellery to bespoke homeware, is passionately made or sourced by the UK’s finest small businesses. Give a gift as individual as your loved one.
+  - Action: Ready to make your next gift truly memorable? Explore Not on The High Street now. Learn More.
+PAS:
+  - Problem: The endless search for unique, thoughtful presents can be frustrating. Generic options just don't capture the essence of what you want to say.
+  - Agitate: Struggling to find that truly special gift? Tired of the ordinary, when you crave something extraordinary?
+  - Solve: Uncover a world of distinctive treasures at Not on The High Street. Your ultimate destination for thousands of unique finds.
+BAB:
+  - Before: The endless search for unique, thoughtful presents can be frustrating. Generic options just don't capture the essence of what you want to say.
+  - After: Each item, from elegant jewellery to bespoke homeware, is passionately made or sourced by the UK’s finest small businesses. Give a gift as individual as your loved one.
+  - Bridge: Uncover a world of distinctive treasures at Not on The High Street. Your ultimate destination for thousands of unique finds.
+FAB:
+  - Features: Uncover a world of distinctive treasures at Not on The High Street. Your ultimate destination for thousands of unique finds.
+  - Advantages: Each item, from elegant jewellery to bespoke homeware, is passionately made or sourced by the UK’s finest small businesses. Give a gift as individual as your loved one.
+  - Benefits: Each item, from elegant jewellery to bespoke homeware, is passionately made or sourced by the UK’s finest small businesses. Give a gift as individual as your loved one.
+StoryBrand:
+  - Hero: Unique Gift Seeker
+  - Problem: The endless search for unique, thoughtful presents can be frustrating. Generic options just don't capture the essence of what you want to say.
+  - Guide: Not on The High Street
+  - Plan: Uncover a world of distinctive treasures at Not on The High Street. Your ultimate destination for thousands of unique finds.
+  - Call To Action: Ready to make your next gift truly memorable? Explore Not on The High Street now. Learn More.
+  - Success: Each item, from elegant jewellery to bespoke homeware, is passionately made or sourced by the UK’s finest small businesses. Give a gift as individual as your loved one.
+  - Failure Avoided: The endless search for unique, thoughtful presents can be frustrating. Generic options just don't capture the essence of what you want to say.
+Hero Journey:
+  - Ordinary World: Digitally native, Value conscious, Quality seeking, Research before buy
+  - Call To Adventure: Struggling to find that truly special gift? Tired of the ordinary, when you crave something extraordinary?
+  - Mentor Brand: Not on The High Street
+  - Trials: The endless search for unique, thoughtful presents can be frustrating. Generic options just don't capture the essence of what you want to say.
+  - Reward: Each item, from elegant jewellery to bespoke homeware, is passionately made or sourced by the UK’s finest small businesses. Give a gift as individual as your loved one.
+  - Return With Elixir: Ready to make your next gift truly memorable? Explore Not on The High Street now. Learn More.
+- Social Proof: Join countless others who trust us to deliver exceptional quality and unparalleled craftsmanship, making every moment unforgettable.
+- Scarcity: Limited campaign offer window
+- Authority: Marketplace credibility via brand story and trust line
+- Trust Signals: Join countless others who trust us to deliver exceptional quality and unparalleled craftsmanship, making every moment unforgettable., Discover thousands of unique finds at Not on The High Street. From gifts to homeware, they’re all made or sourced by the UK’s best small businesses.
+- Loss Aversion: Without action, viewer stays stuck with: The endless search for unique, thoughtful presents can be frustrating. Generic options just don't capture the essence of what you want to say.
+
+------------------------------------------------------------------------------
+8. BRAND VISUAL IDENTITY
+------------------------------------------------------------------------------
+- Primary Colors: #51285f, #3b3b41, #31153c
+- Secondary Colors: #ffffff, #fefbf7, rgba(0,0,0,0.2)
+- Accent Colors: #17830f, #b01518
+- Typography: primary: Brand sans-serif display, secondary: Clean editorial sans, captions: Bold geometric sans for mobility readability
+- Logo Rules: Use official brand logo on end screen; maintain clear space; never cover presenter face.
+- Logo Placement: End screen centered; optional lower-third watermark reserved; never cover presenter face
+- Icon Style: Minimal line icons matching brand weight
+- Illustration Style: Clean commercial photography-first; minimal illustration
+- Overlay Style: High-contrast captions on soft dark scrim; brand-palette accents only
+- Visual Mood: modern ecommerce
+- Graphic Style: Clean commercial overlays, high contrast text on soft scrim
+- Animation Style: Subtle fade / slide-up captions; logo soft-ease end bumper
+- Brand Guidelines: Use only brand palette hex values on overlays, Maintain wardrobe and lighting continuity across scenes, Logo only on end screen unless scripted, Captions respect 10% safe margins, Brand voice traits: Seeds, Bulbs & grow your own, Luxury
+- Brand Consistency Rules: Use only brand palette hex values on overlays, Maintain wardrobe and lighting continuity across scenes, Logo only on end screen unless scripted, Captions respect 10% safe margins
+
+------------------------------------------------------------------------------
+9. CHARACTER DNA
+------------------------------------------------------------------------------
+- Role: Brand spokesperson / ideal-customer presenter
+- Occupation: Relatable professional
+- Energy: Balanced and engaging
+- Confidence: High, approachable
+- Personality: Seeds, Bulbs & grow your own, Luxury
+- Speech Style: A luxurious, calm, and sophisticated tone, delivered with the specific 'Seeds, bulbs & grow your own' voice, emphasizing unique and curated finds.
+- Speaking Style: A luxurious, calm, and sophisticated tone, delivered with the specific 'Seeds, bulbs & grow your own' voice, emphasizing unique and curated finds.
+- Lifestyle: Digitally native, Value conscious, Quality seeking, Research before buy, Mobile first, Brand-aware
+- Body Language: Open and inviting
+- Movement Style: Relaxed and confident posture, often with a slight lean or shift of weight.
+- Walking Style: Graceful and natural, with a gentle sway.
+- Gesture Style: Expressive but subtle, used to emphasize points or interact gently with products. Never overly dramatic.
+- Eye Contact: Primarily direct to camera lens
+- Smile Type: Warm, genuine, and inviting, often starting as a subtle curve and widening.
+- Personality Traits: Seeds, Bulbs & grow your own, Luxury
+
+------------------------------------------------------------------------------
+10. CHARACTER APPEARANCE
+------------------------------------------------------------------------------
+- Height: Medium
+- Weight: Average build
+- Body Type: Lean to average
+- Hair: Wavy, shoulder-length hair with subtle highlights.
+- Hair Color: Medium brown with lighter brown or caramel highlights.
+- Hair Style: Loose waves, parted slightly to the side.
+- Eye Color: Dark brown (inferred)
+- Skin Tone: Medium olive
+- Face Shape: Oval to heart-shaped
+- Beard: None
+- Makeup: Natural and light, focusing on enhancing features without being heavy. Likely subtle eyeliner, mascara, and a natural lip color.
+- Nails: Natural, unpainted or clear polish.
+- Jewelry: Minimal, possibly a simple ring (not clearly visible).
+- Watch: None visible
+- Bag: Cream-colored canvas tote bag with a purple embroidered floral design on her left shoulder.
+- Shoes: Brown leather ankle boots.
+- Dress / Outfit: Chunky knit off-white sweater, a long taupe/brown tunic-style shirt underneath, and dark grey/charcoal straight-leg trousers.
+- Fabric: Chunky knit (sweater), linen-blend (tunic), woven (trousers), canvas (bag), leather (boots).
+- Brand Color Alignment: #51285f, #3b3b41, #31153c, #ffffff, #fefbf7, rgba(0,0,0,0.2), #17830f, #b01518
+
+------------------------------------------------------------------------------
+11. WARDROBE
+------------------------------------------------------------------------------
+- Primary Outfit: Chunky knit off-white sweater, a long taupe/brown tunic-style shirt underneath, and dark grey/charcoal straight-leg trousers.
+- Fabric: Chunky knit (sweater), linen-blend (tunic), woven (trousers), canvas (bag), leather (boots).
+- Accessories: jewelry: Minimal, possibly a simple ring (not clearly visible)., watch: None visible, bag: Cream-colored canvas tote bag with a purple embroidered floral design on her left shoulder., shoes: Brown leather ankle boots.
+- Color Alignment: #51285f, #3b3b41, #31153c, #ffffff, #fefbf7, rgba(0,0,0,0.2), #17830f, #b01518
+- Continuity Rule: Identical wardrobe across all scenes unless a scripted change is explicit.
+
+------------------------------------------------------------------------------
+12. ENVIRONMENT PACKAGE
+------------------------------------------------------------------------------
+- Architecture: Rustic-modern interior with large, single-pane windows, plain walls, and wooden floors. Features white baseboards.
+- Room: Creative workspace / craft room / home studio
+- Furniture: Sturdy, dark wooden workbench/table with a lower shelf, a beige fabric armchair with a throw blanket, and a tall, slender floor lamp with a beige shade.
+- Plants: One small, potted green plant on a floating shelf.
+- Props: Pottery items (bowls, cups), crafting tools, spools of thread/yarn, paper, two framed art prints (one abstract purple, one minimalist landscape), a patterned throw blanket, and various small items on shelves and the workbench.
+- Weather: Sunny, clear day, with strong, warm sunlight streaming through the window.
+- Season: Current / timeless
+- Time of Day: Warm, daylight.
+- Mood: Calm, inviting, creative, productive, warm, and serene.
+- Textures: Smooth painted walls, polished wood, ceramic, woven fabric (rug, blanket, armchair), knit (character's sweater), glass (window), paper, and natural fibers.
+- Materials: As visible in background image
+
+------------------------------------------------------------------------------
+12B. BACKGROUND ANALYSIS
+------------------------------------------------------------------------------
+- Architecture: Rustic-modern interior with large, single-pane windows, plain walls, and wooden floors. Features white baseboards.
+- Room Type: Creative workspace / craft room / home studio
+- Perspective: Slightly wide-angle, looking into a corner of the room, with a vanishing point towards the window and the back wall.
+- Floor: Light-toned wooden planks with visible grain; a light beige, textured rug partially covers the floor in the foreground right.
+- Walls: Plain, matte, light beige/off-white walls, showing texture and subtle shadows from natural light.
+- Furniture: Sturdy, dark wooden workbench/table with a lower shelf, a beige fabric armchair with a throw blanket, and a tall, slender floor lamp with a beige shade.
+- Plants: One small, potted green plant on a floating shelf.
+- Decor: Pottery items (bowls, cups), crafting tools, spools of thread/yarn, paper, two framed art prints (one abstract purple, one minimalist landscape), a patterned throw blanket, and various small items on shelves and the workbench.
+- Weather: Sunny, clear day, with strong, warm sunlight streaming through the window.
+- Lighting: Natural, warm, directional sunlight from the left (window), creating distinct, elongated soft shadows across the floor and walls. The overall ambiance is bright yet cozy, with a good balance of highlights and shadows.
+- Mood: Calm, inviting, creative, productive, warm, and serene.
+- Textures: Smooth painted walls, polished wood, ceramic, woven fabric (rug, blanket, armchair), knit (character's sweater), glass (window), paper, and natural fibers.
+- Materials: As visible in background image
+- Camera Position: Eye-level to slightly elevated, looking slightly down into the room.
+- Negative Space: Ample open space in the middle-right and foreground for a subject, particularly in front of the armchair and lamp.
+
+------------------------------------------------------------------------------
+13. LIGHTING PACKAGE
+------------------------------------------------------------------------------
+- Key Light: Warm, natural sunlight from the left, highlighting the character's hair and the gift.
+- Fill Light: Natural ambient light with a soft key from the window.
+- Back Light: Subtle separation from background when available in plate
+- Practical Lights: Reuse practicals visible in background image only
+- Natural Light: Sunny.
+- Color Temperature: Warm, daylight.
+- Shadow Softness: Soft diffused light, with gentle shadows.
+- Contrast Ratio: Medium contrast to maintain a natural, soft feel while ensuring clarity.
+- Reflection: Avoid specular clips on product packaging
+- Continuity Rule: Keep key direction, temperature, and softness identical across all scenes.
+
+------------------------------------------------------------------------------
+14. CAMERA PACKAGE
+------------------------------------------------------------------------------
+- Camera Body: ARRI ALEXA Mini LF
+- Lens: 50mm prime
+- Focal Length: 50mm
+- ISO: 400
+- Aperture: f/2.8
+- Shutter: 1/60
+- White Balance: Daylight (5600K) with a slight warm bias to enhance natural sunlight.
+- FPS: 30
+- Composition: Rule of thirds for subject placement, using leading lines from furniture and window for depth.
+- Framing: Clean and balanced, ensuring the character is prominent while the environment provides context.
+- Safe Area: Keep faces, logos, and CTA text inside 10% margins
+- Camera Height: Eye-level or slightly above, matching the perspective of the background image.
+- Camera Distance: Medium close-up to medium shot for character focus, with wider shots for context.
+- Movement: Subtle and purposeful, primarily push-ins, gentle tracks, or static shots with dynamic subject movement.
+- Shot Type: Medium close-up to medium shot for character focus, with wider shots for context.
+- Rule of Thirds: True
+- Leading Lines: The lines of the workbench, window frame, and floorboards will guide the viewer's eye towards the subject or key elements within the frame.
+
+------------------------------------------------------------------------------
+15. CINEMATIC LANGUAGE
+------------------------------------------------------------------------------
+- Genre: Commercial brand film
+- Visual Style: modern ecommerce - clean, bright, curated, and authentic.
+- Film Look: Clean, contemporary commercial with a slightly soft, warm aesthetic.
+- Color Grade: Warm and inviting, with desaturated greens and blues, emphasizing earthy tones and the brand's purple accents. Highlighting natural light.
+- Contrast: Medium contrast to maintain a natural, soft feel while ensuring clarity.
+- Film Stock: Digital clean, with a subtle grain for organic feel.
+- Mood: Thoughtful, inspiring, warm, and trustworthy.
+- Transitions: Primarily clean cuts, with occasional subtle cross-dissolves for smoother transitions between ideas.
+- Pacing: Moderate, allowing time to appreciate details, suitable for Instagram Reels.
+
+------------------------------------------------------------------------------
+16. SCENE CONTINUITY
+------------------------------------------------------------------------------
+- Character Position: Keep subject framed consistently relative to background vanishing lines
+- Background Continuity: Reuse the same uploaded background plate across all scenes
+- Wardrobe Continuity: Identical wardrobe across all scenes unless a scripted change is explicit.
+- Product Continuity: Same hero product SKU, orientation, and packaging finish throughout
+- Lighting Continuity: Keep key direction, temperature, and softness identical across all scenes.
+- Camera Continuity: Stay within declared lens kit and white balance; avoid unexplained jump cuts in exposure
+- Weather Continuity: Lock weather/atmosphere: Sunny, clear day, with strong, warm sunlight streaming through the window.
+- Time Continuity: Lock time of day: Warm, daylight.
+
+------------------------------------------------------------------------------
+17. MOTION PACKAGE
+------------------------------------------------------------------------------
+- Body Motion: Relaxed and confident posture, often with a slight lean or shift of weight.
+- Head Motion: Smooth, natural turns to engage with the environment or product.
+- Eye Motion: Direct eye contact with the lens when addressing the viewer, otherwise focused on the product or task.
+- Hair Motion: Subtle natural hair movement; no wind unless in plate
+- Fabric Motion: Soft fabric response to gesture only
+- Walking Speed: Graceful and natural, with a gentle sway.
+- Breathing: Subtle, rhythmic breathing.
+- Blinking: Natural and unforced.
+- Idle Animation: Micro-movements to avoid robotic stillness
+- Talking: Clear, calm, and articulate delivery, with natural pauses and warm intonation, reflecting the 'Seeds, bulbs & grow your own' voice style.
+- Hand Gestures: Expressive but subtle, used to emphasize points or interact gently with products. Never overly dramatic.
+- Smile: Warm, genuine, and inviting, often starting as a subtle curve and widening.
+
+------------------------------------------------------------------------------
+18. PRODUCT INTERACTION
+------------------------------------------------------------------------------
+- Holding: Carefully and with appreciation, often cradling the item.
+- Showing: Presenting the product clearly to the camera, allowing details to be seen.
+- Opening: Gentle unwrapping or revealing, building anticipation.
+- Using: Demonstrating the thoughtful aspect of the gift, e.g., placing it carefully, admiring it.
+- Rotating: Slow, deliberate rotation to showcase all angles and craftsmanship.
+- Picking: Delicate and intentional, as if selecting something precious.
+- Pointing: Subtle gesture towards a specific feature or detail of the product.
+- Demonstrating: Highlighting the unique qualities or personalized touch of the item with a sense of pride and care.
+
+------------------------------------------------------------------------------
+19. FULL COMMERCIAL SCRIPT (MARKETING COPY)
+------------------------------------------------------------------------------
+HOOK: Struggling to find that truly special gift? Tired of the ordinary, when you crave something extraordinary?
+
+PROBLEM: The endless search for unique, thoughtful presents can be frustrating. Generic options just don't capture the essence of what you want to say.
+
+SOLUTION: Uncover a world of distinctive treasures at Not on The High Street. Your ultimate destination for thousands of unique finds.
+
+BENEFITS: Each item, from elegant jewellery to bespoke homeware, is passionately made or sourced by the UK’s finest small businesses. Give a gift as individual as your loved one.
+
+TRUST: Join countless others who trust us to deliver exceptional quality and unparalleled craftsmanship, making every moment unforgettable.
+
+CTA: Ready to make your next gift truly memorable? Explore Not on The High Street now. Learn More.
+
+FULL NARRATION: Struggling to find that truly special gift? Tired of the ordinary, when you crave something extraordinary? The endless search for unique, thoughtful presents can be frustrating. Generic options just don't capture the essence of what you want to say. Uncover a world of distinctive treasures at Not on The High Street. Your ultimate destination for thousands of unique finds. Each item, from elegant jewellery to bespoke homeware, is passionately made or sourced by the UK’s finest small businesses. Give a gift as individual as your loved one. Join countless others who trust us to deliver exceptional quality and unparalleled craftsmanship, making every moment unforgettable. Ready to make your next gift truly memorable? Explore Not on The High Street now. Learn More.
+
+TIMED VOICEOVER SECTIONS:
+  [Hook | 5s] Struggling to find that truly special gift? Tired of the ordinary, when you crave something extraordinary?
+  [Problem | 5s] The endless search for unique, thoughtful presents can be frustrating. Generic options just don't capture the essence of what you want to say.
+  [Solution | 5s] Uncover a world of distinctive treasures at Not on The High Street. Your ultimate destination for thousands of unique finds.
+  [Benefits | 5s] Each item, from elegant jewellery to bespoke homeware, is passionately made or sourced by the UK’s finest small businesses. Give a gift as individual as your loved one.
+  [Trust | 5s] Join countless others who trust us to deliver exceptional quality and unparalleled craftsmanship, making every moment unforgettable.
+  [CTA | 5s] Ready to make your next gift truly memorable? Explore Not on The High Street now. Learn More.
+
+------------------------------------------------------------------------------
+20. VOICE PACKAGE
+------------------------------------------------------------------------------
+- Voice Name: Sonia (UK Female - Editorial)
+- Voice ID: en-GB-SoniaNeural
+- Gender: female
+- Language: English
+- Accent: British English
+- Emotion / Style: A luxurious, calm, and sophisticated tone, delivered with the specific 'Seeds, bulbs & grow your own' voice, emphasizing unique and curated finds.
+- Pitch: 0
+- Speed: 1.0
+- Energy: Balanced and engaging
+- Pauses: Natural commas and CTA breaths
+- Pronunciation: Clear brand and product names
+
+------------------------------------------------------------------------------
+21. AUDIO PACKAGE
+------------------------------------------------------------------------------
+- Voice: voice_name: Sonia (UK Female - Editorial), voice_id: en-GB-SoniaNeural, gender: female, language: English, accent: British English, emotion: A luxurious, calm, and sophisticated tone, delivered with the specific 'Seeds, bulbs & grow your own' voice, emphasizing unique and curated finds., pitch: 0, speed: 1.0, energy: Balanced and engaging, pauses: Natural commas and CTA breaths, pronunciation: Clear brand and product names, profile: {'voice_id': 'en-GB-SoniaNeural', 'voice_name': 'Sonia (UK Female - Editorial)', 'language': 'English', 'accent': 'British English', 'gender': 'female', 'style': "A luxurious, calm, and sophisticated tone, delivered with the specific 'Seeds, bulbs & grow your own' voice, emphasizing unique and curated finds."}
+- Music: Elegant, calm instrumental, acoustic folk-jazz or light classical.
+- Background Music: Elegant, calm instrumental, acoustic folk-jazz or light classical.
+- Ambient: Quiet indoor hum, faint distant sounds of a peaceful neighborhood.
+- Room Tone: Quiet indoor hum, faint distant sounds of a peaceful neighborhood.
+- SFX: {'scene_number': 1, 'sfx': 'Subtle rustle of gift wrap (barely audible).', 'ambience': 'Quiet indoor hum, faint distant sounds of a peaceful neighborhood.'}, {'scene_number': 2, 'sfx': "Subtle, almost imperceptible 'thinking' hum.", 'ambience': 'Quiet indoor hum.'}, {'scene_number': 3, 'sfx': "Soft, magical 'chime' or 'reveal' sound effect.", 'ambience': 'Quiet indoor hum.'}, {'scene_number': 4, 'sfx': "Soft, delicate rustle of paper, gentle metallic 'clink' if jewelry is implied.", 'ambience': 'Quiet indoor hum.'}, {'scene_number': 5, 'sfx': "Soft, affirming 'sparkle' or 'magic' sound effect during CTA.", 'ambience': 'Quiet indoor hum, fading out with music.'}
+- Transitions: Subtle whoosh / soft cut tails only when supporting visual transitions
+- Mix Notes: VO front and center; music ducked under speech; SFX sparse and branded
+- Tempo: Mid-tempo
+- BPM: 100
+- Voice EQ: Broadcast VO: gentle high-shelf, de-ess if needed
+
+------------------------------------------------------------------------------
+22. CAPTION / GRAPHICS PACKAGE
+------------------------------------------------------------------------------
+- Header: Not on The High Street
+- Lower Third: Unique Gift Seeker | Not on The High Street
+- Product Name: Marketplace / gifts
+- Benefits Text: Each item, from elegant jewellery to bespoke homeware, is passionately made or sourced by the UK’s finest small businesses. Give a gift as individual as your loved one.
+- CTA Text: Ready to make your next gift truly memorable? Explore Not on The High Street now. Learn More.
+- End Screen: Not on The High Street · Ready to make your next gift truly memorable? Explore Not on The High Street now. Learn More.
+- Captions Style: Clean commercial overlays, high contrast text on soft scrim
+- Animation Style: Subtle fade / slide-up captions; logo soft-ease end bumper
+
+------------------------------------------------------------------------------
+23. SCENE-BY-SCENE PRODUCTION PACKAGE (5 SCENES / 30s)
+------------------------------------------------------------------------------
+MARKETING TIMELINE (Hook → CTA):
+  0.0–5.0s | Hook: Struggling to find that truly special gift? Tired of the ordinary, when you crave something extraordinary?
+  5.0–10.0s | Problem: The endless search for unique, thoughtful presents can be frustrating. Generic options just don't capture the essence of what you want to say.
+  10.0–15.0s | Solution: Uncover a world of distinctive treasures at Not on The High Street. Your ultimate destination for thousands of unique finds.
+  15.0–20.0s | Benefits: Each item, from elegant jewellery to bespoke homeware, is passionately made or sourced by the UK’s finest small businesses. Give a gift as individual as your loved one.
+  20.0–25.0s | Trust: Join countless others who trust us to deliver exceptional quality and unparalleled craftsmanship, making every moment unforgettable.
+  25.0–30.0s | CTA: Ready to make your next gift truly memorable? Explore Not on The High Street now. Learn More.
+
+SCENE TIMELINE:
+  Scene 1: 0.0s–5.0s (5.0s) — Hook - capture user attention with the common pain point of gift-giving.
+  Scene 2: 5.0s–10.0s (5.0s) — Problem - articulate the frustration of generic gift searching.
+  Scene 3: 10.0s–15.0s (5.0s) — Solution - introduce Not on The High Street as the answer.
+  Scene 4: 15.0s–20.0s (5.0s) — Benefits - highlight craftsmanship and personalization.
+  Scene 5: 20.0s–30.0s (10.0s) — Trust & CTA - build confidence and prompt action.
+
+**********************************************************************
+SCENE 1 — Hook - capture user attention with the common pain point of gift-giving.
+**********************************************************************
+Timing: 0.0s → 5.0s (5.0s)
+Location: Creative home studio, bathed in warm afternoon light.
+Transition: Cut
+
+CAMERA:
+  Type: Static shot, handheld feel.
+  Lens: 50mm prime
+  Distance: Medium Close-Up (MCU) of the character, framing from chest up, with the gift prominent.
+  Movement: Static, with minimal natural sway.
+  Framing: Character centered, gift in the lower third.
+  Angle: Eye-level.
+  Focus: Shallow depth of field, sharp on the character and the gift, soft background bokeh.
+
+LIGHTING:
+  Direction: Warm, natural sunlight from the left, highlighting the character's hair and the gift.
+  Temperature: Warm, daylight.
+  Softness: Soft diffused light, with gentle shadows.
+  Intensity: Natural ambient light with a soft key from the window.
+  Weather: Sunny.
+
+ENVIRONMENT:
+  Architecture: Plain light walls, glimpse of the wooden floor and workbench edge.
+  Furniture: Hint of the wooden workbench and its contents blurred in the background.
+  Decor: Blurred creative elements suggesting a thoughtful maker's space.
+
+CHARACTER:
+  Action: Standing, holding the wrapped gift, looking down at it with a slightly thoughtful or pensive expression, as if contemplating the perfect gift.
+  Gestures: Fingers lightly tracing the ribbon on the gift, a subtle sigh or thoughtful pause.
+  Expression: Thoughtful, slightly contemplative, relatable concern.
+  Smile: No
+  Eye Contact: Looking down at the gift.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "Struggling to find that truly special gift? Tired of the ordinary, when you crave something extraordinary?"
+
+MUSIC / SFX:
+  Music: Elegant, calm instrumental music begins, soft and inviting.
+  SFX: Subtle rustle of gift wrap (barely audible).
+  Ambience: Quiet indoor hum, faint distant sounds of a peaceful neighborhood.
+
+ON-SCREEN TEXT:
+  Captions: "Struggling to find that truly special gift?"
+
+GENERATIVE VIDEO PROMPT:
+  A Static shot, handheld feel. Medium Close-Up (MCU) of the character, framing from chest up, with the gift prominent. shot on a 50mm prime lens, Static, with minimal natural sway. movement, Character centered, gift in the lower third. framing. Environment: Plain light walls, glimpse of the wooden floor and workbench edge.. Lighting: Warm, natural sunlight from the left, highlighting the character's hair and the gift., Warm, daylight.. Presenter: Standing, holding the wrapped gift, looking down at it with a slightly thoughtful or pensive expression, as if contemplating the perfect gift.; expression: Thoughtful, slightly contemplative, relatable concern..
+
+**********************************************************************
+SCENE 2 — Problem - articulate the frustration of generic gift searching.
+**********************************************************************
+Timing: 5.0s → 10.0s (5.0s)
+Location: Creative home studio, bathed in warm afternoon light.
+Transition: Cut
+
+CAMERA:
+  Type: Static shot.
+  Lens: 50mm prime
+  Distance: Medium Shot (MS), showing more of her upper body and the gift.
+  Movement: Static.
+  Framing: Character slightly to the left of center, allowing some background detail to be visible on the right.
+  Angle: Eye-level.
+  Focus: Shallow depth of field, character sharp, background softly blurred.
+
+LIGHTING:
+  Direction: Warm, natural sunlight from the left, casting a soft glow on her face.
+  Temperature: Warm, daylight.
+  Softness: Soft diffused light.
+  Intensity: Natural ambient light.
+  Weather: Sunny.
+
+ENVIRONMENT:
+  Architecture: Light walls, glimpse of the window's light and shadow patterns.
+  Furniture: More of the workbench and some pottery items are softly visible in the background.
+  Decor: Blurred creative items.
+
+CHARACTER:
+  Action: Character looks up from the gift, making slight eye contact with the camera, then gestures subtly with her free hand (or holding the gift) as if expressing a common frustration.
+  Gestures: A slight shrug or a gentle hand gesture outward, indicating a search. A subtle, empathetic furrow of the brow.
+  Expression: Empathetic, understanding, slightly frustrated.
+  Smile: No
+  Eye Contact: Briefly to camera, then looking slightly off-camera as if reflecting on the problem.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "The endless search for unique, thoughtful presents can be frustrating. Generic options just don't capture the essence of what you want to say."
+
+MUSIC / SFX:
+  Music: Elegant, calm instrumental music continues, perhaps a slight shift to a more reflective tone.
+  SFX: Subtle, almost imperceptible 'thinking' hum.
+  Ambience: Quiet indoor hum.
+
+ON-SCREEN TEXT:
+  Captions: "Tired of generic gifts?"
+
+GENERATIVE VIDEO PROMPT:
+  A Static shot. Medium Shot (MS), showing more of her upper body and the gift. shot on a 50mm prime lens, Static. movement, Character slightly to the left of center, allowing some background detail to be visible on the right. framing. Environment: Light walls, glimpse of the window's light and shadow patterns.. Lighting: Warm, natural sunlight from the left, casting a soft glow on her face., Warm, daylight.. Presenter: Character looks up from the gift, making slight eye contact with the camera, then gestures subtly with her free hand (or holding the gift) as if expressing a common frustration.; expression: Empathetic, understanding, slightly frustrated..
+
+**********************************************************************
+SCENE 3 — Solution - introduce Not on The High Street as the answer.
+**********************************************************************
+Timing: 10.0s → 15.0s (5.0s)
+Location: Creative home studio, bathed in warm afternoon light.
+Transition: Cut
+
+CAMERA:
+  Type: Subtle push-in.
+  Lens: 50mm prime
+  Distance: Medium Shot (MS) to Medium Close-Up (MCU), slowly pushing in.
+  Movement: Slow, controlled push-in.
+  Framing: Character centered, gift held slightly to the side.
+  Angle: Eye-level.
+  Focus: Shallow depth of field, character and gift in sharp focus.
+
+LIGHTING:
+  Direction: Warm, natural sunlight from the left, creating a soft glow around her.
+  Temperature: Warm, daylight.
+  Softness: Soft diffused light.
+  Intensity: Natural ambient light, with a gentle lift in brightness.
+  Weather: Sunny.
+
+ENVIRONMENT:
+  Architecture: Light walls, window light visible.
+  Furniture: Workbench, armchair, and lamp are softly visible, providing a sense of a curated space.
+  Decor: Creative elements in the background, subtly hinting at craftsmanship.
+
+CHARACTER:
+  Action: Character's expression brightens. She looks directly at the camera, holding the gift up slightly as if presenting a discovery.
+  Gestures: A confident, open gesture with the hand holding the gift, or a slight upward tilt of the head.
+  Expression: Confident, hopeful, friendly, inviting.
+  Smile: Subtle
+  Eye Contact: Direct eye contact with the lens.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "Uncover a world of distinctive treasures at Not on The High Street. Your ultimate destination for thousands of unique finds."
+
+MUSIC / SFX:
+  Music: Elegant, calm instrumental music subtly swells with a positive, uplifting chord progression.
+  SFX: Soft, magical 'chime' or 'reveal' sound effect.
+  Ambience: Quiet indoor hum.
+
+ON-SCREEN TEXT:
+  Captions: "Discover unique treasures at Not on The High Street!"
+  Headlines: "Not on The High Street: Thousands of Unique Finds"
+
+GENERATIVE VIDEO PROMPT:
+  A Subtle push-in. Medium Shot (MS) to Medium Close-Up (MCU), slowly pushing in. shot on a 50mm prime lens, Slow, controlled push-in. movement, Character centered, gift held slightly to the side. framing. Environment: Light walls, window light visible.. Lighting: Warm, natural sunlight from the left, creating a soft glow around her., Warm, daylight.. Presenter: Character's expression brightens. She looks directly at the camera, holding the gift up slightly as if presenting a discovery.; expression: Confident, hopeful, friendly, inviting..
+
+**********************************************************************
+SCENE 4 — Benefits - highlight craftsmanship and personalization.
+**********************************************************************
+Timing: 15.0s → 20.0s (5.0s)
+Location: Creative home studio, bathed in warm afternoon light.
+Transition: Cut
+
+CAMERA:
+  Type: Slow orbit or subtle track to the side.
+  Lens: 85mm portrait lens
+  Distance: Close-Up (CU) on the gift and character's hands, then pulls back slightly to MCU.
+  Movement: Slow, gentle pull back, perhaps a very slight pan to reveal more of the gift.
+  Framing: Initially focused on the hands and gift, then reframes to include her smiling face.
+  Angle: Slightly low-angle to emphasize the gift, then eye-level.
+  Focus: Rack focus from the gift's details to the character's face, or sharp focus on both.
+
+LIGHTING:
+  Direction: Warm, natural sunlight from the left, creating beautiful highlights on the gift and her hands.
+  Temperature: Warm, daylight.
+  Softness: Soft diffused light, emphasizing textures.
+  Intensity: Natural ambient light.
+  Weather: Sunny.
+
+ENVIRONMENT:
+  Architecture: Blurred background of the studio, hinting at the creative process.
+  Furniture: Very soft blur of the workbench and its tools, implying the 'made' aspect.
+  Decor: Blurred creative elements.
+
+CHARACTER:
+  Action: Character gently unwraps or adjusts the gift, revealing a glimpse of what's inside (or emphasizing the packaging). She looks at it with admiration, then looks at the camera with a proud, warm smile.
+  Gestures: Delicate, appreciative hand movements around the gift. A gentle nod of satisfaction.
+  Expression: Proud, appreciative, warm, confident in the product's quality.
+  Smile: Subtle
+  Eye Contact: Looks at the gift, then makes warm eye contact with the camera.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "Each item, from elegant jewellery to bespoke homeware, is passionately made or sourced by the UK’s finest small businesses. Give a gift as individual as your loved one."
+
+MUSIC / SFX:
+  Music: Elegant, calm instrumental music continues, perhaps with a more melodic, heartwarming passage.
+  SFX: Soft, delicate rustle of paper, gentle metallic 'clink' if jewelry is implied.
+  Ambience: Quiet indoor hum.
+
+ON-SCREEN TEXT:
+  Captions: "Made with passion by UK's best small businesses."
+  Headlines: "Support UK Small Businesses"
+  Product Highlights: Elegant Jewellery | Bespoke Homeware
+
+GENERATIVE VIDEO PROMPT:
+  A Slow orbit or subtle track to the side. Close-Up (CU) on the gift and character's hands, then pulls back slightly to MCU. shot on a 85mm portrait lens lens, Slow, gentle pull back, perhaps a very slight pan to reveal more of the gift. movement, Initially focused on the hands and gift, then reframes to include her smiling face. framing. Environment: Blurred background of the studio, hinting at the creative process.. Lighting: Warm, natural sunlight from the left, creating beautiful highlights on the gift and her hands., Warm, daylight.. Presenter: Character gently unwraps or adjusts the gift, revealing a glimpse of what's inside (or emphasizing the packaging). She looks at it with admiration, then looks at the camera with a proud, warm smile.; expression: Proud, appreciative, warm, confident in the product's quality..
+
+**********************************************************************
+SCENE 5 — Trust & CTA - build confidence and prompt action.
+**********************************************************************
+Timing: 20.0s → 30.0s (10.0s)
+Location: Creative home studio, bathed in warm afternoon light.
+Transition: Cut
+
+CAMERA:
+  Type: Subtle push-in or static close-up.
+  Lens: 50mm prime
+  Distance: Medium Close-Up (MCU) to Close-Up (CU) on her face and the gift.
+  Movement: Slow, almost imperceptible push-in to enhance intimacy and connection.
+  Framing: Character centered, with the gift held naturally.
+  Angle: Eye-level.
+  Focus: Shallow depth of field, sharp on the character's face and the gift, soft background.
+
+LIGHTING:
+  Direction: Warm, natural sunlight from the left, beautifully illuminating her face and creating a soft halo.
+  Temperature: Warm, daylight.
+  Softness: Soft diffused light, flattering and inviting.
+  Intensity: Natural ambient light, with a slightly brighter, more inviting feel.
+  Weather: Sunny.
+
+ENVIRONMENT:
+  Architecture: Blurred background of the studio, showing the armchair and lamp softly.
+  Furniture: Softly blurred armchair and lamp, enhancing the cozy, trustworthy atmosphere.
+  Decor: Subtle hints of the curated decor.
+
+CHARACTER:
+  Action: Character holds the gift, looking directly at the camera with a genuine, warm smile. She might make a subtle, inviting gesture with her free hand towards the viewer.
+  Gestures: Open hand gesture towards the camera, a slight nod of reassurance.
+  Expression: Trustworthy, genuinely happy, encouraging, warm.
+  Smile: Yes
+  Eye Contact: Direct, sustained eye contact with the lens, warm and inviting.
+
+DIALOGUE / VOICEOVER:
+  Voiceover: "Join countless others who trust us to deliver exceptional quality and unparalleled craftsmanship, making every moment unforgettable. Ready to make your next gift truly memorable? Explore Not on The High Street now. Learn More."
+
+MUSIC / SFX:
+  Music: Elegant, calm instrumental music swells to a final, reassuring, and uplifting crescendo, then gently fades.
+  SFX: Soft, affirming 'sparkle' or 'magic' sound effect during CTA.
+  Ambience: Quiet indoor hum, fading out with music.
+
+ON-SCREEN TEXT:
+  Captions: "Make every moment unforgettable. Explore Not on The High Street now."
+  Headlines: "Your Next Memorable Gift Awaits!"
+  Product Highlights: CTA: Learn More
+
+GENERATIVE VIDEO PROMPT:
+  A Subtle push-in or static close-up. Medium Close-Up (MCU) to Close-Up (CU) on her face and the gift. shot on a 50mm prime lens, Slow, almost imperceptible push-in to enhance intimacy and connection. movement, Character centered, with the gift held naturally. framing. Environment: Blurred background of the studio, showing the armchair and lamp softly.. Lighting: Warm, natural sunlight from the left, beautifully illuminating her face and creating a soft halo., Warm, daylight.. Presenter: Character holds the gift, looking directly at the camera with a genuine, warm smile. She might make a subtle, inviting gesture with her free hand towards the viewer.; expression: Trustworthy, genuinely happy, encouraging, warm..
+
+------------------------------------------------------------------------------
+24. ENDING / CALL TO ACTION
+------------------------------------------------------------------------------
+- End Screen: Not on The High Street · Ready to make your next gift truly memorable? Explore Not on The High Street now. Learn More.
+- CTA Text: Ready to make your next gift truly memorable? Explore Not on The High Street now. Learn More.
+
+
+------------------------------------------------------------------------------
+25. RENDERING SETTINGS
+------------------------------------------------------------------------------
+- Platform: Instagram Reels
+- Resolution: 1080x1920
+- FPS: 30
+- Aspect Ratio: 9:16
+- Codec: H.264 High / H.265 optional for archive
+- HDR: False
+- Bitrate: 8–15 Mbps for 1080p delivery
+- Output Format: mp4
+- Compression: H.264 high profile
+- Duration: 30
+
+------------------------------------------------------------------------------
+26. PLATFORM OPTIMIZATION
+------------------------------------------------------------------------------
+- Instagram: aspect=9:16; length=15–30s preferred; notes=Captions on; first 3s hook critical
+- Youtube: aspect=16:9 or 9:16 Shorts; length=30s+ ok; notes=End screen + cards
+- Tiktok: aspect=9:16; length=15–30s; notes=Native feel, fast hook
+- Facebook: aspect=1:1 or 9:16; length=15–30s; notes=Captions mandatory; silent-autoplay
+- Linkedin: aspect=1:1 or 16:9; length=15–30s; notes=Professional tone; soft CTA
+- Pinterest: aspect=9:16 or 2:3; length=15–30s; notes=Lifestyle stills energy
+- Website: aspect=9:16; length=30s; notes=Hero banner / PDP embed
+- Heygen: aspect=9:16; length=30s; notes=talking_photo + image background payload
+- Primary Platform: Instagram Reels
+
+------------------------------------------------------------------------------
+27. PROVIDER SETTINGS
+------------------------------------------------------------------------------
+- heygen: FILLED
+- gemini_video: STUB (reserved)
+- veo: STUB (reserved)
+- runway: STUB (reserved)
+- kling: STUB (reserved)
+- pika: STUB (reserved)
+- luma: STUB (reserved)
+  HeyGen avatar: history:d748e10b1a3d:avatar
+  HeyGen voice: en-GB-SoniaNeural
+  HeyGen resolution: 1080x1920
+  HeyGen scenes: 5
+
+------------------------------------------------------------------------------
+28. AI PROMPT PACKAGE
+------------------------------------------------------------------------------
+MASTER PROMPT:
+  Create a 30s 9:16 commercial for Not on The High Street. Objective: Sales & Conversions. USP: Not on The High Street is a UK-based marketplace specializing in gifts and. Presenter matching Unique Gift Seeker. Visual style: modern ecommerce - clean, bright, curated, and authentic.. End with CTA: Ready to make your next gift truly memorable? Explore Not on The High Street now. Learn More..
+
+NEGATIVE PROMPT:
+  Do not change wardrobe mid-video; do not invent new background architecture; no distorted hands/faces; no watermark; no competing logos; no oversaturated grade; no text overlapping face; no inconsistent lighting direction.
+
+CAMERA PROMPT: ARRI ALEXA Mini LF, 50mm prime, ISO 400, f/2.8, shutter 1/60, WB Daylight (5600K) with a slight warm bias to enhance natural sunlight., 30fps, Rule of thirds for subject placement, using leading lines from furniture and window for depth.
+LIGHTING PROMPT: Key: Warm, natural sunlight from the left, highlighting the character's hair and the gift.; Fill: Natural ambient light with a soft key from the window.; Temp: Warm, daylight.; Softness: Soft diffused light, with gentle shadows.
+MOTION PROMPT: Body: Relaxed and confident posture, often with a slight lean or shift of weight.; Head: Smooth, natural turns to engage with the environment or product.; Eyes: Direct eye contact with the lens when addressing the viewer, otherwise focused on the product or task.; Idle: Micro-movements to avoid robotic stillness
+VOICE PROMPT: Sonia (UK Female - Editorial) (female, British English), style: A luxurious, calm, and sophisticated tone, delivered with the specific 'Seeds, bulbs & grow your own' voice, emphasizing unique and curated finds., speed 1.0, energy Balanced and engaging
+BACKGROUND PROMPT: Rustic-modern interior with large, single-pane windows, plain walls, and wooden floors. Features white baseboards., Creative workspace / craft room / home studio, Sturdy, dark wooden workbench/table with a lower shelf, a beige fabric armchair with a throw blanket, and a tall, slender floor lamp with a beige shade., Calm, inviting, creative, productive, warm, and serene., Sunny, clear day, with strong, warm sunlight streaming through the window., Warm, daylight.
+
+SCENE PROMPTS:
+  Scene 1: Medium Close-Up (MCU) of the character, framing from chest up, with the gift prominent. Static shot, handheld feel. on 50mm prime, Static, with minimal natural sway., Warm, daylight. light from Warm, natural sunlight from the left, highlighting the character's hair and the gift.. Presenter Standing, holding the wrapped gift, looking down at it with a slightly thoughtful or pensive expression, as if contemplating the perfect gift., Thoughtful, slightly contemplative, relatable concern., in Plain light walls, glimpse of the wooden floor and workbench edge..
+  Scene 2: Medium Shot (MS), showing more of her upper body and the gift. Static shot. on 50mm prime, Static., Warm, daylight. light from Warm, natural sunlight from the left, casting a soft glow on her face.. Presenter Character looks up from the gift, making slight eye contact with the camera, then gestures subtly with her free hand (or holding the gift) as if expressing a common frustration., Empathetic, understanding, slightly frustrated., in Light walls, glimpse of the window's light and shadow patterns..
+  Scene 3: Medium Shot (MS) to Medium Close-Up (MCU), slowly pushing in. Subtle push-in. on 50mm prime, Slow, controlled push-in., Warm, daylight. light from Warm, natural sunlight from the left, creating a soft glow around her.. Presenter Character's expression brightens. She looks directly at the camera, holding the gift up slightly as if presenting a discovery., Confident, hopeful, friendly, inviting., in Light walls, window light visible..
+  Scene 4: Close-Up (CU) on the gift and character's hands, then pulls back slightly to MCU. Slow orbit or subtle track to the side. on 85mm portrait lens, Slow, gentle pull back, perhaps a very slight pan to reveal more of the gift., Warm, daylight. light from Warm, natural sunlight from the left, creating beautiful highlights on the gift and her hands.. Presenter Character gently unwraps or adjusts the gift, revealing a glimpse of what's inside (or emphasizing the packaging). She looks at it with admiration, then looks at the camera with a proud, warm smile., Proud, appreciative, warm, confident in the product's quality., in Blurred background of the studio, hinting at the creative process..
+  Scene 5: Medium Close-Up (MCU) to Close-Up (CU) on her face and the gift. Subtle push-in or static close-up. on 50mm prime, Slow, almost imperceptible push-in to enhance intimacy and connection., Warm, daylight. light from Warm, natural sunlight from the left, beautifully illuminating her face and creating a soft halo.. Presenter Character holds the gift, looking directly at the camera with a genuine, warm smile. She might make a subtle, inviting gesture with her free hand towards the viewer., Trustworthy, genuinely happy, encouraging, warm., in Blurred background of the studio, showing the armchair and lamp softly..
+
+------------------------------------------------------------------------------
+29. VALIDATION REPORT
+------------------------------------------------------------------------------
+- Passed: True
+- Summary: All critical quality checks passed (score 96/100)
+- Overall Score: 96/100
+  [PASS] cta_present: CTA text is present
+  [PASS] scenes_count: Expected 5 scenes, found 5
+  [PASS] duration_correct: Scene durations sum to 30.0s (target 30s)
+  [PASS] length: Length check 30s vs 30s
+  [PASS] platform_compatible: Platform=Instagram Reels, aspect=9:16
+  [PASS] brand_match: Brand 'Not on The High Street' consistent across sections
+  [PASS] brand_consistency: Brand consistency alias
+  [PASS] persona_match: Persona 'Unique Gift Seeker' consistent
+  [PASS] persona_consistency: Persona consistency alias
+  [PASS] dialogue_match: Every scene has dialogue or voiceover
+  [PASS] dialogue_consistency: Dialogue continuity alias
+  [PASS] grammar: Core marketing copy blocks present and non-trivial
+  [PASS] camera_match: All scenes include camera specs
+  [PASS] camera_continuity: Camera continuity alias
+  [PASS] scene_match: Scenes have purposes defined
+  [WARN] lighting_continuity: Lighting gaps=[] unique_directions=["warm, natural sunlight from the left, highlighting the character's hair and the gift.", 'warm, natural sunlight from the left, beautifully illuminating her face and creating a soft halo.', 'warm, natural sunlight from the left, creating beautiful highlights on the gift and her hands.', 'warm, natural sunlight from the left, creating a soft glow around her.', 'warm, natural sunlight from the left, casting a soft glow on her face.']
+  [PASS] clothing_continuity: Wardrobe continuity rule and appearance defined
+  [PASS] background_continuity: Background analysis and per-scene environment present
+  [PASS] product_consistency: Products section present
+  [PASS] creative_strategy: Creative strategy defined
+  [PASS] prompt_quality: Prompt package master + negative prompts present
+  [PASS] character_dna: Character DNA present
+  [PASS] scene_continuity: Scene continuity rules present
+
+------------------------------------------------------------------------------
+30. ASSET MANIFEST
+------------------------------------------------------------------------------
+- Avatar: history:d748e10b1a3d:avatar
+- Background: history:d748e10b1a3d:background
+- Logo: brand:Not on The High Street:logo
+- Product Images: Marketplace / gifts, Jewellery, Home, Accessories
+- Icons: brand icon set (minimal line)
+- Music: Elegant, calm instrumental, acoustic folk-jazz or light classical.
+- Voice: en-GB-SoniaNeural
+- Fonts: primary: Brand sans-serif display, secondary: Clean editorial sans, captions: Bold geometric sans for mobility readability
+- Animations: caption fade / logo bumper
+
+------------------------------------------------------------------------------
+31. ANALYTICS METADATA
+------------------------------------------------------------------------------
+- Campaign ID: d748e10b1a3d
+- Version: 2.0.0
+- Generation Time: 2026-07-16T09:26:15.161829+00:00
+- LLM Used: gemini-2.5-flash
+- Prompt Version: creative_package.v3
+- Model Version: gemini-2.5-flash
+- Language: English
+- Country: UK
+- Created By: ADNOVA Creative Director Pipeline
+- KPI: Sales & Conversions
+
+------------------------------------------------------------------------------
+32. FUTURE EXPANSION (RESERVED)
+------------------------------------------------------------------------------
+- Lip Sync: Planned — provider-specific lip sync pass
+- Subtitles: Planned — auto SRT/VTT export
+- Translations: Planned — multi-language package fork
+- A/B Variants: Planned — hook/CTA variants
+- Multiple Presenters: Planned — multi-avatar cutdowns
+- Interactive Video: Planned — clickable CTA layers
+- Localization: Planned — region currency/legal overlays
+- Dynamic CTA: Planned — feed-driven CTA swap
+
+------------------------------------------------------------------------------
+33. DIRECTOR NOTES
+------------------------------------------------------------------------------
+Produce a complete 30-second commercial for Not on The High Street on Instagram Reels, aspect 9:16. Lock wardrobe, lighting direction, and background architecture. Deliver presenter DNA for Unique Gift Seeker with voice Sonia (UK Female - Editorial). Hero product: Marketplace / gifts. End on logo + CTA: "Ready to make your next gift truly memorable? Explore Not on The High Street now. Learn More.".
+
+==============================================================================
+END OF MASTER COMMERCIAL VIDEO GENERATION SCRIPT
+==============================================================================

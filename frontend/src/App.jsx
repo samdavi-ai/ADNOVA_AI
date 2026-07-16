@@ -19,6 +19,13 @@ import {
   Eye,
   X,
   Grid,
+  Video,
+  Film,
+  FileText,
+  Layers,
+  Tv,
+  Activity,
+  Volume2
 } from 'lucide-react';
 
 // ──────────────────────────────────────────────────────────
@@ -47,6 +54,33 @@ export default function App() {
   const [historyItems, setHistoryItems] = useState([]);
   const [historyLoading, setHistoryLoading] = useState(false);
   const [viewingHistoryItem, setViewingHistoryItem] = useState(null); // metadata object
+
+  // Video Prompt Generation states
+  const [selectedVideoBoardId, setSelectedVideoBoardId] = useState('');
+  const [videoWorkflowMode, setVideoWorkflowMode] = useState('existing'); // 'existing' | 'manual'
+  const [videoAvatarFile, setVideoAvatarFile] = useState(null);
+  const [videoBackgroundFile, setVideoBackgroundFile] = useState(null);
+  const [videoBoardJsonFile, setVideoBoardJsonFile] = useState(null);
+  const [campaignBlueprint, setCampaignBlueprint] = useState({
+    campaignGoal: 'Boost Conversions',
+    campaignType: 'Product Showcase',
+    marketingObjective: 'Sales & Leads',
+    visualStyle: 'Cinematic & Premium',
+    videoLength: 30,
+    targetPlatform: 'HeyGen',
+    language: 'English',
+    voice: 'Auto',
+    aspectRatio: '9:16',
+    resolution: '1080×1920',
+    cta: 'Shop the collection today'
+  });
+  const [videoLoadingStep, setVideoLoadingStep] = useState(0);
+  const [generatedVideoPackage, setGeneratedVideoPackage] = useState(null);
+  const [videoActiveTab, setVideoActiveTab] = useState('master');
+  const [videoRenderJob, setVideoRenderJob] = useState(null);
+  const [videoRenderHistory, setVideoRenderHistory] = useState([]);
+  const [videoRenderBusy, setVideoRenderBusy] = useState(false);
+  const [videoRenderError, setVideoRenderError] = useState('');
 
   // DOM references for dynamic HTML board scaling & image export
   const canvasRef = useRef(null);
@@ -219,6 +253,54 @@ export default function App() {
     };
   }, [screen, generatedImage, viewingHistoryItem]);
 
+  const formatVideoError = (err) => {
+    if (!err) return '';
+    if (typeof err === 'string') return err;
+    if (typeof err === 'object') {
+      if (err.message) return String(err.message);
+      if (err.detail) return typeof err.detail === 'string' ? err.detail : JSON.stringify(err.detail);
+      if (err.code) return String(err.code);
+      try {
+        return JSON.stringify(err);
+      } catch {
+        return 'Video render failed.';
+      }
+    }
+    return String(err);
+  };
+
+  // Poll HeyGen live render status until completed or failed
+  useEffect(() => {
+    const packageId = generatedVideoPackage?.package_id;
+    const jobId = videoRenderJob?.job_id;
+    const status = videoRenderJob?.status;
+    if (!packageId || !jobId || status === 'completed' || status === 'failed') return undefined;
+
+    const timer = setInterval(async () => {
+      try {
+        const res = await fetch(`/api/video/packages/${packageId}/render/${jobId}`);
+        if (!res.ok) return;
+        const data = await res.json();
+        if (!data.job) return;
+        setVideoRenderJob({
+          ...data.job,
+          _previewUrl: data.preview_url,
+          _downloadUrl: data.download_url,
+        });
+        if (data.job.status === 'failed' && data.job.error) {
+          setVideoRenderError(formatVideoError(data.job.error));
+        }
+        if (data.job.status === 'completed' || data.job.status === 'failed') {
+          fetchVideoRenderHistory(packageId);
+        }
+      } catch {
+        /* ignore transient poll errors */
+      }
+    }, 1500);
+
+    return () => clearInterval(timer);
+  }, [generatedVideoPackage?.package_id, videoRenderJob?.job_id, videoRenderJob?.status]);
+
   // ── Browser-side PNG Renderer and Exporter ─────────────
   const exportBoardAsPng = () => {
     if (!canvasRef.current) return;
@@ -320,6 +402,174 @@ export default function App() {
     fetchHistory();
   };
 
+  const openVideoDirector = () => {
+    setScreen('video_director');
+    fetchHistory();
+  };
+
+  const handleVideoReset = () => {
+    setGeneratedVideoPackage(null);
+    setSelectedVideoBoardId('');
+    setVideoAvatarFile(null);
+    setVideoBackgroundFile(null);
+    setVideoBoardJsonFile(null);
+    setVideoRenderJob(null);
+    setVideoRenderHistory([]);
+    setVideoRenderError('');
+    setVideoActiveTab('master');
+    setScreen('video_director');
+  };
+
+  const videoRenderSettings = () => ({
+    duration: campaignBlueprint.videoLength || 30,
+    platform: campaignBlueprint.targetPlatform || 'HeyGen',
+    language: campaignBlueprint.language || 'English',
+    voice: campaignBlueprint.voice || 'Auto',
+    aspect_ratio: campaignBlueprint.aspectRatio || '9:16',
+    resolution: campaignBlueprint.resolution || '1080×1920',
+  });
+
+  const fetchVideoRenderHistory = async (packageId) => {
+    if (!packageId) return;
+    try {
+      const res = await fetch(`/api/video/packages/${packageId}/renders`);
+      if (!res.ok) return;
+      const data = await res.json();
+      setVideoRenderHistory(data.jobs || []);
+    } catch {
+      /* ignore */
+    }
+  };
+
+  const handleGenerateVideo = async () => {
+    const packageId = generatedVideoPackage?.package_id;
+    if (!packageId) {
+      setVideoRenderError('Missing package id. Regenerate the creative package first.');
+      return;
+    }
+    setVideoRenderBusy(true);
+    setVideoRenderError('');
+    try {
+      const res = await fetch(`/api/video/packages/${packageId}/render`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ settings: videoRenderSettings() }),
+      });
+      const data = await res.json();
+      if (!res.ok) throw new Error(formatVideoError(data.detail) || 'Failed to start video render.');
+      setVideoRenderJob(data.job);
+      setVideoActiveTab('preview');
+      await fetchVideoRenderHistory(packageId);
+    } catch (err) {
+      setVideoRenderError(err.message || 'Video render failed.');
+    } finally {
+      setVideoRenderBusy(false);
+    }
+  };
+
+  const readFileAsText = (file) => {
+    return new Promise((resolve, reject) => {
+      const reader = new FileReader();
+      reader.onload = (e) => resolve(e.target.result);
+      reader.onerror = (err) => reject(err);
+      reader.readAsText(file);
+    });
+  };
+
+  const handleGenerateVideoPackage = async () => {
+    if (videoWorkflowMode === 'existing' && !selectedVideoBoardId) {
+      setErrorMessage('Please select a persona board first.');
+      return;
+    }
+
+    if (videoWorkflowMode === 'manual') {
+      if (!videoAvatarFile) {
+        setErrorMessage('Please upload a customer avatar image.');
+        return;
+      }
+      if (!videoBoardJsonFile) {
+        setErrorMessage('Please upload a persona board JSON file.');
+        return;
+      }
+    }
+
+    setScreen('video_loading');
+    setVideoLoadingStep(0);
+    setErrorMessage('');
+
+    // Setup animated progress indicators matching backend stages
+    const step1 = setTimeout(() => setVideoLoadingStep(1), 1500);
+    const step2 = setTimeout(() => setVideoLoadingStep(2), 3500);
+    const step3 = setTimeout(() => setVideoLoadingStep(3), 5500);
+    const step4 = setTimeout(() => setVideoLoadingStep(4), 7500);
+    const step5 = setTimeout(() => setVideoLoadingStep(5), 9000);
+
+    try {
+      let response;
+      if (videoWorkflowMode === 'existing') {
+        response = await fetch('/api/video/generate', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            history_id: selectedVideoBoardId,
+            campaign_blueprint: campaignBlueprint
+          })
+        });
+      } else {
+        // Simple manual files workflow
+        const boardText = await readFileAsText(videoBoardJsonFile);
+        
+        // Simple client-side JSON validity check
+        try {
+          JSON.parse(boardText);
+        } catch (jErr) {
+          throw new Error('Invalid JSON file format.');
+        }
+
+        const formData = new FormData();
+        formData.append('avatar', videoAvatarFile);
+        if (videoBackgroundFile) {
+          formData.append('background', videoBackgroundFile);
+        }
+        formData.append('board_json', boardText);
+        formData.append('campaign_blueprint', JSON.stringify(campaignBlueprint));
+
+        response = await fetch('/api/video/generate-simple', {
+          method: 'POST',
+          body: formData
+        });
+      }
+
+      const data = await response.json();
+
+      if (!response.ok) {
+        throw new Error(data.detail || 'Failed to generate video package.');
+      }
+
+      // Clear timers
+      clearTimeout(step1);
+      clearTimeout(step2);
+      clearTimeout(step3);
+      clearTimeout(step4);
+      clearTimeout(step5);
+
+      setGeneratedVideoPackage(data);
+      setVideoActiveTab('master');
+      setVideoRenderJob(null);
+      setVideoRenderError('');
+      setScreen('video_result');
+      if (data.package_id) fetchVideoRenderHistory(data.package_id);
+    } catch (err) {
+      clearTimeout(step1);
+      clearTimeout(step2);
+      clearTimeout(step3);
+      clearTimeout(step4);
+      clearTimeout(step5);
+      setErrorMessage(err.message || 'Generation failed.');
+      setScreen('video_director');
+    }
+  };
+
   const viewHistoryItem = (item) => {
     setViewingHistoryItem(item);
     setViewMode('board');
@@ -398,6 +648,15 @@ export default function App() {
         </div>
 
         <div className="header-actions">
+          {/* Video Director button — always visible */}
+          <button
+            className={`btn-secondary ${screen === 'video_director' || screen === 'video_loading' || screen === 'video_result' ? 'active' : ''}`}
+            onClick={openVideoDirector}
+          >
+            <Video size={14} />
+            Video Director
+          </button>
+
           {/* History button — always visible */}
           <button
             className={`btn-secondary ${screen === 'history' || screen === 'historyView' ? 'active' : ''}`}
@@ -407,7 +666,8 @@ export default function App() {
             History
           </button>
 
-          {screen !== 'upload' && screen !== 'history' && screen !== 'historyView' && (
+          {screen !== 'upload' && screen !== 'history' && screen !== 'historyView' && 
+           screen !== 'video_director' && screen !== 'video_loading' && screen !== 'video_result' && (
             <button className="btn-secondary" onClick={handleReset}>
               <ArrowLeft size={14} />
               New Upload
@@ -418,6 +678,13 @@ export default function App() {
             <button className="btn-secondary" onClick={handleReset}>
               <Upload size={14} />
               Generate New
+            </button>
+          )}
+
+          {screen === 'video_result' && (
+            <button className="btn-secondary" onClick={handleVideoReset}>
+              <ArrowLeft size={14} />
+              New Video
             </button>
           )}
         </div>
@@ -1048,6 +1315,673 @@ export default function App() {
             </div>
           );
         })()}
+
+        {/* ─── VIDEO DIRECTOR CONFIGURATION SCREEN ─── */}
+        {screen === 'video_director' && (
+          <div className="video-director-screen animate-fade-in">
+            <div className="video-director-header">
+              <div className="video-director-title-area">
+                <div className="video-icon-wrap">
+                  <Film size={24} />
+                </div>
+                <div>
+                  <h2>AI Commercial Video Director</h2>
+                  <p>Generate one A–Z master commercial video script from customer persona boards — strategy, scenes, prompts, and validation in a single deliverable.</p>
+                </div>
+              </div>
+            </div>
+
+            {historyItems.length === 0 ? (
+              <div className="history-empty">
+                <div className="history-empty-icon">
+                  <Users size={40} />
+                </div>
+                <h3>No Customer Personas Available</h3>
+                <p>You need to generate at least one customer persona board first before designing a video campaign.</p>
+                <button className="btn-generate" onClick={handleReset} style={{ marginTop: 16 }}>
+                  <Upload size={16} />
+                  Generate Persona Board
+                </button>
+              </div>
+            ) : (
+              <div className="video-director-layout">
+                {/* Left side form */}
+                <div className="glass-card config-card stagger">
+                  <h3><Activity size={16} /> Campaign Blueprint Configuration</h3>
+
+                  {/* WORKFLOW MODE SELECTOR */}
+                  <div className="view-mode-selector" style={{ margin: '0 0 20px 0', maxWidth: 'none' }}>
+                    <button
+                      className={`view-mode-btn ${videoWorkflowMode === 'existing' ? 'active' : ''}`}
+                      onClick={() => setVideoWorkflowMode('existing')}
+                    >
+                      <Clock size={13} style={{ marginRight: 4 }} />
+                      Use Persona Board
+                    </button>
+                    <button
+                      className={`view-mode-btn ${videoWorkflowMode === 'manual' ? 'active' : ''}`}
+                      onClick={() => setVideoWorkflowMode('manual')}
+                    >
+                      <Upload size={13} style={{ marginRight: 4 }} />
+                      Upload Assets Manually
+                    </button>
+                  </div>
+                  
+                  {videoWorkflowMode === 'existing' ? (
+                    <div className="form-group">
+                      <label htmlFor="board-select">Select Target Persona Board</label>
+                      <select
+                        id="board-select"
+                        className="form-control"
+                        value={selectedVideoBoardId}
+                        onChange={(e) => setSelectedVideoBoardId(e.target.value)}
+                      >
+                        <option value="">-- Choose generated persona board --</option>
+                        {historyItems.map(item => (
+                          <option key={item.id} value={item.id}>
+                            {item.brandName} - {item.personaName} ({item.personaLabel})
+                          </option>
+                        ))}
+                      </select>
+                    </div>
+                  ) : (
+                    <div className="manual-upload-section video-gen-uploads">
+                      <div className="video-gen-section-label">VIDEO GENERATION — Assets</div>
+
+                      {/* AVATAR */}
+                      <div>
+                        <label className="video-gen-field-label">Avatar Image</label>
+                        <div
+                          className="drop-zone video-gen-drop"
+                          onClick={() => document.getElementById('video-avatar-upload-file').click()}
+                        >
+                          <Image className="drop-zone-icon" size={22} />
+                          <div className="drop-zone-text">
+                            {videoAvatarFile
+                              ? <span>Selected: <strong>{videoAvatarFile.name}</strong></span>
+                              : <span><strong>Upload</strong> avatar image</span>}
+                          </div>
+                          <input
+                            type="file"
+                            id="video-avatar-upload-file"
+                            accept="image/*"
+                            onChange={(e) => setVideoAvatarFile(e.target.files[0])}
+                            style={{ display: 'none' }}
+                          />
+                        </div>
+                      </div>
+
+                      {/* BACKGROUND */}
+                      <div>
+                        <label className="video-gen-field-label">Background Image</label>
+                        <div
+                          className="drop-zone video-gen-drop"
+                          onClick={() => document.getElementById('video-background-upload-file').click()}
+                        >
+                          <Image className="drop-zone-icon" size={22} />
+                          <div className="drop-zone-text">
+                            {videoBackgroundFile
+                              ? <span>Selected: <strong>{videoBackgroundFile.name}</strong></span>
+                              : <span><strong>Upload</strong> background image</span>}
+                          </div>
+                          <input
+                            type="file"
+                            id="video-background-upload-file"
+                            accept="image/*"
+                            onChange={(e) => setVideoBackgroundFile(e.target.files[0] || null)}
+                            style={{ display: 'none' }}
+                          />
+                        </div>
+                      </div>
+
+                      {/* BRAND JSON */}
+                      <div>
+                        <label className="video-gen-field-label">Brand JSON</label>
+                        <div
+                          className="drop-zone video-gen-drop"
+                          onClick={() => document.getElementById('video-board-upload-file').click()}
+                        >
+                          <FileJson className="drop-zone-icon" size={22} />
+                          <div className="drop-zone-text">
+                            {videoBoardJsonFile
+                              ? <span>Selected: <strong>{videoBoardJsonFile.name}</strong></span>
+                              : <span><strong>Upload</strong> brand / persona board JSON</span>}
+                          </div>
+                          <input
+                            type="file"
+                            id="video-board-upload-file"
+                            accept=".json"
+                            onChange={(e) => setVideoBoardJsonFile(e.target.files[0])}
+                            style={{ display: 'none' }}
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  )}
+
+                  <div className="video-gen-settings-panel">
+                    <div className="video-gen-section-label">Video Duration</div>
+                    <select
+                      className="form-control"
+                      style={{ maxWidth: 320, marginBottom: 12 }}
+                      value={campaignBlueprint.videoLength}
+                      onChange={(e) => setCampaignBlueprint(prev => ({ ...prev, videoLength: parseInt(e.target.value, 10) }))}
+                      aria-label="Video duration"
+                    >
+                      <option value="15">15 seconds (Short form)</option>
+                      <option value="30">30 seconds (Standard commercial)</option>
+                      <option value="60">60 seconds (Extended showcase)</option>
+                    </select>
+
+                    <div className="video-gen-section-label">Platform</div>
+                    <label className="video-gen-radio">
+                      <input type="radio" checked readOnly />
+                      <span>HeyGen</span>
+                    </label>
+
+                    <div className="video-gen-kv-grid">
+                      <div>
+                        <span className="video-gen-kv-key">Language</span>
+                        <span className="video-gen-kv-val">{campaignBlueprint.language || 'English'}</span>
+                      </div>
+                      <div>
+                        <span className="video-gen-kv-key">Voice</span>
+                        <span className="video-gen-kv-val">{campaignBlueprint.voice || 'Auto'}</span>
+                      </div>
+                      <div>
+                        <span className="video-gen-kv-key">Aspect Ratio</span>
+                        <span className="video-gen-kv-val">{campaignBlueprint.aspectRatio || '9:16'}</span>
+                      </div>
+                      <div>
+                        <span className="video-gen-kv-key">Resolution</span>
+                        <span className="video-gen-kv-val">{campaignBlueprint.resolution || '1080×1920'}</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <button
+                    className="btn-generate"
+                    onClick={handleGenerateVideoPackage}
+                    disabled={videoWorkflowMode === 'existing' ? !selectedVideoBoardId : (!videoAvatarFile || !videoBoardJsonFile)}
+                    style={{ marginTop: 24, width: '100%', padding: '14px' }}
+                  >
+                    <Sparkles size={16} />
+                    Generate Creative Package
+                  </button>
+                </div>
+
+                {/* Right side preview */}
+                <div className="video-director-preview">
+                  {videoWorkflowMode === 'existing' && selectedVideoBoardId ? (() => {
+                    const board = historyItems.find(h => h.id === selectedVideoBoardId);
+                    if (!board) return null;
+                    return (
+                      <div className="glass-card board-brief-card animate-fade-in stagger">
+                        <div className="brief-card-header">
+                          <h4>Selected Audience Target</h4>
+                          <h3>{board.brandName}</h3>
+                          <span>{board.personaName} · {board.personaLabel}</span>
+                        </div>
+
+                        <div className="brief-card-visuals">
+                          <div className="visual-thumb">
+                            <img src={`/api/history/${board.id}/image?type=avatar`} alt="Avatar" />
+                            <span>Avatar Presenter</span>
+                          </div>
+                          {board.hasBackground && (
+                            <div className="visual-thumb">
+                              <img src={`/api/history/${board.id}/image?type=background`} alt="Background" />
+                              <span>Environment Background</span>
+                            </div>
+                          )}
+                        </div>
+
+                        <div className="brief-card-details">
+                          <div className="detail-row">
+                            <strong>Industry:</strong> <span>{board.industry}</span>
+                          </div>
+                          <div className="detail-row">
+                            <strong>Age:</strong> <span>{board.age || 'N/A'}</span>
+                          </div>
+                          <div className="detail-row">
+                            <strong>Gender:</strong> <span>{board.gender || 'N/A'}</span>
+                          </div>
+                        </div>
+                      </div>
+                    );
+                  })() : videoWorkflowMode === 'manual' && videoAvatarFile ? (
+                    <div className="glass-card board-brief-card animate-fade-in stagger">
+                      <div className="brief-card-header">
+                        <h4>Manual File Uploads</h4>
+                        <h3>Raw Assets Preview</h3>
+                        <span>{videoBoardJsonFile ? videoBoardJsonFile.name.replace('.json', '') : 'Board JSON'}</span>
+                      </div>
+
+                      <div className="brief-card-visuals">
+                        <div className="visual-thumb">
+                          <img src={URL.createObjectURL(videoAvatarFile)} alt="Uploaded Avatar" />
+                          <span>Uploaded Avatar</span>
+                        </div>
+                      </div>
+                    </div>
+                  ) : (
+                    <div className="glass-card board-brief-placeholder animate-fade-in">
+                      <Users size={32} color="var(--text-muted)" />
+                      <p>
+                        {videoWorkflowMode === 'existing' 
+                          ? 'Select a persona board from the dropdown to review target assets and demographics before generating the script packages.'
+                          : 'Upload an avatar image and JSON files to preview details here before running prompt generation.'}
+                      </p>
+                    </div>
+                  )}
+                </div>
+              </div>
+            )}
+          </div>
+        )}
+
+        {/* ─── VIDEO LOADING SCREEN ─── */}
+        {screen === 'video_loading' && (
+          <div className="loading-screen animate-scale-in">
+            <div className="loading-orb-container">
+              <div className="loading-orb" style={{ borderColor: 'var(--accent)', boxShadow: '0 0 40px rgba(99, 102, 241, 0.2)' }}>
+                <div className="loading-orb-ring" style={{ borderTopColor: 'var(--accent)' }} />
+                <div className="loading-orb-ring" style={{ borderTopColor: 'var(--accent)' }} />
+                <div className="loading-orb-ring" style={{ borderTopColor: 'var(--accent)' }} />
+                <div className="loading-orb-center" style={{ backgroundColor: 'var(--accent)' }} />
+              </div>
+            </div>
+
+            <div className="loading-info">
+              <h2>AI Video Director Orchestration</h2>
+              <p>Gemini AI agents are acting as your advertising creative agency...</p>
+            </div>
+
+            <div className="loading-steps-list stagger">
+              <div className={`loading-step ${videoLoadingStep >= 0 ? 'active' : ''} ${videoLoadingStep > 0 ? 'completed' : ''}`}>
+                <div className="step-icon">
+                  {videoLoadingStep > 0 ? <Check size={12} /> : <div className="step-spinner" />}
+                </div>
+                <span>Creative Director: Analyzing brand assets & persona alignment...</span>
+              </div>
+
+              <div className={`loading-step ${videoLoadingStep >= 1 ? 'active' : ''} ${videoLoadingStep > 1 ? 'completed' : ''}`}>
+                <div className="step-icon">
+                  {videoLoadingStep > 1 ? <Check size={12} /> : videoLoadingStep === 1 ? <div className="step-spinner" /> : null}
+                </div>
+                <span>Script Writer: Drafting high-persuasion advertising script...</span>
+              </div>
+
+              <div className={`loading-step ${videoLoadingStep >= 2 ? 'active' : ''} ${videoLoadingStep > 2 ? 'completed' : ''}`}>
+                <div className="step-icon">
+                  {videoLoadingStep > 2 ? <Check size={12} /> : videoLoadingStep === 2 ? <div className="step-spinner" /> : null}
+                </div>
+                <span>Film Director: Building scene package & continuity rules...</span>
+              </div>
+
+              <div className={`loading-step ${videoLoadingStep >= 3 ? 'active' : ''} ${videoLoadingStep > 3 ? 'completed' : ''}`}>
+                <div className="step-icon">
+                  {videoLoadingStep > 3 ? <Check size={12} /> : videoLoadingStep === 3 ? <div className="step-spinner" /> : null}
+                </div>
+                <span>Camera & Lighting Directors: Structuring visual properties & angles...</span>
+              </div>
+
+              <div className={`loading-step ${videoLoadingStep >= 4 ? 'active' : ''} ${videoLoadingStep > 4 ? 'completed' : ''}`}>
+                <div className="step-icon">
+                  {videoLoadingStep > 4 ? <Check size={12} /> : videoLoadingStep === 4 ? <div className="step-spinner" /> : null}
+                </div>
+                <span>Compiler: Assembling A–Z Master Commercial Video Script...</span>
+              </div>
+
+              <div className={`loading-step ${videoLoadingStep >= 5 ? 'active' : ''}`}>
+                <div className="step-icon">
+                  {videoLoadingStep >= 5 ? <Check size={12} /> : null}
+                </div>
+                <span>Packaging MASTER_COMMERCIAL_VIDEO_SCRIPT.txt + creative_package...</span>
+              </div>
+            </div>
+          </div>
+        )}
+
+        {/* ─── VIDEO RESULT SCREEN ─── */}
+        {screen === 'video_result' && generatedVideoPackage && (
+          <div className="video-result-screen animate-fade-in">
+            {(() => {
+              const masterText = generatedVideoPackage.master_commercial_script
+                || generatedVideoPackage.master_prompt_md
+                || '';
+              const quality = generatedVideoPackage.validation?.overall_score;
+              const qualityPassed = generatedVideoPackage.validation?.passed;
+              const cp = generatedVideoPackage.creative_package || {};
+              const packageId = generatedVideoPackage.package_id;
+              const renderStatus = videoRenderJob?.status || null;
+              const renderApiMedia = (renderStatus === 'completed' && packageId && videoRenderJob?.job_id)
+                ? `/api/video/packages/${packageId}/render/${videoRenderJob.job_id}`
+                : null;
+              // Always use same-origin API media — never fall back to broken external mock CDNs
+              const previewSrc = renderApiMedia ? `${renderApiMedia}/preview` : null;
+              const downloadSrc = renderApiMedia ? `${renderApiMedia}/download` : null;
+
+              const downloadMasterTxt = () => {
+                const blob = new Blob([masterText || ''], { type: 'text/plain;charset=utf-8' });
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = `${packageId || 'video'}_MASTER_COMMERCIAL_VIDEO_SCRIPT.txt`;
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                URL.revokeObjectURL(url);
+              };
+
+              const tabContent = () => {
+                if (videoActiveTab === 'payload') {
+                  return (
+                    <pre className="code-block master-script-pre">
+                      {JSON.stringify(generatedVideoPackage.heygen_payload, null, 2)}
+                    </pre>
+                  );
+                }
+                if (videoActiveTab === 'package') {
+                  return (
+                    <pre className="code-block master-script-pre">
+                      {JSON.stringify(cp, null, 2)}
+                    </pre>
+                  );
+                }
+                if (videoActiveTab === 'storyboard') {
+                  return (
+                    <pre className="code-block master-script-pre">
+                      {JSON.stringify(cp.storyboard || generatedVideoPackage.storyboard || {}, null, 2)}
+                    </pre>
+                  );
+                }
+                if (videoActiveTab === 'script') {
+                  return (
+                    <pre className="code-block master-script-pre">
+                      {JSON.stringify(cp.script || generatedVideoPackage.script || {}, null, 2)}
+                    </pre>
+                  );
+                }
+                if (videoActiveTab === 'scenes') {
+                  return (
+                    <pre className="code-block master-script-pre">
+                      {JSON.stringify(cp.scene_breakdown || cp.scenes || [], null, 2)}
+                    </pre>
+                  );
+                }
+                if (videoActiveTab === 'camera') {
+                  return (
+                    <pre className="code-block master-script-pre">
+                      {JSON.stringify({ camera: cp.camera, cinematography: cp.cinematography }, null, 2)}
+                    </pre>
+                  );
+                }
+                if (videoActiveTab === 'preview') {
+                  return (
+                    <div className="video-preview-panel">
+                      {renderStatus === 'completed' && previewSrc ? (
+                        <video key={previewSrc} className="video-preview-player" controls autoPlay={false} src={previewSrc} />
+                      ) : (
+                        <div className="video-preview-empty">
+                          <Film size={36} />
+                          <p>
+                            {renderStatus
+                              ? `Render is ${renderStatus}. Preview appears when status is Completed.`
+                              : 'Click Generate Video below to render a 30s HeyGen commercial from this package.'}
+                          </p>
+                        </div>
+                      )}
+                    </div>
+                  );
+                }
+                return (
+                  <pre className="code-block master-script-pre">
+                    {masterText || 'Master script not available. Re-run Video Director generation with the updated backend.'}
+                  </pre>
+                );
+              };
+
+              const afterTabs = [
+                { id: 'package', label: 'Creative Package', icon: Layers },
+                { id: 'storyboard', label: 'Storyboard', icon: Grid },
+                { id: 'script', label: 'Script', icon: FileText },
+                { id: 'scenes', label: 'Scene Breakdown', icon: Film },
+                { id: 'camera', label: 'Camera Plan', icon: Eye },
+                { id: 'preview', label: 'Preview', icon: Tv },
+                { id: 'master', label: 'Full Script', icon: FileText },
+                { id: 'payload', label: 'HeyGen JSON', icon: Tv },
+              ];
+
+              return (
+                <>
+                  <div className="video-result-topbar">
+                    <div className="topbar-info">
+                      <h2>Master Commercial Script Ready</h2>
+                      <div className="topbar-meta">
+                        <span className="meta-badge">{campaignBlueprint.videoLength || 30}s Duration</span>
+                        <span className="meta-badge">HeyGen</span>
+                        <span className="meta-badge">{campaignBlueprint.aspectRatio || '9:16'}</span>
+                        <span className="meta-badge">{campaignBlueprint.resolution || '1080×1920'}</span>
+                        {generatedVideoPackage.voice?.voice_name && (
+                          <span className="meta-badge">{generatedVideoPackage.voice.voice_name}</span>
+                        )}
+                        {quality != null && (
+                          <span className={`meta-badge ${qualityPassed ? 'meta-badge-success' : 'meta-badge-warn'}`}>
+                            Quality {quality}/100{qualityPassed ? ' ✓' : ''}
+                          </span>
+                        )}
+                      </div>
+                    </div>
+
+                    <div className="topbar-actions">
+                      <button type="button" className="btn-action primary" onClick={downloadMasterTxt}>
+                        <Download size={14} />
+                        Download Master Script (.txt)
+                      </button>
+                      {generatedVideoPackage.zip_url && (
+                        <a
+                          href={generatedVideoPackage.zip_url}
+                          className="btn-secondary video-dl-link"
+                          download
+                        >
+                          <Download size={14} />
+                          ZIP
+                        </a>
+                      )}
+                      <button type="button" className="btn-secondary" onClick={handleVideoReset}>
+                        <RefreshCw size={14} />
+                        New Campaign
+                      </button>
+                    </div>
+                  </div>
+
+                  <div className="video-master-layout">
+                    <div className="video-master-toolbar">
+                      <div>
+                        <h3>After Generation</h3>
+                        <p>
+                          Creative Package · Storyboard · Script · Scene Breakdown · Camera Plan · Preview
+                        </p>
+                      </div>
+                      <div className="video-master-toolbar-actions">
+                        {afterTabs.map(({ id, label, icon: Icon }) => (
+                          <button
+                            key={id}
+                            type="button"
+                            className={`btn-secondary ${videoActiveTab === id ? 'active' : ''}`}
+                            onClick={() => setVideoActiveTab(id)}
+                          >
+                            <Icon size={14} />
+                            {label}
+                          </button>
+                        ))}
+                        <button
+                          type="button"
+                          className="btn-action primary"
+                          onClick={() => {
+                            const copyMap = {
+                              payload: JSON.stringify(generatedVideoPackage.heygen_payload, null, 2),
+                              package: JSON.stringify(cp, null, 2),
+                              storyboard: JSON.stringify(cp.storyboard || generatedVideoPackage.storyboard || {}, null, 2),
+                              script: JSON.stringify(cp.script || generatedVideoPackage.script || {}, null, 2),
+                              scenes: JSON.stringify(cp.scene_breakdown || cp.scenes || [], null, 2),
+                              camera: JSON.stringify({ camera: cp.camera, cinematography: cp.cinematography }, null, 2),
+                              master: masterText,
+                              preview: masterText,
+                            };
+                            navigator.clipboard.writeText(copyMap[videoActiveTab] || masterText);
+                          }}
+                        >
+                          Copy
+                        </button>
+                      </div>
+                    </div>
+
+                    <div className="video-master-body scrollable">
+                      {tabContent()}
+                    </div>
+                  </div>
+
+                  {/* ── VIDEO GENERATION ── */}
+                  <div className="video-generation-panel">
+                    <div className="video-gen-section-label">VIDEO GENERATION</div>
+                    <p className="video-gen-lead">
+                      Render a 30-second commercial from this creative package via HeyGen
+                      ({campaignBlueprint.aspectRatio || '9:16'} · {campaignBlueprint.resolution || '1080×1920'} · {campaignBlueprint.language || 'English'} · Voice {campaignBlueprint.voice || 'Auto'}).
+                    </p>
+
+                    <div className="video-gen-kv-grid video-gen-kv-inline">
+                      <div>
+                        <span className="video-gen-kv-key">Duration</span>
+                        <span className="video-gen-kv-val">{campaignBlueprint.videoLength || 30} sec</span>
+                      </div>
+                      <div>
+                        <span className="video-gen-kv-key">Platform</span>
+                        <span className="video-gen-kv-val">HeyGen</span>
+                      </div>
+                      <div>
+                        <span className="video-gen-kv-key">Language</span>
+                        <span className="video-gen-kv-val">{campaignBlueprint.language || 'English'}</span>
+                      </div>
+                      <div>
+                        <span className="video-gen-kv-key">Voice</span>
+                        <span className="video-gen-kv-val">{campaignBlueprint.voice || 'Auto'}</span>
+                      </div>
+                      <div>
+                        <span className="video-gen-kv-key">Aspect Ratio</span>
+                        <span className="video-gen-kv-val">{campaignBlueprint.aspectRatio || '9:16'}</span>
+                      </div>
+                      <div>
+                        <span className="video-gen-kv-key">Resolution</span>
+                        <span className="video-gen-kv-val">{campaignBlueprint.resolution || '1080×1920'}</span>
+                      </div>
+                    </div>
+
+                    <button
+                      type="button"
+                      className="btn-generate video-gen-cta"
+                      onClick={handleGenerateVideo}
+                      disabled={videoRenderBusy || (renderStatus && renderStatus !== 'completed' && renderStatus !== 'failed')}
+                    >
+                      <Video size={16} />
+                      {videoRenderBusy ? 'Submitting…' : 'Generate Video'}
+                    </button>
+
+                    {videoRenderError && (
+                      <div className="error-banner" style={{ marginTop: 12 }}>
+                        <AlertCircle size={14} />
+                        {videoRenderError}
+                      </div>
+                    )}
+
+                    <div className="video-gen-section-label" style={{ marginTop: 28 }}>Render Status</div>
+                    <div className="render-status-steps">
+                      {['queued', 'rendering', 'completed'].map((step) => {
+                        const order = { queued: 0, rendering: 1, completed: 2, failed: -1 };
+                        const current = order[renderStatus] ?? -1;
+                        const stepOrder = order[step];
+                        const done = current > stepOrder || (current === stepOrder && step === 'completed');
+                        const active = current === stepOrder && step !== 'completed';
+                        return (
+                          <div
+                            key={step}
+                            className={`render-status-step ${done ? 'done' : ''} ${active ? 'active' : ''} ${!renderStatus ? '' : ''}`}
+                          >
+                            <span className="render-status-dot">
+                              {done ? <Check size={12} /> : active ? <span className="step-spinner" /> : null}
+                            </span>
+                            <span>{step.charAt(0).toUpperCase() + step.slice(1)}</span>
+                          </div>
+                        );
+                      })}
+                      {renderStatus === 'failed' && (
+                        <div className="render-status-step failed">
+                          Failed{videoRenderJob?.error ? `: ${formatVideoError(videoRenderJob.error)}` : ''}
+                        </div>
+                      )}
+                    </div>
+
+                    <div className="video-gen-actions-row">
+                      <button
+                        type="button"
+                        className="btn-secondary"
+                        disabled={renderStatus !== 'completed'}
+                        onClick={() => setVideoActiveTab('preview')}
+                      >
+                        <Eye size={14} />
+                        Preview Video
+                      </button>
+                      {downloadSrc ? (
+                        <a className="btn-action primary video-dl-link" href={downloadSrc} download={`${packageId || 'video'}.mp4`}>
+                          <Download size={14} />
+                          Download MP4
+                        </a>
+                      ) : (
+                        <button type="button" className="btn-action primary" disabled>
+                          <Download size={14} />
+                          Download MP4
+                        </button>
+                      )}
+                      {generatedVideoPackage.zip_url && (
+                        <a className="btn-secondary video-dl-link" href={generatedVideoPackage.zip_url} download>
+                          <Download size={14} />
+                          Download Creative Package
+                        </a>
+                      )}
+                    </div>
+
+                    <div className="video-gen-section-label" style={{ marginTop: 28 }}>History</div>
+                    {videoRenderHistory.length === 0 ? (
+                      <p className="video-gen-history-empty">No renders yet for this package.</p>
+                    ) : (
+                      <ul className="video-gen-history-list">
+                        {videoRenderHistory.map((job) => (
+                          <li key={job.job_id}>
+                            <button
+                              type="button"
+                              className="video-gen-history-item"
+                              onClick={() => {
+                                setVideoRenderJob(job);
+                                setVideoActiveTab('preview');
+                              }}
+                            >
+                              <span className="mono">{job.job_id}</span>
+                              <span className={`meta-badge ${job.status === 'completed' ? 'meta-badge-success' : ''}`}>
+                                {job.status}
+                              </span>
+                              <span className="muted">{job.created_at ? new Date(job.created_at).toLocaleString() : ''}</span>
+                            </button>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+                  </div>
+                </>
+              );
+            })()}
+          </div>
+        )}
 
       </main>
     </div>
